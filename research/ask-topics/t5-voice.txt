@@ -20,7 +20,7 @@ src:
 
 ## t-too-fast | voice | I talk too fast or ramble
 q: talk too fast; speak too fast; rush; rambling; ramble; i ramble; nervous talking; slow down; get to the point
-n: vg-rate, vg-pause, vg-spark-point-link, ch-move-slower, vg-calm-pace
+n: vg-rate, vg-pause, vg-spark-point-link, ch-move-slower, vg-calm-pace, vg-m-clean-thinking
 b: Slow down in the places that matter, and know your point before you start. Vinh's rule is to vary your speed: quicker for excitement, slower for the important bit — then pause after it. Chase says slower speech and movement come across as calm and in control. For rambling, Vinh's Spark, Point, Link keeps you on track: a spark that grabs attention, the single point you want to make, then a link back to them. If you notice you've drifted, it's fine to say so and land it.
 say: "Let me get to the point — the main thing is this."
 tip: Breathe at every full stop, and slow right down on the one sentence you most want remembered.

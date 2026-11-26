@@ -370,3 +370,29 @@ u: After an important chat, ask: did I listen, did they feel interesting, did I 
 r: vg-practical-magic, ch-smalltalk
 f: What is Practical Magic? || What is the small-talk formula?
 src: The Behavior Ops Manual p. 946
+
+## ch-m-ethics-three | ch | ideas | Three questions before you influence anyone
+a: ethics; is it ok to influence; is this wrong; ethical influence; persuasion ethics; using people
+s: Hughes' check before influencing anyone: Am I hiding my intent? Do I genuinely feel I'm helping them? If they could see inside my head and see the outcome, would they still choose the same thing? If any answer is wrong, stop.
+d: He repeats that ethics are never in the tool, always in the person using it, like a scalpel that can heal or harm. Learning how influence works also helps you notice it being used on you.
+u: Before a big ask, run the three questions honestly.
+r: ch-heard-seen
+f: How do I make someone feel heard? || How do I persuade someone?
+src: WiM Media interview, Apr 2025 https://www.youtube.com/watch?v=knAGgxzYqw8
+
+## ch-m-old-broadcast | ch | confidence | The inner critic is an old broadcast
+a: inner critic; imposter syndrome; not good enough; negative self talk; social anxiety; voice in my head
+s: Hughes says confident and anxious people hear the same "you're not enough" voice; the difference is knowing it's fiction. If you know the disaster on the radio is a drama, your heart stays calm. Often the voice sounds like a much younger you.
+u: When the voice starts, label it: "That's the old broadcast," then carry on.
+r: ch-composure
+f: How do I feel more confident? || How do I stay calm?
+src: WiM Media interview, Apr 2025 https://www.youtube.com/watch?v=knAGgxzYqw8
+
+## ch-m-same-with-everyone | ch | confidence | Treat a CEO and a barista the same
+a: status; intimidated; important people; nervous with senior people; composure; hierarchy; calm with anyone
+s: The mistake Hughes says sinks most people: ranking yourself above or below the person in front of you. Agree to treat everyone the same, be the slowest and most relaxed person in the conversation, and score your composure from 1 to 10 each night.
+d: Consistency is what makes composure possible. A big client and the person making your coffee get the same calm you.
+u: Tonight, score today's composure out of 10 and note one moment you rushed.
+r: ch-composure
+f: How do I stay calm? || How do I feel more confident?
+src: Doug Bopst podcast, Mar 2025 https://www.youtube.com/watch?v=d-ZzGfcitd0

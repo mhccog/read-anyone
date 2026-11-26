@@ -859,3 +859,75 @@ u: Swap "What do you do?" for "What's something you're working on that you actua
 r: vve-blueprint, vve-power-questions
 f: What is the Conversation Blueprint? || What are the nine power questions?
 src: Conversation research guide https://www.scienceofpeople.com/conversation-guide/ || Kardas, Kumar & Epley 2022, as cited in the handbook
+
+## vve-m-like-to-do | vve | openers | Ask "What do you like to do?"
+a: what do you like to do; better than what do you do; job question; small talk swap; word swap; micro swap
+s: Swap "What do you do?" for "What do you like to do?". Vanessa found it in a veteran TV interviewer's memoir: one word turns a job report into a topic people enjoy. She calls these micro-swaps: the question stays safe, but it leans towards what lights someone up.
+d: Memoirs are one of her research sources, because people describe their conversation habits there without meaning to. The aim is the same treasure hunt as always: look for the topic that makes their face change.
+u: At your next event, open with "What do you like to do when you're not working?"
+r: vve-power-questions, vve-magic-phrases
+f: What are the nine power questions? || How do I start a conversation?
+src: The Learning Leader Show with Ryan Hawk, Oct 2026 https://www.youtube.com/watch?v=NGEFy_QOJSg
+
+## vve-m-work-goals | vve | deeper | Two doors to deeper talk at work: goals and learning
+a: connect with colleagues; team connection; deeper conversations at work; coworkers; know my team; team meetings; tell me something good
+s: Vanessa says the two easiest doors from small talk into real connection at work are goals and learning, because a goal taps motivation and values. Her quick test: do you know the current work goal and the personal goal of the five people you work with most?
+d: Her own team calls open with "Tell me something good" as a short warm-up, and goals are a normal topic, so she knows who is training for a marathon as well as who is chasing a quarterly target.
+u: Ask one colleague this week: "What are you working towards right now, at work or outside it?"
+r: vve-power-questions, vve-blueprint
+f: What are the nine power questions? || How do I go deeper in a conversation?
+src: The Learning Leader Show with Ryan Hawk, Oct 2026 https://www.youtube.com/watch?v=NGEFy_QOJSg
+
+## vve-m-relationship-audit | vve | groups | The relationship audit: heck-yes, drainers and "meh"
+a: relationships; friendships; friends drain me; who to spend time with; toxic friends; draining people; lonely; close friends; adult friendships; relationship audit
+s: Make a private list in three columns: the people who give you energy (the ones you would happily cook for tonight), the people who drain you, and the ambivalent middle you leave feeling "meh". Vanessa says the meh group matters most, because it quietly uses up time you could give to the people who fuel you.
+d: Ambivalent ties often run on habit, or on someone you're not sure is truly happy for you. To make room for closer friends, she suggests seeing less of the meh column and more of your heck-yes people.
+u: Tonight, write three names in each column, then plan one call to a heck-yes person.
+r: vve-friends, vve-m-one-uppers
+f: How do I make friends as an adult? || What if a friend always one-ups me?
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE
+
+## vve-m-one-uppers | vve | tough | One-uppers and one-downers
+a: one upper; one upping; friend competes; not happy for me; frenemy; their bad news is always worse; share good news
+s: A pattern Vanessa flags in ambivalent relationships: someone whose good news is always better than yours and whose bad news is always worse. When you share a win and get a flat "oh, great" or a bigger story back, notice it instead of competing.
+d: You don't have to cut anyone off. Stop taking your best news there first, and check you're not doing it yourself: when someone shares, stay on their story before adding yours.
+u: When you hear a bigger story, try "That sounds rough. How are you doing now?" and let it go.
+r: vve-m-relationship-audit, vve-verbal-catch
+f: Who should I spend more time with? || I talk too much
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE
+
+## vve-m-impression-triggers | vve | confidence | Know who brings out your best first impression
+a: first impression; awkward around some people; nervous around certain people; triggers; best self; shut down; over talk; name drop
+s: Pick three words: your worst first impression, your current one, and the one you want. Then list the people and places that bring out each. Vanessa says awkwardness dresses up two ways: some people shrink and go quiet, others get bigger, louder and start name-dropping.
+d: Spend more time with the people who bring out your best version, and have a small plan ready for the places that make you tight, like arriving early or finding one person to talk to first.
+u: Write your three first-impression words, plus one person who brings out the good one.
+r: vve-friends, vve-m-relationship-audit
+f: How do I stop feeling awkward? || How do I make a good first impression?
+src: Interview on Voxera Production, Jul 2026 https://www.youtube.com/watch?v=ze1YMR6jbCw
+
+## vve-m-outbreath-hello | vve | voice | Say hello on the out-breath
+a: phone voice; sound warmer; voice too high; nervous voice; how to say hello; answer the phone; relaxed voice
+s: For a warmer, more relaxed voice, breathe in, then say "hello" as you breathe out. Vanessa says speaking on the exhale relaxes your vocal cords and keeps you out of a tight, high pitch.
+d: Try it on the phone first: a pinched, high hello next to a relaxed one on the out-breath. Same person, very different first impression.
+u: Before your next call, breathe in and let your "hello" ride out on the exhale.
+r: vve-m-name-statement
+f: How do I sound more confident? || How do I sound warmer?
+src: Interview on Voxera Production, Jul 2026 https://www.youtube.com/watch?v=ze1YMR6jbCw
+
+## vve-m-own-baseline | vve | body | Film your own baseline
+a: my own body language; what do i look like nervous; self awareness; my stress signals; record myself; my baseline
+s: To learn your own cues, film yourself twice: once telling what you had for breakfast yesterday (a calm memory), and once retelling an embarrassing moment as if you're living it again. Compare your face, hands and voice. That shows you your normal next to your stressed self.
+d: Vanessa uses a version of this in her lab. Once you know your own stress signals, you can catch them mid-conversation and reset your breathing and posture.
+u: Record both clips on your phone tonight and note the first thing that changes.
+r: vve-m-impression-triggers
+f: How do I come across as confident? || What are warmth cues?
+src: Modern Wisdom with Chris Williamson, Mar 2025 https://www.youtube.com/watch?v=ITxbwgyGh6w
+
+## vve-m-name-statement | vve | voice | Say your name as a statement
+a: say my name; introduce myself; uptalk; pitch; sound unsure; question voice; sales pitch opening
+s: Vanessa describes a pitch that went wrong in its first line: the founder said his own name with a rising, question-like tone. A name, a number or a price said like a question invites people to doubt you or bargain.
+d: She sees the same thing in sales training all the time. Let your pitch drop at the end of statements you mean.
+u: Say "Hi, I'm ___." and let your voice drop on your name.
+r: vve-m-outbreath-hello
+f: How do I sound more confident? || How do I introduce myself?
+src: BigDeal with Codie Sanchez, Sep 2024 https://www.youtube.com/watch?v=Ijcnk2OHrhc

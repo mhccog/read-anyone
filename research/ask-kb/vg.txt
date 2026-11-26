@@ -435,3 +435,63 @@ u: Your first line should build on what they're discussing.
 r: vve-social-game-plan, ch-barkeep
 f: What is the Social Game Plan? || What is Hughes's Barkeep?
 src: @askvinh "How to enter conversations" https://www.youtube.com/@askvinh || On Purpose with Jay Shetty
+
+## vg-m-pause-clarify | vg | confidence | Pause, clarify, then answer slowly
+a: put on the spot; mind goes blank; difficult question; don't know what to say; answer questions; meetings; buy time
+s: When a question throws you, Vinh uses three steps: pause, ask a clarifying question, then answer slowly. Clarifying buys time, and more importantly it tells you what they actually want to know.
+d: Lots of people ask vague questions. "When you say an update on the campaign, is there a platform you'd like me to start with?" Each clarifying step sharpens your answer, and answering more slowly makes you look calm and in control.
+u: Next time you're put on the spot, try "Good question. Do you mean ___ or ___?"
+r: vg-321, vg-rate
+f: What is 3-2-1? || How do I speak more clearly?
+src: The Mel Robbins Podcast, Nov 2026 https://www.youtube.com/watch?v=PBUMOJ3M0DQ
+
+## vg-m-be-engaged | vg | voice | To be engaging, be engaged
+a: boring voice; engaging; more interesting; monotone; quiet voice; vocal range; unlock body language
+s: Asked what most people get wrong with their voice, Vinh says: a very limited range. If you want to be more engaging, engage your instrument more. When quiet speakers simply raise their volume, their hands start moving and their face comes alive too.
+d: Variety is the key. Each part of the voice (rate, volume, pitch and melody, tonality and the pause) has a range, and most of us only use a narrow strip of it.
+u: In your next meeting, speak one notch louder than feels normal and notice what your hands do.
+r: vg-instrument, vg-volume
+f: What is the voice as an instrument? || How do I use volume?
+src: Jefferson Fisher podcast, Nov 2026 https://www.youtube.com/watch?v=EyyUfmWpZZc
+
+## vg-m-stretch-range | vg | practice | Stretch your range: one paragraph, three speeds
+a: practise voice; speaking practice; speed of speech; rate drill; voice exercise; talk faster; talk slower
+s: Take one paragraph and say it slowly, then in 20 seconds, then in 10. Vinh has you stretch every vocal foundation like this so you own the whole range: slower for weight, faster when you want passion and excitement to come through.
+u: Read today's paragraph three times: slow, 20 seconds, then 10 seconds.
+r: vg-rate, vg-m-be-engaged
+f: How do I find my natural pace? || How do I sound more engaging?
+src: Jefferson Fisher podcast, Nov 2026 https://www.youtube.com/watch?v=EyyUfmWpZZc
+
+## vg-m-clean-thinking | vg | story | Clean thinking, clear speaking
+a: ramble; rambling; get to the point; too much detail; concise; articulate; clear; over explain
+s: Vinh says smart people often ramble because they have lots to give but have never practised choosing. If you think messy, you speak messy. His fix: list the 20 things you get asked about most, answer each out loud, record it, and keep only the one point that really matters.
+d: Then put answers into a simple shape, like three steps, two types or one thing, so you can find it again under pressure.
+u: Pick the question you're asked most at work and record a 30-second answer today.
+r: vg-321, vg-m-pause-clarify
+f: What is 3-2-1? || I talk too much
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60
+
+## vg-m-practise-as-you-deliver | vg | practice | How you practise is how you deliver
+a: rehearse; rehearsal; presentation practice; prepare a speech; how to practise a talk; memorise
+s: If you rehearse sitting down, reading flatly from a script, that is how you'll deliver. Vinh's rule: rehearse out loud as if you're already there, with the energy, pauses and movement you'll use, around ten times. High effort in rehearsal is what makes it stick.
+u: Rehearse your opening line standing up, at full energy, ten times.
+r: vg-practical-magic, vg-m-clean-thinking
+f: How do I practise? || How do I speak with more presence?
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60
+
+## vg-m-vocal-image | vg | voice | Your vocal image is earned
+a: vocal image; first impression voice; sound competent; image; how i come across
+s: Most people polish how they look, but Vinh points out that clothes, shoes and a watch can be bought. Your vocal image has to be earned through practice, and people still judge your competence from it.
+u: Spend the time you'd give to an outfit on one recorded practice round.
+r: vg-instrument, vg-delivery
+f: What is the voice as an instrument? || Why does delivery matter so much?
+src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q
+
+## vg-m-pick-three | vg | practice | Record once, fix three things
+a: improve communication fast; where do i start; self awareness; record and review; feedback on myself
+s: Vinh's ten-minute habit: record yourself talking for five minutes, watch it back for five, and pick three things to change. A generic top-ten list gives generic results; your own recording shows your list.
+d: Fixing one thing often reveals the next. Quiet students who turn up their volume notice they never move their hands, so that becomes the next thing.
+u: Record five minutes today, watch it once, and write down three changes.
+r: vg-practical-magic, vg-instrument
+f: What is Practical Magic? || How do I become more self-aware?
+src: Lewis Howes, Nov 2026 https://www.youtube.com/watch?v=JyiGdb2SEMs || Mark Manson, Nov 2026 https://www.youtube.com/watch?v=10QFfl3GipI
