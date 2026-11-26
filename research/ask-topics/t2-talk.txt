@@ -50,7 +50,7 @@ src: Before We Forget How to Connect ch. 7 · Conversation, Level 1
 
 ## t-keep-going | smalltalk | How do I keep a conversation going?
 q: keep a conversation going; keep it going; conversation flow; follow up; follow-up questions; what to ask next; conversation dies quickly; one word answers
-n: all-follow-ups, vg-threads, ch-four-threads, vve-thread-theory, ch-smalltalk, vve-tell-me-more, vg-three-followups
+n: all-follow-ups, vg-threads, ch-four-threads, vve-thread-theory, ch-smalltalk, vve-tell-me-more, vg-three-followups, vg-m-three-to-one
 b: The secret is follow-ups, not new topics. Research by Huang and colleagues found people who ask more follow-up questions are liked more, and all three teachers build on this. Listen for threads, as Vinh calls them — a detail, a feeling, a change in their voice — and pull on the one with the most life in it. Vanessa's "Tell me more?" and Chase's small-talk loop do the same job. Give threads back too: when it's your turn, answer with a few hooks they can grab. If someone shows strong feeling, Vinh's rule is three follow-ups before you say anything about yourself.
 say: "Wait, how did that happen?"
 tip: Ask it with real curiosity and a slight rise, then stay quiet and let them run with it.
@@ -60,7 +60,7 @@ src: Huang et al. 2017 · Before We Forget How to Connect ch. 23
 
 ## t-deeper | deeper | How do I go deeper and have meaningful conversations?
 q: go deeper; deep conversation; meaningful conversation; real conversation; beyond small talk; connect deeply; deep questions; intimate conversation; get to know someone
-n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid
+n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one
 b: Go one level deeper than feels comfortable, at their pace. Vanessa's Conversation Blueprint moves from easy facts, to goals and values, to the story someone tells about their life — and research shows people enjoy deep talk far more than they expect. Move up a level only when their answers get longer and warmer. Vinh's way in is to go first: share a high, a low and something random about yourself (his High, Low, Buffalo), with a real answer, and they'll usually match your depth. Chase agrees — openness invites openness.
 say: "What's something you're working towards right now that you actually care about?"
 tip: Slow down and soften your voice on the question, then give them a beat of silence to think.
@@ -70,7 +70,7 @@ src: Conversation, Levels 1–3 · Kardas, Kumar & Epley 2022
 
 ## t-nothing-common | smalltalk | We have nothing in common
 q: nothing in common; no common ground; different from me; dont relate; cant relate; different interests; old people; young people
-n: vve-teach-me, vve-thread-theory, vve-same-here, ch-teach-me, vve-yums
+n: vve-teach-me, vve-thread-theory, vve-same-here, ch-teach-me, vve-yums, vg-m-offer-and-echo
 b: Nothing in common is actually a gift — it means they can teach you something. Vanessa's move when there's no "me too" is to ask them to teach you, and Chase agrees as long as you genuinely want to learn. People love explaining what they know. Meanwhile keep listening for small overlaps — a place, a worry, a love of bad coffee — and when you find one, say "Same here!" Similarity is one of the oldest findings in liking research. And if they're into something you'd never choose, meet it with curiosity, not a wince.
 say: "I know nothing about that — teach me? What got you into it?"
 tip: Lean in a little and keep your eyebrows up while they explain. Your face shows you mean it.

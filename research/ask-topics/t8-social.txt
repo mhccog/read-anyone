@@ -90,7 +90,7 @@ src:
 
 ## t-meetings | work | How do I come across well in work meetings?
 q: work meetings; meetings; meeting; speak up in meetings; contribute in meetings; team meeting; standup; workplace; colleagues; at work
-n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good
+n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite
 b: Speak early, keep it short, and land your point. Vinh's Spark, Point, Link keeps you tight: a quick hook, one clear point, then link it to what the meeting needs. Speaking in the first few minutes makes it easier to contribute later. Vanessa's competence cues help: sit up, hands visible, explanatory gestures. Chase says drop the hedges and say it once. When you share a win, Vinh suggests crediting the people who helped. And Vanessa's trick for opening your own meeting: "What's something good?" lifts the room.
 say: "Building on Sam's point — I think the key is the deadline. Can we decide by Friday?"
 tip: Lean in slightly, keep a steady pace, and let your pitch drop at the end of your point.
@@ -100,7 +100,7 @@ src:
 
 ## t-interview | work | How do I do well in a job interview?
 q: job interview; interview; interviewing; hiring; recruiter; job application; tell me about yourself interview
-n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited
+n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited
 b: Prepare stories, not just answers. Pick three or four from your work with real stakes, and shape them Vinh's way: start at the moment of tension, give one clear point, then link it to the job. Vanessa suggests a short, hooky logline for "Tell me about yourself" and her Triple Threat for the first seconds: hands visible, Launch Stance and good eye contact. Nervous? Chase's reframe is "I'm excited", not "calm down". End by asking a real question about the team or the work.
 say: "One example: we were three weeks behind, so I split the project into two releases — and we shipped on time."
 tip: Practise your top stories aloud, and pause after the result so it lands.
@@ -120,7 +120,7 @@ src:
 
 ## t-friend-energy | social | Some of my friendships drain me. What do I do?
 q: friends drain me; draining friendship; friend not happy for me; one upper; toxic friend; which friends to keep; relationship audit; friendships feel one sided; frenemy; close friends; relationships
-n: vve-m-relationship-audit, vve-m-one-uppers, ch-go-first, vg-vulnerability, ch-m-same-with-everyone
+n: vve-m-relationship-audit, vve-m-one-uppers, ch-go-first, vg-vulnerability, ch-m-same-with-everyone, vve-m-subtle-drainers
 b: Start by sorting, not cutting. Vanessa's relationship audit is a private list in three columns: people who give you energy, people who drain you, and the "meh" middle you see out of habit. That middle column quietly eats the time your heck-yes people deserve. Notice one-uppers too, whose good news is always bigger and bad news always worse; just stop taking your best news there first. Then invest where it can be mutual. Chase says the fastest way closer is to go first with something real, and Vinh agrees that a little vulnerability is what builds trust, so share a small true worry and see whether they meet you there.
 say: "Honestly, this month's been harder than I let on. How are things really with you?"
 tip: Say it quietly, pause after "honestly", then give them your full attention while they answer.

@@ -420,3 +420,36 @@ u: In your next meeting with someone senior, keep your pace slow and your manner
 r: ch-m-same-with-everyone
 f: How do I feel more confident?
 src: Easy Prey podcast, Jul 2023 https://www.youtube.com/watch?v=U0sTbFYbyW4&t=2227
+
+## ch-m-costly-honesty | ch | warmth | Trust the honesty that costs them
+a: who can i trust; trustworthy; how do i know if someone is genuine; fake nice; signs of a good friend
+s: Chase says the usual answers (consistency, eye contact) are brochure answers, and signals like a badge or a kind post are cheap. What can't be faked is price: someone who tells you a truth that makes them look bad, keeps a promise after it's become inconvenient, or corrects you quietly instead of in front of others.
+u: This week, notice one person who kept a promise when it cost them. Weigh that more than how warm they seem.
+r: ch-m-incoherence
+f: How do I read people and body language? || Some of my friendships drain me. What do I do?
+src: The Behavior Panel, Jun 2026 https://www.youtube.com/watch?v=slAaxKZShe4&t=252
+
+## ch-m-incoherence | ch | body | When the layers stop matching
+a: something feels off; gut feeling; uneasy around someone; fake warmth; mismatch
+s: Chase's sign that trust is slipping isn't one slip but incoherence: the words say one thing while the expression lands late or a little off, or someone's warmth switches on and off depending on whether you're useful to them. We usually feel it as a vague reluctance before we can name it.
+d: It's a reason to look closer, not proof. Compare it with how they usually are.
+u: Next time someone feels off, ask which two things didn't match: words and face, or warmth and usefulness.
+r: ch-m-costly-honesty, ch-m-sincerity-messy
+f: How do I read people and body language? || Some of my friendships drain me. What do I do?
+src: The Behavior Panel, Jun 2026 https://www.youtube.com/watch?v=slAaxKZShe4&t=1346
+
+## ch-m-sincerity-messy | ch | body | Sincere is a bit messy
+a: is this sincere; genuine or rehearsed; real apology; polished answer; performative
+s: Chase picks three signs someone is sincere. It's a bit messy, because a perfectly timed delivery can mean rehearsal. Their head, eyes and hands land on the same words as their speech. And the emotion fits the relationship, even when it clashes with the setting.
+u: When you hear a polished apology or pitch, look for a little mess and whether gestures land on the key words.
+r: ch-m-incoherence
+f: How do I read people and body language? || How do I apologise well (and stop over-apologising)?
+src: The Behavior Panel, Jul 2026 https://www.youtube.com/watch?v=rpPYiIG8p-A&t=159
+
+## ch-m-interview-excited | ch | confidence | Interview nerves: call it excitement
+a: job interview; interview nerves; nervous before interview; impress an interviewer
+s: Chase's two words for a job interview: excitement and outcomes. Nerves and excitement feel the same in the body, so call it excitement and you'll come across more comfortable. Then keep talking about the outcomes the employer wants from the role, so they picture that result while they're looking at you.
+u: Before your next interview, write the three outcomes they most want and one example for each.
+r: ch-m-same-with-everyone
+f: How do I do well in a job interview? || Nerves before a big moment
+src: The Behavior Panel, Apr 2024 https://www.youtube.com/watch?v=ASvx-QG6o04&t=44

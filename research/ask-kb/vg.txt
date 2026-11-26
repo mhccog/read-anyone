@@ -600,3 +600,88 @@ u: Before your next update to your boss, write one line each for Context, Core a
 r: vg-m-para, vg-m-clean-thinking
 f: How do I stop rambling?
 src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=PiNN-HmHu7A&t=921
+
+## vg-m-offer-and-echo | vg | openers | Go first, then listen for the echo
+a: nothing in common; we have nothing in common; boring colleague; find common ground; lunch with a coworker; different interests
+s: When someone mentions a hobby you don't share, like fishing, the urge is to switch to yours. Vinh's fix starts with a small offer: share something real about yourself first, so they know how deep they can go. Then listen for the "echo": what their interest might stand for. Fishing might mean nature, quiet time or self-sufficiency, and you probably share one of those.
+d: He compares going first to serving in tennis: there's no rally until someone serves. Go shallow and they'll stay shallow.
+u: Next time someone names a hobby you don't share, ask what they love about it and listen for what it stands for.
+r: vg-threads, vg-high-low-buffalo
+f: We have nothing in common || How do I go deeper in a conversation?
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=LQaEv6P4ooM&t=112
+
+## vg-m-anchor-invite | vg | confidence | Don't drop your idea at the first frown
+a: back down too quickly; abandon my point; does that make sense; seeking approval; sharing ideas in meetings; sound insecure
+s: Two habits Vinh says drain a smart person's authority: checking for approval after every sentence, and abandoning an idea the moment someone looks doubtful. Instead, finish your sentence on a lower pitch and pause, then ask for clarity, not reassurance ("Any questions?"). To hold an idea and stay open, anchor and invite: "I believe this is the right direction because... and I'd like to hear your view too."
+d: He calls the second habit "disappearing spine": a brief frown and you're saying "Forget I said anything." Commit to finishing the idea once you've started it.
+u: In your next meeting, finish one idea fully before you check how it landed.
+r: vg-low-status, vg-m-pause-clarify
+f: How do I come across more confident? || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=9Uzvqk4Q4LM&t=650
+
+## vg-m-firm-friendly | vg | voice | Firm and friendly: the middle way
+a: sound too harsh; come across as stern; too soft; people don't listen to me; reminding someone; asking a colleague to change something
+s: Vinh sees people stuck at two extremes: stern requests that put backs up, and requests so soft no one acts on them. The middle is the same clear message with more melody in your voice, a slight smile and eyebrows that aren't lowered, and "we" language that includes you ("I need to do it too").
+d: The words can stay firm. It's the delivery that tells them you're reminding them with care, not telling them off.
+u: Next time you ask for a change, keep the words direct and lift the melody and your eyebrows.
+r: vg-melody, vg-expression
+f: How do I sound more confident? || How do I give feedback?
+src: Vinh Giang (YouTube), Oct 2026 https://www.youtube.com/watch?v=5kpscm-ekFY&t=390
+
+## vg-m-criticism | vg | tough | Taking criticism without shutting down
+a: criticism; can't take criticism; defensive; negative feedback; hate comments; someone criticised me
+s: Vinh's two mistakes with criticism: getting defensive straight away, and treating all of it the same. Most people giving feedback are trying to help but say it clumsily, so listen for the useful part. But mocking comments about how you look aren't feedback; the danger is the belief you start to carry because of them.
+d: He once got so stung by comments on his early videos that he stopped showing his face on camera for years, and later saw that the belief, not the comments, had held him back.
+u: Next time you get criticism, say "Thanks, let me think about that" before you explain anything.
+r: vg-m-prime-the-change
+f: How do I handle criticism?
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=DjS0zCfJSZ0&t=42
+
+## vg-m-avoid-overcorrect | vg | tough | Between bottling it up and blurting it out
+a: avoid difficult conversations; bottle things up; explode over small things; too blunt; brutal honesty; confrontation
+s: Vinh says he used to avoid hard conversations until something tiny, like a cup left without a coaster, set off an explosion. Then he overcorrected and said everything, forcefully, and people got defensive or shut down. The skill in between is watching the other person as well as the topic: the moment they stop feeling safe, slow down and rebuild that first.
+d: He credits the book Crucial Conversations for the idea of tracking both the content and how safe the other person feels.
+u: In your next tricky talk, notice the first sign they're going quiet or tense, and pause to reassure.
+r: vg-situation-not-person, vg-undercurrent
+f: How do I disagree without a fight?
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=1REMKR646bk&t=90
+
+## vg-m-cant-get-wrong | vg | practice | Practise until you can't get it wrong
+a: repetition; boring practice; how much practice; mastery; plateau; practising the basics
+s: Vinh's line on repetition: amateurs practise until they get it right; masters practise until they can't get it wrong. People skip repetition because familiar feels like competent, and they hunt for new tricks instead of finer detail in the basics.
+u: Pick one fundamental, like pausing after your key point, and repeat it in every conversation this week.
+r: vg-practice, vg-competence-stages
+f: How do I practise these skills?
+src: Vinh Giang (YouTube), Aug 2025 https://www.youtube.com/watch?v=DQpvSd1Q30s&t=385
+
+## vg-m-impromptu-drill | vg | practice | A five-minute speaking-on-the-spot drill
+a: practise impromptu speaking; thinking on my feet; practise alone; speaking practice at home; get better at answering questions
+s: Vinh's home drill: write (or generate) ten easy, open questions about everyday life and work, then record yourself answering them out loud for five minutes, moving on when you run dry. Stick a photo of a friend above your phone so you talk to a person, not a lens. Then review it: listen first, then watch.
+u: Do one five-minute round tonight with three questions you've written.
+r: vg-m-pick-three, vg-instrument
+f: How do I practise these skills? || What do I do when I'm put on the spot?
+src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=IMslBEcYXhk&t=108
+
+## vg-m-count-three | vg | listening | Count to three before you reply
+a: talk too much; jump in too fast; interrupting; quiet people respect; speak less; reply too quickly
+s: Vinh's tip for quiet authority: when someone finishes speaking, count to three in your head while you look interested, then reply. It stops you jumping in with your own story, and it makes what you do say land harder. Speaking less isn't the same as never speaking: say less, and make it count.
+u: In your next conversation, count to three silently before every reply.
+r: vg-pause, vg-traps
+f: I talk too much || How do I become a better listener?
+src: Vinh Giang (YouTube), Oct 2025 https://www.youtube.com/watch?v=N0X-pKy5O6Q&t=152
+
+## vg-m-check-level | vg | story | Ask how much they already know
+a: jargon; explain to a beginner; too technical; explain my job; presentation audience; complex topic
+s: Vinh admits he used big words and acronyms to sound clever when explaining tax returns. Now he checks first. One to one: "Before I go any further, how familiar are you with this?" Before a talk, he asks the organiser where most of the audience sits, from beginner to expert.
+u: Before your next explanation, ask how familiar they are with the topic, and drop one acronym.
+r: vg-m-ccc, vg-m-clean-thinking
+f: How do I explain something complex?
+src: Vinh Giang (YouTube), Jun 2026 https://www.youtube.com/watch?v=Sqh6rt1hN2A&t=197
+
+## vg-m-three-to-one | vg | listening | Reflect, pause, and the 3-to-1 ratio
+a: grilling people; too many questions; when to share about myself; make conversation effortless; deep conversation
+s: Vinh's flow for an easy conversation: reflect what you noticed, then pause and say nothing. Pull on their threads, but after they've shared about three things, share one of your own, or it starts to feel like an interview. When you share, offer an experience, not advice.
+u: In your next catch-up, count three things they share before you offer one of yours.
+r: vg-threads, vg-reflection
+f: How do I keep a conversation going?
+src: Vinh Giang (YouTube), Sep 2026 https://www.youtube.com/watch?v=nomDXFOCSdg&t=770

@@ -20,7 +20,7 @@ src: Captivate ch. 1
 
 ## t-confidence | confidence | How do I come across more confident?
 q: confident; confidence; more confident; look confident; sound confident; seem confident; self assured; presence; authority; low confidence; insecure
-n: vve-triple-threat, vg-posture-doorway, ch-composure, ch-plain-speech, vg-low-status, vve-vocal-power, ch-rules-confidence, ch-acss, vg-pause, vg-m-connection-mode
+n: vve-triple-threat, vg-posture-doorway, ch-composure, ch-plain-speech, vg-low-status, vve-vocal-power, ch-rules-confidence, ch-acss, vg-pause, vg-m-connection-mode, vg-m-anchor-invite
 b: Don't wait to feel confident — start with what people can see and hear, and the feeling tends to follow. Vinh splits it into look, sound and feel, and says fix the first two. Look: shoulders down and back, hands visible, chin level; his doorway reset makes it automatic. Sound: end statements going down, not up, and swap fillers for pauses — Vanessa and Vinh agree on both. Then Chase's piece: composure sits between collapse (shrinking, over-apologising) and posturing (puffing up). Say your point once, calmly, then stop talking. Confidence is mostly not rushing.
 say: "Here's what I'd suggest." (then pause, and give the one point)
 tip: Drop your pitch on the last word of the sentence and hold the silence after it for a full breath.
@@ -50,7 +50,7 @@ src: Boothby et al. 2018, the liking gap
 
 ## t-big-moment | confidence | Nerves before a big moment
 q: presentation nerves; big meeting; speech nerves; before a presentation; stage fright; public speaking nerves; interview nerves; pitch nerves; before a talk
-n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline
+n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline, ch-m-interview-excited
 b: Treat the hour before like an athlete would. Burn off the adrenaline first — Vinh says a shaky voice is your body shaking, so a brisk walk or a few press-ups genuinely helps. Then breathe out slowly and name the feeling. Chase suggests calling it excitement and asking two questions: what's actually worrying me, and what can I do about it right now? Then move your focus to the audience: you can only be self-conscious if you're thinking about yourself, so ask "how can I help them?" Once you start, pause before your first sentence and speak slower than you think you need to.
 say: "Before I start, the one thing I want you to leave with is this…"
 tip: Plant your feet, take one breath, and let the first word come out lower and slower than normal.

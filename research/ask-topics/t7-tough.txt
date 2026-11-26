@@ -1,6 +1,6 @@
 ## t-disagree | tough | How do I disagree without a fight?
 q: disagree; disagreement; argue; argument; conflict; push back; different opinion; debate; challenge someone; tell them they are wrong
-n: all-disagree, ch-resonate, vg-situation-not-person, vg-yes-and, ch-golden-bridge, vve-high-stakes
+n: all-disagree, ch-resonate, vg-situation-not-person, vg-yes-and, ch-golden-bridge, vve-high-stakes, vg-m-avoid-overcorrect
 b: Show you understand their view first, then add yours. Chase calls it getting into their river before you steer the boat: say back the best version of their point so they feel heard. Then use Vinh's "Yes, and…" instead of "yes, but…", and aim at the situation, not the person — "this plan", not "you". Vanessa's high-stakes approach is to name the goal you share, which turns it from a fight into a problem to solve together. Finish with Chase's golden bridge: give them a way to change their mind without losing face.
 say: "I can see why you'd go that way — and I'm worried about one thing. We both want this to land, so can I share it?"
 tip: Keep your voice low and steady, slow down on "and", and keep your hands open.
@@ -30,7 +30,7 @@ src:
 
 ## t-feedback | tough | How do I give feedback?
 q: give feedback; feedback; criticism; criticise; tell someone they did badly; performance conversation; constructive criticism; correct someone
-n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech
+n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism
 b: Lead with belief, be specific, and aim at the work. Vanessa's approach: start by saying you believe in them, describe exactly what happened, then ask how you can help it not happen again. Research on "wise feedback" found notes framed around high standards and belief in the person were taken up far more. Vinh says keep it about the situation — "this report", not "you". Chase's plain-speech habit matters here: no hedging or burying the point; say it once, kindly and clearly. Expecting the best from people tends to bring it out.
 say: "I'm telling you this because I know you can hit a high bar — the intro needs to be shorter. How can I help?"
 tip: Keep your voice warm and level, say the main point once, then pause for their reply.
