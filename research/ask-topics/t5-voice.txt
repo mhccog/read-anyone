@@ -20,7 +20,7 @@ src:
 
 ## t-too-fast | voice | I talk too fast or ramble
 q: talk too fast; speak too fast; rush; rambling; ramble; i ramble; nervous talking; slow down; get to the point
-n: vg-rate, vg-pause, vg-spark-point-link, ch-move-slower, vg-calm-pace, vg-m-clean-thinking
+n: vg-rate, vg-pause, vg-spark-point-link, ch-move-slower, vg-calm-pace, vg-m-clean-thinking, vg-m-para, vg-m-ccc
 b: Slow down in the places that matter, and know your point before you start. Vinh's rule is to vary your speed: quicker for excitement, slower for the important bit — then pause after it. Chase says slower speech and movement come across as calm and in control. For rambling, Vinh's Spark, Point, Link keeps you on track: a spark that grabs attention, the single point you want to make, then a link back to them. If you notice you've drifted, it's fine to say so and land it.
 say: "Let me get to the point — the main thing is this."
 tip: Breathe at every full stop, and slow right down on the one sentence you most want remembered.
@@ -30,7 +30,7 @@ src: Before We Forget How to Connect ch. 3, 15 · The Behavior Ops Manual p. 163
 
 ## t-quiet | voice | My voice is too quiet
 q: quiet voice; too quiet; soft spoken; people cant hear me; speak up; mumble; mumbling; louder; project my voice
-n: vg-volume, vg-instrument, vve-vocal-power, vg-practice
+n: vg-volume, vg-instrument, vve-vocal-power, vg-practice, vg-m-instrument-not-type
 b: Volume is a dial, so learn where yours sits and practise turning it. Vinh maps volume from 1 to 10: Whisper (1–2), Close Conversation (3–4), Everyday Leader (5–6), Projection (7–8) and Emergency (9–10). Ask three people where your normal volume sits — quiet speakers are often a 3 when the moment needs a 5. Then practise moving between zones. Breathe low so the sound comes from your body, not a strained throat. Vanessa adds control: a fuller, steady volume reads as capable.
 say: "Can everyone hear me okay at the back?"
 tip: Breathe low, open your mouth a little wider, and send your last word to the furthest person.
@@ -50,7 +50,7 @@ src:
 
 ## t-video | voice | How do I come across well on video calls?
 q: video call; zoom; teams call; online meeting; on camera; webcam; virtual meeting; video
-n: vg-video, vve-imagery, vg-expression, vve-triple-nod
+n: vg-video, vve-imagery, vg-expression, vve-triple-nod, vg-m-camera-room
 b: Bring a bit more of everything than you would in person. Vinh's checklist: camera on at hello, torso and hands in shot, good light and sound, and a little more energy than feels natural, since the screen flattens you. Let your face move — a blank face reads as "doesn't care". Vanessa notes your background and picture send warmth or competence signals too, so check what's behind you. Nod visibly while others talk. And for your key point, looking at the lens rather than the faces makes it feel like eye contact.
 say: "Can I jump in with one thought here?"
 tip: Look at the lens on your key sentence, smile, and speak about 10% more energetically than in person.

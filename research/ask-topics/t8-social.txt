@@ -110,7 +110,7 @@ src: Brooks 2014
 
 ## t-family | social | How do I talk better with my partner or family?
 q: partner; family; spouse; parents; kids; children; relationship; boyfriend; girlfriend; husband; wife; close people; people closest to me
-n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing
+n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing, ch-m-do-right
 b: Listen to them like someone new, and say the appreciation out loud. Vinh says listening is the bigger half of connection; ask yourself afterwards what seemed to matter most to them. Watch his traps — judging, advising, mind reading — which creep in most with people we know well. Chase's habit is to learn one new thing in every conversation, even with people you've known for years. Vanessa says thank people their way (words, time, help), and when they share a goal, get excited and help them dream it up.
 say: "I noticed how much effort you put into today — thank you."
 tip: Put your phone away, face them fully, and keep your voice soft and warm.
@@ -126,3 +126,12 @@ say: "Honestly, this month's been harder than I let on. How are things really wi
 tip: Say it quietly, pause after "honestly", then give them your full attention while they answer.
 short: Sort your friendships by energy, spend more time with the people who fuel you, and go first with something real.
 f: How do I make friends? || How do I make someone feel heard? || How do I go deeper in a conversation?
+
+## t-complainer | tough | Someone keeps complaining to me
+q: friend always complains; coworker complains; venting; negative person; moaning; complainer; they just vent; always negative
+n: vg-m-complainer, vve-m-platinum-rule, vg-tell-me-more, ch-m-do-right
+b: Let them finish first. Vinh's approach is to let a complainer take a full emotional breath: ask what's on their mind, then keep asking "What else?" until they've emptied it. Then ask what they think the main problem is, and finally make it practical with "How can I help?" That moves them from venting to thinking without you having to fix everything. If it still grates, Vanessa's Platinum Rule helps: ask how they would describe the situation, not how you would have handled it. And if the moaning turns into a heated topic, Chase would find common ground fast and save the rest for another day.
+say: "That sounds like a lot. What else is going on?"
+tip: Ask it slowly and mean it, and save "How can I help?" until they've run out.
+short: Let them empty out with "What else?", ask what the main problem is, then ask how you can help.
+f: How do I deal with a difficult or annoying person? || How do I make someone feel heard?

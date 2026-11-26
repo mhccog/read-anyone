@@ -931,3 +931,66 @@ u: Say "Hi, I'm ___." and let your voice drop on your name.
 r: vve-m-outbreath-hello
 f: How do I sound more confident? || How do I introduce myself?
 src: BigDeal with Codie Sanchez, Sep 2024 https://www.youtube.com/watch?v=Ijcnk2OHrhc
+
+## vve-m-platinum-rule | vve | tough | The Platinum Rule for difficult people
+a: difficult coworker; difficult people; they annoy me; i would never do that; frustrating person; understand someone
+s: Vanessa likes the Golden Rule but prefers what she calls the Platinum Rule: treat others as they would treat themselves. "I'd never do that" is true, and it's also beside the point, because they aren't wired like you. Ask instead: how would they see this situation?
+d: She pairs it with the Big Five personality traits, sketching where a difficult person sits on each so their behaviour becomes easier to predict, without trying to change who they are.
+u: Think of one person who frustrates you and ask: "How would they describe what happened?"
+r: vve-nut-job, vve-decoder
+f: How do I deal with a difficult person?
+src: Vanessa Van Edwards (YouTube), Apr 2019 https://www.youtube.com/watch?v=QCNbq-WwEUI&t=545
+
+## vve-m-name-story | vve | openers | Ask about the story behind their name
+a: what to say after hello; first thing to say; introductions; name; conversation starter; safe opener
+s: Everyone shares their name, so Vanessa suggests using it: "That's a lovely name. Is there a story behind it?" It's safe, it's personal without being intrusive, and it often leads to family, places and traditions.
+d: She checks every opener against one test: is it still safe? Don't jump levels too fast, especially with introverts. The goal is to be easy to talk to.
+u: Next time you're introduced, ask about the story behind their name.
+r: vve-name-game, vve-sparkers
+f: How do I start a conversation? || How do I remember names?
+src: Question Everything Podcast, Oct 2026 https://www.youtube.com/watch?v=w-1CLklUxLk&t=900
+
+## vve-m-warm-word | vve | confidence | One warm word changes how people see you
+a: linkedin headline; bio; how to describe myself; first impression online; warmth vs competence; email intro
+s: Vanessa's lab re-ran a classic 1946 study with hundreds of adults. Swapping one word, "cold" for "warm", in a description of a person changed everything: with "warm", 92% saw the person as generous; with "cold", 14%. Warmth lifted wisdom, humour and good nature too, and didn't lower competence.
+d: Her takeaway: we over-polish competence and undervalue warmth. Warmth works like an amplifier for every other good trait.
+u: Reread your bio or email sign-off and add one genuinely warm word that's true of you.
+r: vve-warmth-cues, vve-charisma
+f: What is charisma? || How do I make a good first impression?
+src: Vanessa Van Edwards (YouTube), Oct 2026 https://www.youtube.com/watch?v=XOiPENPP44o&t=64
+
+## vve-m-social-reps | vve | practice | Social reps: go to the social gym
+a: out of practice; talking to people feels harder; awkward after working from home; lost my social skills; rusty
+s: On Vanessa's channel she argues that every small chat at work, on campus or at the shop is a social rep. Fewer casual chats means fewer reps, so each conversation feels harder and matters more. Like the gym, you don't have to enjoy it; you go because it keeps you strong.
+d: An athlete warms up before game day. If an interview is your first face-to-face chat in weeks, you've skipped the warm-up.
+u: Before a big conversation this week, have two small chats first: the barista, a neighbour, a colleague.
+r: vve-m-practice-spots
+f: How do I get better at small talk?
+src: Vanessa Van Edwards (YouTube), Sep 2026 https://www.youtube.com/watch?v=guZRP6lgRYE&t=86
+
+## vve-m-practice-spots | vve | practice | Low-stakes places to practise
+a: where to practise social skills; safe practice; hairdresser; barber; small talk practice; build confidence slowly
+s: Don't practise on your boss first. Vanessa's low-pressure practice spots: get haircuts more often, because hairdressers and barbers are small-talk pros with a captive audience; and pop into a shop or café once a day instead of one big weekly trip.
+d: Try going back to the same person to go deeper each time, or try new ones to practise first impressions.
+u: Pick one daily spot this week and aim for one exchange beyond "thanks".
+r: vve-m-social-reps, vve-social-game-plan
+f: How do I get better at small talk?
+src: Vanessa Van Edwards (YouTube), Oct 2020 https://www.youtube.com/watch?v=gf5STE2VJKI&t=386
+
+## vve-m-energy-shortlist | vve | tough | A short list of people who don't get your energy
+a: can't stop thinking about someone; people who underestimate me; overthinking at night; someone who doubted me; let go
+s: Some people will underestimate you whatever you do. Vanessa keeps a short mental list of people who don't get her energy. When one pops into her head late at night, she thinks "No, thank you" and takes her attention back.
+d: It's a mental boundary, not a feud: nothing is said to them. It sits alongside saying no and setting boundaries in person.
+u: If someone keeps replaying in your head tonight, say "No, thank you" and turn to something you enjoy.
+r: vve-say-no, vve-m-relationship-audit
+f: How do I set boundaries?
+src: Vanessa Van Edwards (YouTube), May 2021 https://www.youtube.com/watch?v=7ZnaUW12Ypg&t=676
+
+## vve-m-script-dictate | vve | voice | Read a script without sounding like a robot
+a: reading a script; teleprompter; sound robotic; recording a video; reading aloud; presentation script
+s: Vanessa's script tips: dictate it instead of typing it, so it sounds like you; keep sentences and words short, and cut any word you'd never say out loud; smile on the lines that excite you, because a smile changes the sound of your voice.
+d: She says one fancy word she'd never use ruined take after take until it was cut.
+u: Next time you prepare a talk, record yourself saying it, then use the transcript as the script.
+r: vve-vocal-variety, vve-vocal-power
+f: How do I sound more confident?
+src: Vanessa Van Edwards (YouTube), Aug 2022 https://www.youtube.com/watch?v=ZiSEOPUvwiw&t=6

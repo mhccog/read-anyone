@@ -396,3 +396,27 @@ u: Tonight, score today's composure out of 10 and note one moment you rushed.
 r: ch-composure
 f: How do I stay calm? || How do I feel more confident?
 src: Doug Bopst podcast, Mar 2025 https://www.youtube.com/watch?v=d-ZzGfcitd0
+
+## ch-m-do-right | ch | tough | Do right instead of being right
+a: family argument; politics at dinner; holiday arguments; disagree with family; heated topic
+s: For heated family topics, Hughes suggests choosing to do right over being right. Find common ground fast, thank them for sharing, and ask to pick it up another time. If it really matters it will still matter later. You can dislike someone's view and still love them.
+d: He says you don't have to love everything about a person to love the person.
+u: Have one line ready: "We agree on this much. Thanks for telling me. Can we save the rest for another day?"
+r: ch-m-same-with-everyone
+f: How do I handle conflict? || How do I stay calm?
+src: Dr. Phil Podcast, Dec 2025 https://www.youtube.com/watch?v=tRudCrkv524&t=1714
+
+## ch-m-show-dont-tell | ch | story | Paint the picture, don't label it
+a: boring stories; describe; vivid; storytelling; presentation
+s: Hughes says people decide with the older, image-driven part of the brain, so give it pictures. Instead of "I was stressed", describe the clenched fists and the sweat-soaked shirt. Instead of saying someone was confident, show them striding in while heads turned.
+u: In your next story, swap one label (stressed, messy, confident) for what you actually saw.
+f: How do I tell better stories?
+src: 356labs podcast, Jun 2020 https://www.youtube.com/watch?v=05XW0fQQ178&t=1242
+
+## ch-m-authority-not-rank | ch | confidence | Authority isn't rank
+a: boss; junior; more confident than my manager; low status at work; leader
+s: Hughes says the biggest mistake is reading authority as status. The most junior person in the room can still carry real authority, built from confidence, discipline, leadership, gratitude and enjoyment. You can be more confident than your boss and still respectful.
+u: In your next meeting with someone senior, keep your pace slow and your manner warm, and drop any urge to shrink.
+r: ch-m-same-with-everyone
+f: How do I feel more confident?
+src: Easy Prey podcast, Jul 2023 https://www.youtube.com/watch?v=U0sTbFYbyW4&t=2227

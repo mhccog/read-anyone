@@ -495,3 +495,108 @@ u: Record five minutes today, watch it once, and write down three changes.
 r: vg-practical-magic, vg-instrument
 f: What is Practical Magic? || How do I become more self-aware?
 src: Lewis Howes, Nov 2026 https://www.youtube.com/watch?v=JyiGdb2SEMs || Mark Manson, Nov 2026 https://www.youtube.com/watch?v=10QFfl3GipI
+
+## vg-m-art-not-science | vg | ideas | Communication is an art, not a science
+a: does this work every time; formula; same advice different results; it worked once but not again; rules for communication; read the room
+s: Vinh used to treat communication like chemistry: louder voice plus bigger gestures equals influence, every time. In real rooms the same moves came across as confident in one place and too much in another, and a warm joke landed in one room and offended in the next. He now teaches principles, not rules.
+d: Art means reading the context, feeling the room and adjusting as you go. That's why he puts emotional intelligence above any formula for eye contact, gestures or tone.
+u: Before your next meeting, ask yourself: "Who's in this room, and how much energy suits them today?"
+r: vg-m-be-engaged, vg-instrument
+f: How do I read a room? || What's Vinh's approach to voice?
+src: Vinh Giang (YouTube), Apr 2026 https://www.youtube.com/watch?v=GNGv9Uh9fvo&t=911
+
+## vg-m-connection-mode | vg | confidence | Swap performance questions for connection questions
+a: self conscious; nervous before speaking; worried how i come across; in my head; performing; trying to impress
+s: In "performance mode" the questions in your head are all about you: Am I coming across well? Do they think I'm smart? Vinh switches to "connection mode" questions: What are they feeling? What aren't they saying? What would make them feel seen?
+d: He learned performance from magic and theatre and later realised he was speaking to impress, not to connect. Before a talk he reminds himself it isn't about him: if the message reaches one person, it's worth it. It feels uncomfortable at first because you lose your scripts and actually have to listen.
+u: Walking into your next conversation, ask yourself one connection question instead of "How am I doing?"
+r: vg-listening, vg-m-pause-clarify
+f: How do I stop being so self-conscious? || How do I listen better?
+src: Vinh Giang (YouTube), Apr 2026 https://www.youtube.com/watch?v=GNGv9Uh9fvo&t=270 || Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=vfu2zKpQjfE&t=513
+
+## vg-m-instrument-not-type | vg | confidence | Introvert or extrovert, the instrument is the same
+a: i'm an introvert; introverts speaking; shy; quiet person; am i an introvert; too quiet
+s: Vinh's vocal teacher asked him: would a world-class introvert pianist play differently from an extrovert one? No. Your voice and body don't care about your personality type. Being an introvert is about where you get your energy, not about how well you can speak.
+d: He admits he used to go easy on introverted students and let them stay quiet, and says he was only serving half his class. Better questions than "Am I an introvert?": Have I actually practised with my instrument? Am I letting who I was decide who I become?
+u: If you call yourself quiet, try one meeting this week at a notch more volume and see how it feels.
+r: vg-instrument, vg-m-stretch-range
+f: How do I find my voice? || How do I build confidence?
+src: Vinh Giang (YouTube), Apr 2026 https://www.youtube.com/watch?v=GNGv9Uh9fvo&t=638 || Jay Shetty Podcast, Aug 2026 https://www.youtube.com/watch?v=_BNnD_zgtMg&t=496
+
+## vg-m-complainer | vg | tough | When someone keeps complaining: "What else?"
+a: friend always complains; complainer; venting; negative coworker; they just moan; how to help someone who complains
+s: Vinh borrows a coaching approach for serial complainers. First let them take a full "emotional breath": ask what's on their mind, then keep asking "What else?" until they're done. Then ask what they think the main problem is. Finally make it practical: "How can I help?"
+d: It moves people from venting to thinking, and it's hard to keep complaining to someone who keeps asking good questions. You don't have to solve everyone's problems; you help them find their own answer.
+u: Next time someone vents, ask "What else?" twice before you offer anything.
+r: vg-tell-me-more, vg-m-pause-clarify
+f: How do I handle a difficult person? || How do I listen better?
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=qKzZDW5-UDs&t=500
+
+## vg-m-adrenaline | vg | confidence | Shaky hands? Burn off the adrenaline first
+a: shaky voice; hands shaking; nervous before presentation; adrenaline; interview nerves; stage fright
+s: Vinh says shaking hands, a wobbly voice and rushing usually come from spare adrenaline. Before a talk, interview or big meeting, burn it off: a brisk walk, 20 star jumps or a few push-ups. Then, before you answer a question, take a two to three second pause and breathe.
+d: Unspent adrenaline also makes speakers pace the stage for no reason and talk so fast their thinking can't keep up, which is where rambling starts.
+u: Before your next high-stakes moment, find a corridor and walk briskly for two minutes.
+r: vg-m-pause-clarify, vg-presence
+f: How do I calm my nerves before speaking?
+src: Vinh Giang (YouTube), Aug 2024 https://www.youtube.com/watch?v=6-shbSFc48E&t=1867 || Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=I8h2a2Pkzhs&t=135
+
+## vg-m-para | vg | story | Answer with PARA: Point, Action, Result, Ask
+a: ramble when answering; structure an answer; explain a decision; work update; how to answer clearly; framework
+s: Vinh compares an unstructured answer to a parcel arriving as loose parts: the listener has to assemble it. PARA puts it in a box. Point: your answer in one line. Action: what you did. Result: what came of it. Ask: invite the next step.
+d: It's one of several frameworks he uses, alongside 3-2-1, to turn thinking into words before you speak. Frameworks stop you speaking your thinking process out loud.
+u: Answer the next "Why did you...?" at work with one sentence each for Point, Action, Result and Ask.
+r: vg-m-clean-thinking, vg-321
+f: How do I stop rambling?
+src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=vfu2zKpQjfE&t=780
+
+## vg-m-small-slips | vg | confidence | Small slip, keep going; big slip, name it
+a: made a mistake presenting; tripped over words; forgot what to say; stumble on stage; embarrassed in a meeting
+s: Vinh's rule: if you don't make a big deal of a small slip, nor will the audience. Fix the word and carry on. But if something big happens, like a fall or a loud interruption, name it with a light line, because pretending it didn't happen makes everyone uneasy.
+u: Next time you trip over a word, just say the right word and keep going.
+r: vg-m-pause-clarify
+f: How do I handle mistakes when speaking?
+src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=Cu8NjyLtxhg&t=1229
+
+## vg-m-prime-the-change | vg | practice | Tell people close to you that you're practising
+a: family says i sound weird; friends notice i changed; partner reacts badly; breaking the mold; people who know me; trying new habits at home
+s: When Vinh's students go home speaking with more energy, partners often react badly: "Why are you talking like that?" He says it's because they gave no context, so others invent their own. Tell the people who know you best what you're practising and why, before you try it on them.
+d: Expect the clunky stage. Changing how you sound around people who know your old habits is harder than with strangers.
+u: Tell one person at home: "I'm practising speaking with more energy. Tell me if it feels odd."
+r: vg-competence-stages, vg-m-pick-three
+f: How do I practise these skills?
+src: Vinh Giang (YouTube), Sep 2024 https://www.youtube.com/watch?v=DOdcGwUQvJM&t=816
+
+## vg-m-pragmatic-mentors | vg | practice | Find mentors one or two steps ahead
+a: mentor; who to learn from; role models; networking with experts; how to get a mentor
+s: Vinh separates aspirational mentors (famous names who inspire you) from pragmatic mentors who are just one or two steps ahead. The pragmatic ones are more likely to reply, and they still remember the exact steps between where you are and where they are.
+u: Name one person a step or two ahead of you in a skill you want, and send them one specific question this week.
+r: vg-m-pick-three
+f: How do I practise these skills?
+src: Mamak Sessions Podcast, Nov 2023 https://www.youtube.com/watch?v=_He5Ct1hdeM&t=660
+
+## vg-m-camera-room | vg | voice | On camera, speak to a room of 10 to 20
+a: video calls; zoom energy; sound flat on camera; online meetings; camera presence; webinar
+s: On video calls people slump, and slumped sounds low energy. Vinh's guide for energy on camera: imagine 10 to 20 people in the room with you and speak to that room. Not a stadium, which looks over the top, and not one person on a sofa.
+u: In your next video call, sit up and pitch your hello to an imagined room of 15.
+r: vg-video, vg-m-be-engaged
+f: How do I come across well on video?
+src: Vinh Giang (YouTube), Aug 2025 https://www.youtube.com/watch?v=QBXLNEMv5so&t=1441
+
+## vg-m-pat | vg | confidence | Put on the spot? Use PAT: Pause, Ask, The one thing
+a: put on the spot; tough question; mind goes blank; ramble when nervous; answer quickly; say less
+s: Vinh's PAT framework for surprise questions. Pause for a couple of seconds instead of blurting. Ask a clarifying question, which shrinks a vague question into a smaller, clearer one and buys time. Then start your answer with "The one thing is...", which forces you to choose.
+d: He says answering instantly can make you look as if you put no thought in. A focused question gets a focused answer, in fewer words.
+u: Next time a question throws you, count two seconds, ask "Do you mean X or Y?", then give one thing.
+r: vg-321, vg-m-pause-clarify
+f: What do I do when I'm put on the spot?
+src: Vinh Giang (YouTube), Jun 2026 https://www.youtube.com/watch?v=35Q4krRIz9o&t=340
+
+## vg-m-ccc | vg | story | Explain anything with CCC: Context, Core, Connect
+a: explain something complex; over explaining; lose people; explain to my boss; make it simple; clear explanation
+s: For complex ideas, Vinh uses CCC. Context: set the scene and give the why before the what. Core: one main idea, said simply. Connect: show why it matters to this listener.
+d: In his example, the context is a launch with a tight deadline, the core is a request for extra editors, and the connect is finishing on time without burning out the team.
+u: Before your next update to your boss, write one line each for Context, Core and Connect.
+r: vg-m-para, vg-m-clean-thinking
+f: How do I stop rambling?
+src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=PiNN-HmHu7A&t=921
