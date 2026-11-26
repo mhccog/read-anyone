@@ -90,7 +90,7 @@ src: Conversation, Levels 1–3
 
 ## t-interesting | story | How do I be more interesting?
 q: be interesting; more interesting; boring person; im boring; i have nothing interesting; interesting to talk to
-n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease
+n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins
 b: The quickest way to be interesting is to be interested — Chase's aim is that the other person leaves feeling interesting. But it helps to have a few things ready to share too. Vinh suggests a "Story Bank" on your phone: whenever something moves you — frustration, surprise, pride — jot it down. Vanessa says arrive prepared with a couple of fresh stories and questions, and tease a good one ("Can I tell you something weird that happened?"). Drop the urge to impress; being relaxed and curious is more magnetic than being clever.
 say: "Can I tell you the strangest thing that happened to me this week?"
 tip: Lean in slightly and drop your volume a touch on the tease — it pulls people closer.

@@ -1,6 +1,6 @@
 ## t-end | endings | How do I end a conversation?
 q: end a conversation; end conversation; exit; leave a conversation; wrap up; wrap it up; get away politely; say goodbye; finish talking; walk away; leave politely; leave a party; leave the party; leave early; how to leave
-n: vve-exit, all-end-on-purpose, vve-thinking-of-you, ch-gratitude, vve-connector
+n: vve-exit, all-end-on-purpose, vve-thinking-of-you, ch-gratitude, vve-connector, vg-m-exit-one-more
 b: End on purpose, while it's still good — that's kinder than waiting for it to fizzle. Research by Mastroianni found most conversations don't end when either person wants them to, so you're probably doing them a favour. Vanessa's three-step exit: mention something in their future, give a specific compliment, then say what you're off to do. Chase counts gratitude among his core traits, and a quick thank-you leaves a warm last impression. If you can, introduce them to someone else on your way out, so nobody's left standing alone.
 say: "Good luck with the launch next week — I loved hearing about it. I'm going to grab a drink. Talk soon!"
 tip: Smile, keep the energy up through the last line, and actually move — don't hover after you've said goodbye.
@@ -20,7 +20,7 @@ src:
 
 ## t-join-group | social | How do I join a group conversation?
 q: join a group; join a conversation; group conversation; group of people; break into a group; walk up to a group; circle of people
-n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy
+n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy, vg-m-join-with-question
 b: Approach a group that's open, listen first, then add to what's already being said. Vinh's way in: hover near the group, catch someone's eye, wait for a natural gap, then add to the topic they're already on rather than changing it. Vanessa suggests a short, warm opener that connects to the setting. Once you're in, ask someone a question so the group naturally opens up.
 say: "Mind if I join you? This sounded too good to miss."
 tip: Approach from the side, smile at whoever's speaking, and keep your first line short and light.
@@ -50,7 +50,7 @@ src:
 
 ## t-friends | social | How do I make friends?
 q: make friends; making friends; friendship; new friends; lonely; loneliness; no friends; adult friends; find my people
-n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you
+n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions
 b: Show up repeatedly, go first, and assume people like you more than you think. Vanessa's approach: schedule regular social time, build shared contexts — a class, a club, a regular spot — and try small, low-key invitations. The liking gap research says people usually liked you more than you guessed, so ask again. Chase's go-first principle helps: share something real, and they'll find it easier to share back; people like imperfect people. Vinh adds that real struggles connect more than polished highlights. And reaching out is appreciated more than we expect.
 say: "I really enjoyed chatting last time — want to grab a coffee next week?"
 tip: Keep the invite specific and light, with a smile, and don't over-explain it.
@@ -80,7 +80,7 @@ src:
 
 ## t-date | social | What do I say on a date?
 q: date; first date; dating; romantic; flirting; flirt; crush; date conversation; second date; how to flirt; talk to girls; talk to guys; talk to women; talk to men; someone i fancy; attractive
-n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity
+n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity, vve-m-date-levels, vve-m-just-hey
 b: Be curious, show you're enjoying it, and go a little deeper as you go. Vanessa says your signals of liking are weaker than you think, so turn your warmth up: smile, lean in, react. Skip interview-style questions; start light, then move to goals and what matters to them, at their pace — her Conversation Blueprint. Vinh's High, Low, Buffalo is a playful way in: a high, a low and something random, and you go first. Meet their passions with curiosity, even the odd ones. If you'd like to see them again, say so — warmth plus directness is attractive.
 say: "I've really enjoyed this. What's something you're looking forward to right now?"
 tip: Lean in slightly, keep your voice warm and unhurried, and let the pauses breathe.
@@ -90,7 +90,7 @@ src:
 
 ## t-meetings | work | How do I come across well in work meetings?
 q: work meetings; meetings; meeting; speak up in meetings; contribute in meetings; team meeting; standup; workplace; colleagues; at work
-n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite
+n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq
 b: Speak early, keep it short, and land your point. Vinh's Spark, Point, Link keeps you tight: a quick hook, one clear point, then link it to what the meeting needs. Speaking in the first few minutes makes it easier to contribute later. Vanessa's competence cues help: sit up, hands visible, explanatory gestures. Chase says drop the hedges and say it once. When you share a win, Vinh suggests crediting the people who helped. And Vanessa's trick for opening your own meeting: "What's something good?" lifts the room.
 say: "Building on Sam's point — I think the key is the deadline. Can we decide by Friday?"
 tip: Lean in slightly, keep a steady pace, and let your pitch drop at the end of your point.
@@ -110,7 +110,7 @@ src: Brooks 2014
 
 ## t-family | social | How do I talk better with my partner or family?
 q: partner; family; spouse; parents; kids; children; relationship; boyfriend; girlfriend; husband; wife; close people; people closest to me
-n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing, ch-m-do-right
+n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing, ch-m-do-right, vve-m-year-end-questions
 b: Listen to them like someone new, and say the appreciation out loud. Vinh says listening is the bigger half of connection; ask yourself afterwards what seemed to matter most to them. Watch his traps — judging, advising, mind reading — which creep in most with people we know well. Chase's habit is to learn one new thing in every conversation, even with people you've known for years. Vanessa says thank people their way (words, time, help), and when they share a goal, get excited and help them dream it up.
 say: "I noticed how much effort you put into today — thank you."
 tip: Put your phone away, face them fully, and keep your voice soft and warm.
@@ -120,7 +120,7 @@ src:
 
 ## t-friend-energy | social | Some of my friendships drain me. What do I do?
 q: friends drain me; draining friendship; friend not happy for me; one upper; toxic friend; which friends to keep; relationship audit; friendships feel one sided; frenemy; close friends; relationships
-n: vve-m-relationship-audit, vve-m-one-uppers, ch-go-first, vg-vulnerability, ch-m-same-with-everyone, vve-m-subtle-drainers
+n: vve-m-relationship-audit, vve-m-one-uppers, ch-go-first, vg-vulnerability, ch-m-same-with-everyone, vve-m-subtle-drainers, vve-m-friend-signals, vve-m-social-battery
 b: Start by sorting, not cutting. Vanessa's relationship audit is a private list in three columns: people who give you energy, people who drain you, and the "meh" middle you see out of habit. That middle column quietly eats the time your heck-yes people deserve. Notice one-uppers too, whose good news is always bigger and bad news always worse; just stop taking your best news there first. Then invest where it can be mutual. Chase says the fastest way closer is to go first with something real, and Vinh agrees that a little vulnerability is what builds trust, so share a small true worry and see whether they meet you there.
 say: "Honestly, this month's been harder than I let on. How are things really with you?"
 tip: Say it quietly, pause after "honestly", then give them your full attention while they answer.

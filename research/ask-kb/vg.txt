@@ -685,3 +685,183 @@ u: In your next catch-up, count three things they share before you offer one of 
 r: vg-threads, vg-reflection
 f: How do I keep a conversation going?
 src: Vinh Giang (YouTube), Sep 2026 https://www.youtube.com/watch?v=nomDXFOCSdg&t=770
+
+## vg-m-exit-one-more | vg | exits | Leave with a reflection and one last question
+a: end a conversation; leave politely; wrap up a chat; get away without being rude; ending conversations
+s: Vinh's two-step exit. First, reflect back something they mentioned, to show you listened: "I have to try that pizza place." Then give a time limit and ask one last question about it: "I've got to jump into a meeting, but before I go, what should I order there?"
+d: Ending on their topic means the last thing they remember is you being interested in them.
+u: Next time you need to leave, pick one thing they mentioned and ask one final question about it.
+r: vg-threads, vg-last-word
+f: How do I end a conversation? || How do I get away from someone who won't stop talking?
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=216
+
+## vg-m-overarticulate | vg | voice | Exaggerate your mouth to speak more clearly
+a: mumble; speak clearly; articulation; diction; people ask me to repeat myself; accent clarity; enunciate
+s: Vinh says clarity starts with clear words before any framework. English is his third language, and he used to carry over mouth shapes from Vietnamese and Chinese, so "three" came out as "free". A speech pathologist told him to fix the words first. The drill: open any book at a random page and read aloud with exaggerated lip and mouth movements, five minutes a day.
+d: To level up, read with a pen held across your mouth, which makes your lips and tongue work harder. Take it out and your normal speech feels crisper.
+u: Read one page aloud tonight, over-moving your mouth on every word.
+r: vg-instrument, vg-m-vocal-image
+f: How do I sound more confident? || My voice is too quiet
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=702
+
+## vg-m-vocal-archetypes | vg | voice | Four voices: motivator, educator, coach, friend
+a: sound the same all the time; people don't take me seriously; people find me intimidating; boring speaker; adapt my voice; sound fake changing voice
+s: Vinh's four vocal archetypes at work. Motivator inspires. Educator teaches, slower, in steps. Coach pushes, firm and direct. Friend chats warmly. Problems come from being stuck in one: always friend, and people don't take you seriously; always coach, and they find you intimidating; always educator, and you sound like a lecture.
+d: Changing gear isn't fake. You already talk differently to a child, a boss and a mate. What looks fake is a sudden jump, so ease from one to the next. For "Tell me about yourself" in an interview, he starts in friend, then shows competence.
+u: Before your next meeting, decide which archetype you'll open in and which you'll move to.
+r: vg-instrument, vg-match-mirror-lead
+f: How do I adapt to different people? || My voice is monotone
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=919 || Coaching on stage, Jun 2026 https://www.youtube.com/watch?v=pD1pyFUIgpY&t=193
+
+## vg-m-headline-first | vg | confidence | Give senior people the result, not the process
+a: ramble to my boss; executives; senior leaders; overexplain at work; status update; get to the point
+s: Vinh says smart people often ramble because they think more detail means more value, or want to prove how hard they worked. Senior leaders usually want the distilled answer. Asked "How's the campaign going?", say "We're getting double our spend back. It's going well," and let them ask for the process if they want it.
+d: If you need a structure, he reaches for 3-2-1: three steps, two types, or the one thing.
+u: Write your next status update as one headline sentence, then stop.
+r: vg-321, vg-m-pause-clarify
+f: How do I talk to my boss or someone important? || I talk too fast or ramble
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=1251
+
+## vg-m-rehearse-three-ways | vg | practice | Rehearse in three rounds: read, improvise, hide cues
+a: rehearse a presentation; blank on stage; memorise a talk; presentation practice; forget what to say
+s: Vinh's answer to blanking out is better rehearsal, not less. Round one is a table read: read the whole talk aloud with full enthusiasm, even sitting down. Round two is an improv read: put the notes aside and deliver it from memory. When you lose your place, pause and practise finding it again. Round three is hiding a few key points where only you can see them.
+d: The effort of recalling it without notes is what makes it stick. If you go blank on the day, you've already practised calmly finding your way back.
+u: Do one improv run of your next talk with the notes face down.
+r: vg-m-practise-as-you-deliver, vg-m-cant-get-wrong
+f: How do I speak in front of a group? || Nerves before a big moment
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=1572
+
+## vg-m-interrupted-kindly | vg | tough | When someone keeps interrupting you
+a: keep getting interrupted; coworker talks over me; serial interrupter; interrupted in meetings; reclaim the floor
+s: Vinh starts by giving the benefit of the doubt: most interrupters fear forgetting a thought they think is valuable. If it keeps happening, he stops, looks at them, and stays calm and silent for three or four seconds. Then he says firmly, "Thanks for your input. Do you mind if I finish my thought, then I'll hand over to you?"
+d: If it still continues, talk privately. Say you know they don't mean it, explain that it undermines you in front of the team, and that you're raising it because you trust them. That beats complaining about them to colleagues. Also check your own voice and posture, since quiet, still speakers get cut off more.
+u: Next time you're cut off, try the calm three-second pause before you speak.
+r: vg-hard-to-interrupt, vve-interruptions
+f: I keep getting interrupted || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Sep 2026 https://www.youtube.com/watch?v=1rldib3f5yA&t=19
+
+## vg-m-meet-their-level | vg | listening | Listen to find their level, then meet them there
+a: explain to a junior; talk to seniors; jargon; people look confused; adapt to knowledge level; leader communication
+s: Vinh says leaders who don't listen talk to everyone at the same level, and people get lost. Start with an open question like "How has your journey here been?" and let them talk. A few follow-ups ("What's hard? What's easy?") show you where they are, so you can pitch to it.
+d: His old accountant talked over his head every month and never noticed his confused face. His new one sees a raised eyebrow and says, "Looks like I should simplify that." Listen with your eyes too.
+u: When you explain something today, watch for a confused look and offer to simplify.
+r: vg-m-check-level, vg-visual-radar
+f: How do I adapt to different people? || How do I explain something complex?
+src: Vinh Giang (YouTube), Oct 2026 https://www.youtube.com/watch?v=6JFOQrSrPy4&t=146
+
+## vg-m-breath-support | vg | voice | Nine minutes a day for breath support
+a: voice trails off; vocal fry; run out of breath when speaking; weak voice; voice exercise; breathing for speaking
+s: Many people start a sentence strong and trail into a creaky "vocal fry" because they run out of air. Vinh's nine-minute routine, three minutes each. First, breathe slowly through your nose into your belly with jaw, neck and shoulders relaxed. Second, breathe in the same way and let it out as a long steady hiss. Third, breathe in and count aloud on one breath.
+d: The aim is to give your last word as much air as your first. A steady stream of air is what gives your voice stamina, volume and resonance.
+u: Do three minutes of belly breathing and three of hissing before your next important call.
+r: vg-volume, vg-instrument
+f: My voice is too quiet || How do I sound more confident?
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=hIFCxzdSGfU&t=335
+
+## vg-m-review-right-after | vg | practice | Think of it too late? Review right after
+a: think of the comeback too late; not quick witted; slow in conversations; replay conversations; be funnier in the moment
+s: Vinh says being quick starts with the basics. When voice and body are second nature, you're calm and present instead of in your head. The other half is reviewing straight after: take five to ten minutes after a meeting to ask what you could have said or done better. Don't wait three days.
+d: At first the good idea arrives an hour later. With regular reviews, the gap shrinks to minutes, and eventually the idea comes while you're still talking. He also reviews his whole year each December to spot what to do more and less of.
+u: After your next meeting, spend five minutes writing what you'd say differently.
+r: vg-practical-magic, vg-m-pick-three
+f: I overthink conversations afterwards || How do I be funnier?
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=W-E6fqoKUrY&t=183
+
+## vg-m-speak-to-one | vg | voice | Speak to many as you would to one
+a: presenting to a group; audience connection; public speaking feels distant; group presentation; talk to an audience
+s: Coaching a speaker on stage, Vinh had him swap group language for singular: instead of "You all know what I mean?", ask "Have you been through that?" while looking at one person. Pair one sentence with one set of eyes, then move on. He also had him open in a warm, conversational tone before moving into a firmer coaching tone.
+d: He suggests using the stage in layers: start in the middle, step forward only for your key point, then step back. And watch for gestures, like a wagging finger, that can feel like talking down to a child.
+u: In your next talk, say one line to one person using "you", not "you all".
+r: vg-eye-contact, vg-movement
+f: How do I speak in front of a group? || How do I make someone feel heard?
+src: Vinh Giang (YouTube), Jun 2026 https://www.youtube.com/watch?v=pD1pyFUIgpY&t=472
+
+## vg-m-ask-for-time | vg | confidence | It's fine to ask for more time
+a: don't know the answer; put on the spot; hard question from boss; client question I can't answer; freeze when asked
+s: Vinh's three steps for a high-pressure question. Pause as long as you need, looking composed: glance aside, hand near your chin, not slouched or fidgeting. If nothing good comes after a few seconds, say so: "I'd love to give you a thoughtful answer. Can I come back to you after lunch?" If you do answer, give one thing, then ask "Want me to go deeper?"
+d: Answering instantly doesn't make you look smart. It can look as though you didn't think. People would rather wait for a useful answer than get a rushed one.
+u: Practise saying "Let me come back to you on that" so it feels natural when you need it.
+r: vg-m-pat, vg-321
+f: What do I do when I'm put on the spot? || How do I talk to my boss or someone important?
+src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=Bhn71mwOjsA&t=189
+
+## vg-m-acq | vg | confidence | Answer, context, question
+a: forget the question; ramble when answering; status update; answer clearly at work; project update
+s: Vinh's ACQ framework stops you losing the question halfway through. Answer in one clear sentence. Add a little context only if needed. Then ask a clarifying question such as "Do you need more detail?" For "Are we on track for Friday?": "Yes, we're on track. We started a bit late, but it fits next week's testing. Need more detail?"
+d: People usually want a quick status check, not every detail as proof you're on top of things.
+u: Use ACQ for the next question you're asked at work.
+r: vg-m-headline-first, vg-m-para
+f: How do I come across well in work meetings? || I talk too fast or ramble
+src: Vinh Giang (YouTube), Mar 2026 https://www.youtube.com/watch?v=aA3O-mczM_8&t=140
+
+## vg-m-pro | vg | confidence | Take a position: position, reason, open
+a: no opinion; always say I don't mind; indecisive at work; give my opinion; people pleaser at work; speak up with a view
+s: Vinh says staying neutral on everything ("I don't mind, whatever the team wants") feels safe, but people slowly stop asking for your view. His PRO framework: state your Position, give one Reason, then Open it up with a question. "My view is twice a week, because subscribers are up. What do you think?"
+d: He also warns against thinking out loud when people want a decision. Pause, settle on your answer, then deliver the final version, not the rough draft.
+u: The next time you're asked "What do you think?", give a position and one reason.
+r: vg-m-anchor-invite, vve-assertive
+f: How do I ask for what I want? || How do I come across more confident?
+src: Vinh Giang (YouTube), Mar 2026 https://www.youtube.com/watch?v=aA3O-mczM_8&t=540
+
+## vg-m-scar-not-wound | vg | story | Tell it from the scar, not the wound
+a: vulnerable story; cry when telling a story; share something personal; emotional story; overshare
+s: Vinh separates a wound, pain still raw, from a scar, pain you've processed. Told from a wound, a story overwhelms you and leaves listeners feeling they must comfort you. He learned this when he broke down mid-workshop telling a story about his grandmother. His fix is Test, Stabilise, Lead. Try it on trusted friends first, practise until you can feel it without being swept away, and make the lesson the focus.
+d: Emotion is fine. The point is that you guide it, so the audience leaves with the lesson and not just the heaviness.
+u: Before sharing a personal story, ask yourself: can I tell this calmly, and what's the lesson?
+r: vg-vulnerability, vg-relinking
+f: How do I tell a good story? || How do I go deeper and have meaningful conversations?
+src: Vinh Giang (YouTube), Jan 2026 https://www.youtube.com/watch?v=rJSG3Xyev94&t=304
+
+## vg-m-three-pass-review | vg | practice | Review a recording three ways
+a: record myself; watch myself back; self review; improve speaking; filler words; how do I sound
+s: Vinh's record-and-review routine: film five minutes of unscripted speaking, then wait a day so you're less harsh. Review it three ways. Listen only, with the screen face down, for your voice. Watch only, on mute, for your face and body. Then read a transcript with the ums and ahs left in, and highlight every filler.
+d: Separating sound, sight and words shows habits you'd miss watching normally. He still sends every fourth talk to a mentor for feedback.
+u: Record five minutes today and do the listen-only pass tomorrow.
+r: vg-m-pick-three, vg-practical-magic
+f: How do I stop saying "um"? || How do I get better at talking to people?
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=jv7CHnxEFTk&t=554
+
+## vg-m-join-with-question | vg | groups | Join a conversation with a question
+a: can't get a word in; friends talk over me; too polite to join; don't know the topic; feel ignored in groups
+s: Vinh says you don't need knowledge of the topic to join in. A question is a contribution: "How did you find this place?" opens a new angle and often leads somewhere personal. If you're too polite to get in, give people a signal, a small "Oh!" and a lift of the hand, so they can see you want to speak.
+d: He suggests a personal target: in every meeting or meal, ask at least one question and contribute at least one thing, so you're never invisible.
+u: At your next group chat, ask one question even if you know nothing about the topic.
+r: vg-entering-group, vg-high-low-buffalo
+f: How do I join a group conversation? || I'm shy at parties
+src: Vinh Giang (YouTube), Sep 2026 https://www.youtube.com/watch?v=-X13GINFYOY&t=97
+
+## vg-m-filler-drill | vg | practice | A three-step drill to cut "um"
+a: stop saying um; filler words; like and so; non words; sound clearer
+s: Vinh's three steps. Awareness: record ten unscripted minutes, get a transcript, and highlight your ums and fillers. Deliberate practice: speak for ten minutes while a friend claps every time you use one. His mentor used an air horn. Then bring it into daily conversation.
+d: A fun extra step: deliberately overdo the fillers in a practice run. Acting them out makes you much more aware of them.
+u: Ask a friend to clap at every "um" for five minutes of chat.
+r: vg-pause, vg-practice
+f: How do I stop saying "um"? || What should I practise every day?
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=3B5gmNKFqSY&t=136
+
+## vg-m-engagement-tools | vg | story | Beyond slides: tools that keep an audience with you
+a: audience not engaged; boring presentation; is my talk landing; keep attention presenting; webinar engagement
+s: Vinh says most presenters rely on content alone. His toolkit adds: questions (online, ask people to type A, B or C), a prop that shows the point, a short activity linked back to the message, a video, a story, or an analogy. In a 30-minute talk, pick one or two, not all of them.
+d: Activities work best when energy dips, such as later in the day. Asking people to choose A, B or C also tells you what's landing.
+u: Add one question or one prop to your next presentation.
+r: vg-storytelling, vg-boring
+f: How do I speak in front of a group? || They seem bored
+src: Vinh Giang (YouTube), Feb 2026 https://www.youtube.com/watch?v=Sh-se-i0afA&t=155
+
+## vg-m-match-weight | vg | voice | Match your delivery to the weight of the question
+a: too bubbly; too much energy; not taken seriously; serious answer; vary my energy; one note
+s: Coaching a lively speaker, Vinh noticed she brought the same bubbly energy to everything. For a weighty question, he had her open playful, then shift to stillness: fewer gestures, slower pace, longer pauses as she reached the meaning. He also had her cut the warm-up line ("Great question, I've been thinking about this") and start with the answer.
+d: Many people lock in one version of themselves that they think people like. Showing a stiller, deeper side when it fits gives your answer real weight.
+u: Next time you're asked something serious, slow down and let your hands rest for the key line.
+r: vg-presence, vg-m-vocal-archetypes
+f: How do I adapt to different people? || How do I sound more confident?
+src: Vinh Giang (YouTube), Feb 2026 https://www.youtube.com/watch?v=MZAHghIDtX8&t=595
+
+## vg-m-explain-loop | vg | story | Explaining is its own skill: capture, structure, practise, repeat
+a: can't explain simply; expert but bad at explaining; overcomplicate; explain my work; explain something complex
+s: Vinh says knowing a topic and explaining it are separate skills. Many experts have done thousands of hours of learning and almost no explaining. His loop: capture everything you know on paper, structure it into a simple order, practise saying it aloud, then refine it and repeat.
+d: Messy speaking usually comes from messy thinking. Putting your thoughts on paper first is what makes the spoken version clear.
+u: Pick one thing you know well, write it out, and explain it aloud in two minutes.
+r: vg-m-ccc, vg-m-clean-thinking
+f: How do I explain something complex? || I talk too fast or ramble
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=Rj5W40LjspA&t=160

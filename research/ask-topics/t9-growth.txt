@@ -10,7 +10,7 @@ src:
 
 ## t-daily | growth | What should I practise every day?
 q: practise every day; practice every day; daily practice; exercises; drills; practice routine; voice exercises; warm up; train myself; habit
-n: vg-practice, vg-melody, vg-321, vg-story-bank, vg-practical-magic, ch-one-new-thing, vve-m-practice-spots, vg-m-impromptu-drill
+n: vg-practice, vg-melody, vg-321, vg-story-bank, vg-practical-magic, ch-one-new-thing, vve-m-practice-spots, vg-m-impromptu-drill, vg-m-three-pass-review
 b: Five minutes of voice and one small real-world rep. Vinh's daily practice: a siren (slide from your lowest note to your highest and back), a few minutes reading aloud with pauses instead of fillers, and one tiny rep like a "Good morning!" with eye contact and a smile. Practise his 3-2-1 for off-the-cuff answers — three steps, two types, or one thing. Add one story a day to your Story Bank. Chase's addition: in one real conversation, learn one new thing about the person.
 say: "Good morning! How's your day going so far?"
 tip: Record one practice a week and listen back — it's the fastest way to hear progress.
@@ -60,7 +60,7 @@ src:
 
 ## t-gears | growth | How do I adapt to different people?
 q: adapt; different people; read the room; gears; style; introvert; extrovert; personality types; adjust to people; versatile
-n: vg-what-they-want, vg-match-mirror-lead, vve-speed-read, vve-verbal-chameleon, ch-decision-style
+n: vg-what-they-want, vg-match-mirror-lead, vve-speed-read, vve-verbal-chameleon, ch-decision-style, vg-m-vocal-archetypes, vg-m-meet-their-level
 b: Notice what they want, then shift gears. Vinh says most people want one of four things from a conversation: information (be clear and short), connection (warmth), harmony (keep the peace) or fun. Match their pace first, then lead gently. Vanessa adjusts to personality — more detail for a planner, more novelty for someone open — and balances warm words ("thanks", "together") with competent ones ("plan", "results") to suit them. Chase notes people decide for different reasons: practicality, value, novelty or what others do. You don't need one style; you need range.
 say: "Do you want the quick version or the full story?"
 tip: Ask with a smile, then match their answer in your pace and how much detail you give.

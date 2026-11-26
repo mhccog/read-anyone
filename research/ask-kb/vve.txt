@@ -1003,3 +1003,228 @@ u: Think of who you'd tell good news to first, and who you'd avoid. Spend more t
 r: vve-m-one-uppers, vve-m-relationship-audit
 f: Some of my friendships drain me. What do I do?
 src: The Unplanned Podcast, Mar 2025 https://www.youtube.com/watch?v=a-BhvjQ5r38&t=961
+
+## vve-m-face-at-rest | vve | body | Check what your face does at rest
+a: resting face; people think I'm angry; people think I'm sad; look bored when listening; neutral face; look unapproachable
+s: Vanessa's mirror check: relax completely and look at your face at rest. Mouth corners that turn down read as sad. Vertical lines between the eyebrows read as angry, even when you feel fine. Some people also default to a slight frown or a wrinkled nose without knowing it.
+d: She learned this the hard way. On a video podcast she was listening hard, and the host told her she looked bored. Her resting face just looks low. You don't need to hold a smile all day. When it matters, at an interview, a networking event or the break room, lift the corners of your mouth a touch and relax your brow. It's a muscle, so practise it.
+u: Tonight, look at your relaxed face in a mirror for ten seconds and note one thing to soften when it counts.
+r: vve-danger-cues, vve-m-own-baseline, vg-expression
+f: How do I make a good first impression? || How do I come across well on video calls?
+src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=_YeeqlqlAtc&t=16
+
+## vve-m-compliment-both-ways | vve | warmth | Compliments lift the giver too
+a: give more compliments; afraid a compliment is awkward; compliment feels weird; should I say something nice
+s: Vanessa shares research on the warmth and competence model. Giving a sincere compliment raised how warm and competent both people seemed, the giver as well as the receiver. Yet people give far fewer compliments than they think of, mostly because they fear it will be awkward. The research says it usually goes better than we expect.
+d: Skip the obvious. Someone praised for the same thing over and over stops hearing it. Be specific, and praise what they value or worked hard at.
+u: Give one small, specific compliment today that you'd normally keep to yourself.
+r: vve-compliments, vve-signal-liking
+f: How do I give a good compliment? || How do I be more likeable?
+src: Vanessa Van Edwards (YouTube), Feb 2026 https://www.youtube.com/watch?v=MOre3dRqHlA&t=31
+
+## vve-m-social-battery | vve | groups | Know your social battery
+a: social battery; drained after socialising; introvert energy; parties drain me; how long can I socialise; recharge
+s: Vanessa checked the popular claim that introverts have exactly 2.3 hours of social energy and couldn't find the research behind it. The useful point stands, though: everyone's battery is different. Work out your own. How long can you last at a loud party compared with dinner with close friends? Who and what fills you up, and who drains you?
+d: Then plan around it. If an event will drain you fast, plan recharge time, bring someone who lifts your energy, or steer toward topics you enjoy. Choose settings that help too, like a walk or a meal you love instead of a plain coffee. She calls these your "battery packs".
+u: Before your next big social event, pick one battery pack: a person, a topic or a setting that gives you energy.
+r: vve-social-game-plan, vve-m-relationship-audit
+f: I'm shy at parties || Some of my friendships drain me. What do I do?
+src: Vanessa Van Edwards (YouTube), Feb 2026 https://www.youtube.com/watch?v=tfGTuKVALGM&t=0
+
+## vve-m-ask-preferences | vve | groups | Ask how people like to work
+a: psychological safety; team trust; new colleague; manager tips; how to work with someone; tense working relationship
+s: Vanessa's first step to psychological safety is the simplest: ask about preferences. Do they like to brainstorm by email or in person? Do they want the agenda ahead of time to think it over? Do they prefer a quick call or a message? Many people who feel unsafe at work have had their preferences ignored before.
+d: Asking shows you want to meet them where they work best. For someone you want to invest in more deeply, she suggests you both take a free Big Five personality quiz and talk through your results together.
+u: Ask one colleague this week: "Do you prefer a quick call or a message when I need something?"
+r: vve-speed-read, vve-attunement
+f: How do I adapt to different people? || How do I come across well in work meetings?
+src: Vanessa Van Edwards (YouTube), Dec 2025 https://www.youtube.com/watch?v=xqriEYexh1k&t=5
+
+## vve-m-warm-voice | vve | voice | Warm voice comes from what you say
+a: warm voice; sound cold; sound robotic; voice warmth; sound more human; sound rehearsed
+s: Vanessa says the easiest way to warm up your voice is through content, not technique. Talk about real feelings: something that made you happy, sad or amazed. Tell a story rather than reciting points. Choose material you truly believe helps people, and the conviction comes through in your voice.
+d: The body helps too. Keep space between your ears and shoulders and between your arms and torso, so you can breathe deeply. Add pauses, since you'll breathe naturally in them, and slow down.
+u: In your next talk or pitch, swap one list of points for a short story you actually care about.
+r: vve-m-outbreath-hello, vve-vocal-variety, vve-permission-warmth
+f: My voice is monotone || How do I sound more confident?
+src: Vanessa Van Edwards (YouTube), Oct 2025 https://www.youtube.com/watch?v=Jp2SBS1LTuk&t=37
+
+## vve-m-charged-talks | vve | tough | Three moves for an emotionally charged talk
+a: heated conversation; emotional conversation; argument getting heated; they're upset; I'm getting worked up; tense discussion
+s: Vanessa's three moves. First, pause when either of you is in fight-or-flight: suggest picking it up later in the week, or take a short break for a coffee. Second, go back to what you agree on, like the final goal, and build from there. Third, get to next steps quickly so the talk moves forward, not round in circles.
+d: You can hear when the other person is charged, from a shaky voice or tense face, even if you're calm. That's a good moment to offer the pause.
+u: Next time a talk heats up, ask "What do we agree on here?" before you argue the next point.
+r: vve-calm, vve-high-stakes, vg-situation-not-person
+f: How do I disagree without a fight? || How do I calm down someone who's angry?
+src: Vanessa Van Edwards (YouTube), Oct 2025 https://www.youtube.com/watch?v=JqRSXU3CteI&t=0
+
+## vve-m-friend-signals | vve | groups | Early signs a new friendship may not suit you
+a: new friend; is this a good friend; friendship red flags; one-sided friendship; flaky friend; who to be friends with
+s: Vanessa lists patterns worth noticing in a budding friendship. They never ask you anything back. Every story is about money, status or name-dropping. Nothing is ever their responsibility. Every part of their life is in conflict. They say yes and then cancel or turn up very late. They're unkind to servers or drivers.
+d: Her bonus check is your own body. Do you look forward to seeing them, or feel a knot when their message pops up? Notice patterns over time, not one bad day, and use them to decide where to put your energy, not to judge the person.
+u: Think of a new friendship and ask yourself honestly: do I look forward to seeing them?
+r: vve-m-relationship-audit, vve-m-subtle-drainers, vve-friends
+f: How do I make friends? || Some of my friendships drain me. What do I do?
+src: Vanessa Van Edwards (YouTube), Aug 2025 https://www.youtube.com/watch?v=tEWEss2s4uA&t=2
+
+## vve-m-host-easy | vve | groups | When you host, make connecting easy
+a: hosting a party; wedding guests; event icebreakers; guests don't know each other; hosting tips; planning an event
+s: When Vanessa hosts, her main worry is whether guests will find it easy to connect, so she builds that in. At her wedding, every table had a folded paper game with conversation starters inside. At her event, she set rounds of questions and hid starters around the room.
+d: She also thinks about guests who like structure. Even at her wedding there was a printed agenda for the people who feel calmer knowing what's next.
+u: For your next gathering, put a few good questions on the table or in a game.
+r: vve-connector, vve-sparkers
+f: How do I introduce people? || How do I make friends?
+src: Vanessa Van Edwards (YouTube), Jul 2025 https://www.youtube.com/watch?v=OfMzSg5wocE&t=27
+
+## vve-m-feature-story | vve | listening | Listen as if they'll be in your next book
+a: get curious; find people interesting; bored by people; overthinking in conversations; stuck in my head; be more curious
+s: Vanessa says one sign of emotional intelligence is being able to get curious about almost anyone. When she gets trapped in her own head, she plays a trick. She tells herself this person has a story she'll want to feature in her next book, so she has to find it.
+d: That changes the questions you ask, because now you're hunting for something. You can also imagine you're about to introduce them to a friend and need one great fact.
+u: In your next conversation, tell yourself they have a story worth retelling, and look for it.
+r: vve-treasure, vve-narrative-hints
+f: How do I become a better listener? || How do I make small talk less boring?
+src: Vanessa Van Edwards (YouTube), Jul 2025 https://www.youtube.com/watch?v=QVREqmBZacM&t=25
+
+## vve-m-name-it-precisely | vve | ideas | Name the feeling precisely
+a: emotional intelligence; understand my feelings; name emotions; feel angry all the time; emotional vocabulary; self awareness
+s: Vanessa sees emotional intelligence partly as noticing what you feel while you feel it, instead of shutting it down. A wider vocabulary helps. Is it anger, or frustration, disappointment or irritation? Each means something slightly different, and naming it exactly helps you understand it and choose what to do.
+d: She also keeps a "failure file". For each mistake, big or small, she writes what happened, why, and what she learned, which turns failures into lessons.
+u: The next time you feel "angry", pause and pick a more exact word.
+r: vg-undercurrent, vve-calm
+f: Someone is upset — what do I say? || I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube), Jul 2025 https://www.youtube.com/watch?v=QVREqmBZacM&t=150
+
+## vve-m-larger-mission | vve | groups | Help each person see their part in the mission
+a: leadership; motivate my team; team feels unimportant; family mission; make people feel valued at work
+s: Vanessa tells a well-known story from a NASA visit. A janitor asked what he did said he was helping put a man on the moon. Her leadership lesson is that leading isn't about your own big impact. It's helping every person, at work or at home, see how their part, however small, matters to the bigger goal.
+d: She openly admits the photo she used for the story was AI-generated. The story is real; there was simply no picture of it.
+u: Tell one person this week how their work connects to the bigger goal.
+r: vve-pygmalion, vve-appreciation
+f: How do I thank someone properly? || How do I come across well in work meetings?
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=un55rH7aYXc&t=14
+
+## vve-m-just-hey | vve | openers | The simplest opener: "Hey"
+a: approach someone I like; pickup line; talk to someone attractive; approach at the gym; flirting opener; dating opener
+s: Asked how to approach someone you're interested in, Vanessa's answer is a warm, simple "Hey." If they're taken or not interested, you both move on with no awkwardness. If they're interested, they'll say hey back and the door is open. It works for anyone.
+d: Add a small head tilt if you like, as it signals engagement. The simpler the opener, the less there is to go wrong.
+u: Next time you'd like to talk to someone, try a relaxed "Hey" and see what comes back.
+r: vve-head-tilt, vve-break-script
+f: How do I start a conversation? || What do I say on a date?
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=Kw6W1TlTnz8&t=47
+
+## vve-m-greeting-signals | vve | body | Signal hug or handshake clearly
+a: awkward hug; hug or handshake; bad handshake; greeting someone; how to shake hands; handshake tips
+s: Vanessa says awkward greetings come from mixed signals. If you want a hug, come in with both palms open and your chest toward them. If you want a handshake, turn your body slightly to the side and offer one hand. If they angle away, that's your cue to switch to a handshake.
+d: For the handshake: thumb up, hand vertical, never flipped on top. Keep your hand dry (holding a drink in a napkin helps), squeeze firmly but not hard, and give one to three pumps. A wave or fist bump is fine if you'd rather not touch.
+u: At your next greeting, decide first, hug or handshake, and make your body say it.
+r: vve-power-cues, vve-warmth-cues
+f: How do I make a good first impression? || What should my body be doing?
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154
+
+## vve-m-space-touch | vve | body | Space, eye contact and touch: the top pet peeves
+a: standing too close; close talker; too much eye contact; personal space; touchy person; nonverbal pet peeves
+s: In a poll of about 6,000 of Vanessa's followers, standing too close was the top nonverbal pet peeve. Her guide: about 18 inches is the closest, and around three feet is more comfortable. Space norms vary by culture, so watch where people stand. Also aim for roughly 60 to 70 percent eye contact in Western settings, not 100.
+d: She's a natural arm-toucher, so she now reaches out and stops just short, a "hover". It shows warmth without crossing a boundary. Her eye-contact check: if you notice their eye colour, you're making enough.
+u: In your next chat, check your distance and try noticing their eye colour.
+r: vve-danger-cues, vg-eye-contact
+f: How much eye contact should I make? || What should my body be doing?
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=7
+
+## vve-m-mute-listening | vve | body | Look engaged on mute
+a: video call listening; look engaged on zoom; on mute; look interested in meetings; online meeting body language
+s: Vanessa says most people look bored on mute, even when they aren't. Her listening cues: raise your eyebrows when something's interesting, mouth a silent "wow", lean toward the camera, and narrow your lower lids slightly as if focusing on something good. Finish with a slow triple nod or a head tilt.
+d: The speaker's eye goes to whoever looks most engaged on the grid, so they'll start speaking to you. The speaker feels good, and you look good.
+u: In your next video call, give the speaker one clear eyebrow raise when they make a good point.
+r: vve-triple-nod, vve-head-tilt, vg-video
+f: How do I come across well on video calls? || How do I show I'm listening with my body?
+src: Vanessa Van Edwards (YouTube), May 2025 https://www.youtube.com/watch?v=Gf6p_TemxME&t=36
+
+## vve-m-interested-wins | vve | warmth | Be interested to be interesting
+a: impress people; be interesting; feel boring; trying too hard; make a good impression; clever person in the room
+s: Vanessa tells a famous story of two rival British politicians. A woman who dined with each said that after sitting with Gladstone she thought he was the cleverest person in England. After sitting with Disraeli, she thought she was. Disraeli made her feel interesting, and Vanessa's point is that's what wins people.
+d: Don't worry about being the funniest or smartest in the room. Arrive curious, ask good questions and show empathy.
+u: At your next gathering, aim to leave one person feeling clever, not to look clever yourself.
+r: vve-at-ease, vve-tell-me-more
+f: How do I be more interesting? || How do I be more likeable?
+src: Vanessa Van Edwards (YouTube), Apr 2025 https://www.youtube.com/watch?v=DLxYiSym1c0&t=6
+
+## vve-m-friend-questions | vve | deeper | Questions that help you know a friend better
+a: questions for friends; get to know a friend; deepen a friendship; fun questions; friend date questions
+s: Vanessa's friend questions: What was your best birthday ever? What's your favourite place in the world? What was your first concert? What are your biggest pet peeves? What's your guilty pleasure? What was the best gift you ever got, and the worst? Are you an introvert, extrovert or in between? How do you feel most misunderstood?
+d: Many answers are useful later. A favourite place shows you how they recharge. The birthday answer quietly gives you ideas for their next one. The misunderstood question surprised her with almost every friend she asked.
+u: Ask a friend two of these this week, starting with the light ones.
+r: vve-pq-misunderstood, vve-friends
+f: How do I make friends? || What are good questions to ask?
+src: Vanessa Van Edwards (YouTube), Mar 2025 https://www.youtube.com/watch?v=0SqXjWXxXrw&t=0
+
+## vve-m-date-levels | vve | deeper | Move a date past the basics
+a: second date; first date questions; date conversation; get to know someone romantically; boring date; dating questions
+s: Vanessa describes three levels of knowing someone. Level one is basics: job, hometown. A bad second date never leaves it. Level two is what drives and worries them: "What's your big goal this year?" "Are you learning anything right now?" "What's on your bucket list?" Level three is the story they tell about themselves: "Who's your role model?" "What shaped who you are?"
+d: Don't rush to level three. Hint at it once level two is going well, perhaps by the third date.
+u: On your next date, swap one basic question for "What excites you most in your life right now?"
+r: vve-archetypes, vve-go-deeper
+f: What do I say on a date? || How do I go deeper and have meaningful conversations?
+src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0
+
+## vve-m-year-end-questions | vve | deeper | Year-end questions to ask each other
+a: new year questions; new year's eve conversation; reflect on the year; year in review; dinner party questions
+s: Vanessa's year-end prompts, for yourself, a partner or friends: What did you learn about yourself this year? What habit did you form, or break? What was the highlight, and the low point? What surprised you with joy? What risk did you take? What was your most meaningful conversation? How do you want to feel this time next year?
+d: Two she likes: who were the five people you spent most time with this year, and who would you like it to be next year?
+u: Pick three of these for your next dinner with friends or family.
+r: vve-dreambuilding, vve-pq-goal
+f: How do I talk better with my partner or family? || How do I go deeper and have meaningful conversations?
+src: Vanessa Van Edwards (YouTube), Dec 2024 https://www.youtube.com/watch?v=GVlWrMOLcIA&t=22
+
+## vve-m-meeting-first | vve | confidence | Get heard in meetings: go first, say something new
+a: speak up in meetings; ideas ignored in meetings; introvert at work; shy in meetings; get credit for ideas
+s: Vanessa's meeting tips for quieter people. Volunteer to go first, because early ideas get referred back to, and credited, all meeting long. When you speak, add something new rather than "just building on what they said". Use a downward tone and don't apologise first. And use the start and end of meetings, when people remember most and the chat is easier.
+d: Arriving a few minutes early to chat, or staying to wish people well, counts as time in the meeting with far less pressure.
+u: In your next meeting, put your hand up to go first, or say one new idea in a steady, downward tone.
+r: vve-confident-language, vg-m-anchor-invite
+f: How do I come across well in work meetings? || How do I sound more confident?
+src: Vanessa Van Edwards (YouTube), Dec 2024 https://www.youtube.com/watch?v=Sf-LTFL_kHQ&t=5
+
+## vve-m-subject-lines | vve | ideas | Email subject lines people want to open
+a: email subject line; emails ignored; write better emails; follow up email; work email tips
+s: After writing thousands of newsletters, Vanessa's first rule is to drop generic subject lines like "Follow up", "Meeting" or "Overview". People open those on autopilot, if at all. Instead, either put your main point in the subject, so they know what's coming before they open it, or make it intriguing: a question, a teaser or a surprise.
+d: Keep the intrigue honest, not clickbait. You want people to feel good when your name appears in their inbox.
+u: Rewrite the subject line of your next email so it states the main point.
+r: vve-primary-value
+f: How do I text better? || How do I ask for what I want?
+src: Vanessa Van Edwards (YouTube), Nov 2024 https://www.youtube.com/watch?v=ciTDW24wsrs&t=24
+
+## vve-m-past-relationship | vve | tough | Answering "Tell me about your last relationship"
+a: talk about my ex; last relationship question; dating questions about exes; awkward date question
+s: Vanessa's three-part answer. Start by saying you won't go into too much detail, which protects everyone's privacy. Then share two or three things you learned or how you grew. End with what you hope for next, such as a best friend with similar values.
+d: It works whether the relationship was good or bad, and it helps you reframe the past for yourself too.
+u: Draft your three lines now, so a date doesn't catch you off guard.
+r: vve-m-name-statement, vve-fears
+f: What do I say on a date? || What do I do when I'm put on the spot?
+src: Vanessa Van Edwards (YouTube), Dec 2024 https://www.youtube.com/watch?v=fcyJzW5mKdU&t=5
+
+## vve-m-pause-is-normal | vve | confidence | A short pause before you answer is normal
+a: talk too fast; rush my answers; afraid of silence; need time to think; lose my train of thought
+s: Vanessa says being fine with pausing took her a long time and was a confidence issue. It's okay to say "Let me think about that for a second." Large studies of real conversation suggest a one to two second pause before replying is normal. It feels like five seconds to you but sounds natural to them.
+d: Taking that space reads as intelligence and confidence, not hesitation.
+u: In your next conversation, take one full breath before you answer a question.
+r: vg-m-pause-clarify, vg-pause
+f: What do I do when I'm put on the spot? || I talk too fast or ramble
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=755
+
+## vve-m-ramble-know-a-lot | vve | confidence | Rambling? It's because you know a lot
+a: ramble; I ramble; overexplain; can't explain simply; smart people ramble; curse of knowledge
+s: Vanessa calls rambling the curse of smart people: when you know a subject well, it's hard to explain to someone who doesn't. When you catch yourself rambling, don't get annoyed at yourself. Tell yourself, "That's because I know a lot. I just need to simplify."
+d: Being kind to yourself in the moment gets you back on track faster than an inner scolding.
+u: Next time you hear yourself ramble, think "I know a lot", then give the one-line version.
+r: vve-confident-language, vg-321
+f: I talk too fast or ramble || I talk too much
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=1361
+
+## vve-m-shared-goals | vve | tough | You don't have to like someone to talk well
+a: don't like my coworker; difficult colleague; work with someone I dislike; can't fake friendly; small talk with someone I don't like
+s: Vanessa's view: you can have a productive conversation without liking someone, and you can't fake liking. So aim for effective, not friendly. Build warmth through shared goals: industry news, the next quarter, a prediction you can debate. That's real common ground, not forced chat about their kids.
+d: She dropped "how to be instantly likable" as a book subtitle when she realised people can work well together without being friends.
+u: With someone you find hard, open with a shared goal: "What do you think of the new plan?"
+r: vve-m-platinum-rule, vve-curious-critical
+f: How do I deal with a difficult or annoying person? || We have nothing in common
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=1366
