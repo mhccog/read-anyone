@@ -1,6 +1,6 @@
 ## t-nervous | confidence | I get nervous meeting people
 q: nervous; i get nervous; nervous meeting people; anxious; anxiety; social anxiety; scared to talk to people; butterflies; nerves; shaky voice; heart racing; scared
-n: ch-nervous-excited, ch-composure, ch-acss, ch-move-slower, vg-presence, all-assume-liked, ch-role, ch-performance-mode, all-label-feeling, vve-m-nervous-laugh-rule, vg-m-social-ladder, vve-m-stop-replace-thought, vve-m-self-soothing-touch, vve-m-name-the-voice
+n: ch-nervous-excited, ch-composure, ch-acss, ch-move-slower, vg-presence, all-assume-liked, ch-role, ch-performance-mode, all-label-feeling, vve-m-nervous-laugh-rule, vg-m-social-ladder, vve-m-stop-replace-thought, vve-m-self-soothing-touch, vve-m-name-the-voice, vg-m-excitement-label
 b: Nerves aren't a sign you're bad at this — they're just energy looking for a job. Give it one. First, name it to yourself ("nerves, noted") and then call it excitement; Chase leans on this, and research on reappraising anxiety backs it. Second, slow your body down: Chase's rule is to move no faster than you would in a swimming pool, and Vinh adds that stillness stops your body leaking the jitters. Third, take the spotlight off yourself. Give yourself a job, like "help them feel interesting", and go in assuming they already like you a little — Vanessa's point is that they usually do.
 say: "Hi, I’m [your name] — I don't know anyone here yet. How do you know the host?"
 tip: Breathe out slowly before you walk up, then say your first sentence a notch louder than feels natural. Volume steadies a shaky voice.
@@ -30,7 +30,7 @@ src: Before We Forget How to Connect ch. 9 · School of Greatness interview (loo
 
 ## t-fake | confidence | New habits feel fake
 q: feels fake; fake; unnatural; inauthentic; not me; awkward practising; feels weird; cringe; trying too hard; forced
-n: vg-competence-stages, vg-practice, vg-instrument, vg-tonality, vg-m-prime-the-change, vg-m-social-ladder, vg-m-practised-shy
+n: vg-competence-stages, vg-practice, vg-instrument, vg-tonality, vg-m-prime-the-change, vg-m-social-ladder, vg-m-practised-shy, vve-m-intent-not-trick
 b: Feeling fake is exactly what learning feels like, so treat it as a sign of progress. Vinh's line is that a new habit feels fake only because it's unfamiliar — your "natural" voice and manner are just habits you picked up growing up. He uses the four stages of competence: the clunky, thinking-about-it stage is where most people quit, right before it turns automatic. Two things make it easier. Practise on "neutral ears" first — a barista, a shop assistant — before people who know your old style. And decide who you're becoming ("I'm someone who speaks calmly") so each attempt counts as a vote for it.
 say: "I'm working on speaking up more — if you see me try, give me a nod."
 tip: When it feels strange, say "unfamiliar, not fake" in your head and finish the sentence anyway.
@@ -40,7 +40,7 @@ src: @askvinh, four stages of competence · School of Greatness interview (neutr
 
 ## t-overthinking | confidence | I overthink conversations afterwards
 q: overthinking; overthink; replay conversations; did they like me; said something stupid; cringe afterwards; awkward afterwards; rumination; they dont like me
-n: all-liking-gap, vve-disliked, ch-limiting-beliefs, vg-relinking, vve-signal-liking, vg-m-review-right-after, vg-m-arena-feedback, vve-m-should-check, vve-m-stop-replace-thought, vve-m-inner-critic-coach, vve-m-ten-ten-ten, vve-m-overthinking-vs-prepared, vve-m-name-the-voice
+n: all-liking-gap, vve-disliked, ch-limiting-beliefs, vg-relinking, vve-signal-liking, vg-m-review-right-after, vg-m-arena-feedback, vve-m-should-check, vve-m-stop-replace-thought, vve-m-inner-critic-coach, vve-m-ten-ten-ten, vve-m-overthinking-vs-prepared, vve-m-name-the-voice, vg-m-negativity-not-yours
 b: You're almost certainly being harder on yourself than they are. Research on the "liking gap" found people consistently underestimate how much the other person liked them after a chat — Vanessa builds on this a lot. So when you replay a moment, use Vinh's two arrows: the first arrow is what happened ("I stumbled on a word"); the second is the meaning you add ("I'm awkward"). Stop firing the second one. Chase says spot the belief behind it ("I'm bad with people"), question it and rewrite it. And if one person didn't click with you, Vanessa's reminder is that not everyone has to.
 say: "I really enjoyed that — let's do it again."
 tip: Send that message the same day, in a warm, plain voice. It replaces the replay with something kind and true.
@@ -50,7 +50,7 @@ src: Boothby et al. 2018, the liking gap
 
 ## t-big-moment | confidence | Nerves before a big moment
 q: presentation nerves; big meeting; speech nerves; before a presentation; stage fright; public speaking nerves; interview nerves; pitch nerves; before a talk
-n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline, ch-m-interview-excited, vg-m-look-sound-first, vg-m-breath-then-speak, vve-m-stop-replace-thought, vg-m-memory-lapse, vve-m-self-soothing-touch, vve-m-ask-host-intro
+n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline, ch-m-interview-excited, vg-m-look-sound-first, vg-m-breath-then-speak, vve-m-stop-replace-thought, vg-m-memory-lapse, vve-m-self-soothing-touch, vve-m-ask-host-intro, vg-m-excitement-label
 b: Treat the hour before like an athlete would. Burn off the adrenaline first — Vinh says a shaky voice is your body shaking, so a brisk walk or a few press-ups genuinely helps. Then breathe out slowly and name the feeling. Chase suggests calling it excitement and asking two questions: what's actually worrying me, and what can I do about it right now? Then move your focus to the audience: you can only be self-conscious if you're thinking about yourself, so ask "how can I help them?" Once you start, pause before your first sentence and speak slower than you think you need to.
 say: "Before I start, the one thing I want you to leave with is this…"
 tip: Plant your feet, take one breath, and let the first word come out lower and slower than normal.

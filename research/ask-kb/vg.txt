@@ -1210,3 +1210,102 @@ u: Choose one small new behaviour, like saying hello first, and do it daily for 
 r: vg-m-social-ladder, vg-m-look-sound-first
 f: I'm shy at parties || New habits feel fake
 src: Vinh Giang (YouTube), Jan 2023 https://www.youtube.com/watch?v=PCS-dvQvXIw&t=785
+
+## vg-m-ask-for-the-floor | vg | groups | Ask for the floor before you start, then pause freely
+a: people talk over me when I pause; keep getting interrupted; can't finish my point; pause without losing the floor; meeting interruptions
+s: Vinh says interrupters often aren't being rude; they want to feel useful by adding to what you say. So frame it first: ask if they mind giving you the floor for about five minutes, perhaps with a timer, and say you'd love their thoughts afterwards. Once they've agreed, you can pause for effect without losing your place. If you don't have natural authority in the room, he says this priming helps.
+u: Before your next point, say: 'Do you mind if I take five minutes to share this, and then I'd love your thoughts?'
+r: vg-hard-to-interrupt, vg-m-interrupted-kindly
+f: I keep getting interrupted || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Jan 2024 https://www.youtube.com/watch?v=9hk9-zWkheM&t=0
+
+## vg-m-stand-to-pause | vg | groups | In a meeting, stand up to make your point
+a: interrupted in meetings; hard to be heard on a team call; no presence in meetings; nobody listens when I speak; pausing gets me cut off
+s: Vinh's tip for people who get interrupted in team meetings is to stand when you deliver your point. Standing gives you more physical presence, so a pause reads as a pause for effect, not a gap to fill.
+d: Only where standing fits the room. In a formal meeting a quick 'may I stand to show this?' avoids looking odd.
+u: At your next team meeting, stand for your one key point and notice whether the pause feels easier.
+r: vg-m-ask-for-the-floor, vg-presence
+f: I keep getting interrupted || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=8w_iNYHxVKI&t=0
+
+## vg-m-think-feel-do | vg | practice | Stop rambling: decide what you want them to think, feel and do
+a: I ramble; talk too much; no clear point; don't know what to say in a meeting; unclear message
+s: Vinh says rambling often comes from not knowing the outcome you want. Before any meeting or conversation, ask yourself: what do I want this person to think, feel and do? With that decided, you can choose what to say and what to leave out.
+u: Before your next call, write one line: 'I want them to think __, feel __ and do __.'
+r: vg-m-ccc, vg-m-headline-first
+f: I talk too fast or ramble || How do I speak in front of a group?
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=MEaiYE1Gzak&t=0
+
+## vg-m-longer-intro | vg | groups | Take 15 seconds with your introduction
+a: introduce myself in a group; forgettable intro; networking round of introductions; what do I say when introducing myself; stand out
+s: Vinh notes that most introductions are name and job in three or four seconds, so they blur together. He dares you to take fifteen to twenty seconds and add a short human detail, such as the twist in how you ended up in your work. His own version is that he almost became an accountant and told his parents he wanted to be a magician. It gives the group something to ask about.
+u: Write a fifteen-second intro with your name, your work and one surprising line about how you got there.
+r: vve-logline, vg-story-bank
+f: How do I answer "How are you?" and "What do you do?" || How do I network without feeling fake?
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=rAX1tihtZ-c&t=0
+
+## vg-m-excitement-label | vg | confidence | Label nerves as excitement, and prepare so it's true
+a: nervous before speaking; high stakes moment; stage fright; calm down before a talk; reframe anxiety
+s: Vinh says that in a high-stakes moment the body prepares for fight, flight or excitement, and the label you give it shapes your experience. Before something big he says to himself that this is what excitement feels like. He adds that whether you feel nervous or excited usually comes down to preparation.
+d: This helps with ordinary performance nerves. It isn't a treatment for anxiety that is overwhelming or constant.
+u: Before your next big moment, say quietly 'This is what excitement feels like', and rehearse once more out loud.
+r: vg-m-adrenaline, vve-m-stop-replace-thought
+f: Nerves before a big moment || I get nervous meeting people
+src: Vinh Giang (YouTube), Apr 2024 https://www.youtube.com/watch?v=DL7oWjYxjwA&t=0
+
+## vg-m-negativity-not-yours | vg | tough | When someone is negative at you, it's mostly coming from them
+a: nasty comment; negative feedback online; someone is rude to me; take things personally; criticism crushes me; hurtful comment
+s: Vinh uses a fruit picture: squeeze a lemon and lemon juice comes out, squeeze a negative person and negativity comes out. When someone gives you negativity, it usually comes from inside them and has less to do with you than it feels like. If he starts to believe a harsh remark, it crushes him. Instead he wonders what state the other person must be in to say it.
+d: Keep what's useful. If several people say the same thing, treat it as information.
+u: Next time a comment stings, ask: what might be going on for them? Then decide if there's any useful point.
+r: vg-m-criticism, vg-m-arena-feedback
+f: Someone is being rude to me || I overthink conversations afterwards
+src: Vinh Giang (YouTube), Jul 2024 https://www.youtube.com/watch?v=Wmlc-cjDCRM&t=0
+
+## vg-m-expert-shift-gears | vg | presence | When you're the expert, shift gears so people make room
+a: coworkers ignore me; nobody listens to my expertise; technically skilled but unheard; hired for skills but not listened to
+s: Vinh says many technically brilliant people believe someone will create space for them to speak. If nobody does, try raising two things together, vocal presence and physical presence. The way you talk with friends can be a habit that makes you easy to ignore in a work setting where you're the expert. He says it's a habit and habits can change.
+u: In your next meeting, sit tall, slow down and add energy to your first sentence, then watch how people respond.
+r: vg-presence, vg-hard-to-interrupt
+f: How do I talk to my boss or someone important? || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=qX3PljJaajE&t=0
+
+## vg-m-volume-with-melody | vg | voice | Louder without sounding angry: add melody and expression
+a: people think I'm angry; sound aggressive when I raise my voice; sound arrogant; passionate but sound harsh; more volume without harshness
+s: Vinh says increasing volume alone makes you sound fierce, even when you're only passionate. The missing ingredients are facial expression and melody. Raise your volume while adding more pitch movement and a visible, warm face, and the anger disappears while the authority stays.
+u: Say a sentence loudly in a flat voice, then again with more melody and a smile, and compare the two recordings.
+r: vg-volume, vg-melody
+f: How do I sound more confident? || My voice is monotone
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=uBVk4lHIC6w&t=0
+
+## vg-m-natural-breaks | vg | groups | Join a senior conversation at a natural break
+a: join a conversation with seniors; don't want to interrupt; break into a group of colleagues; networking with senior colleagues; look rude
+s: Vinh says conversations always have natural breaks, especially when people finish one topic and move to another. Listen for that moment, then ask politely if you can join, adding why you're interested, such as being involved in some of the projects they're discussing.
+u: Wait for the next topic change, then say: 'Do you mind if I join? I'm working on some of this too.'
+r: vg-m-join-with-question, vg-entering-group
+f: How do I join a group conversation? || How do I talk to my boss or someone important?
+src: Vinh Giang (YouTube), Dec 2023 https://www.youtube.com/watch?v=oFsMfVGRqlo&t=0
+
+## vg-m-energy-to-the-last-word | vg | voice | Keep the energy from the first word to the last
+a: start strong then fade; sound flat; lose energy mid-sentence; fall back to habitual speaking; engaging voice
+s: Vinh describes a trap: people start a talk with good energy, then drift back to their habitual way of speaking. His first habit is to energise each sentence from its first word to its last, giving the final word as much energy as the first. Held consistently, that becomes your new standard.
+u: Record one minute and check whether the last word of each sentence has the same energy as the first.
+r: vg-melody, vg-m-count-three
+f: My voice is monotone || How do I sound more confident?
+src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=ivlWpYV9InA&t=0
+
+## vg-m-hands-while-listening | vg | body | Not sure what to do with your hands while listening? Relax them
+a: awkward hands; don't know what to do with my hands; standing and listening; feel stiff in conversation; hands in a group
+s: Vinh says when you aren't the person speaking, you don't need to worry about your hands, because everyone is looking at the speaker. Hands by your sides or loosely together is fine. The change comes when it's your turn: let your hands become more animated rather than staying frozen.
+u: Next time you listen in a group, let your hands rest. When you speak, let them move naturally with your point.
+r: vg-m-gesture-vocab, vve-m-close-talker
+f: What do I do with my hands?
+src: Vinh Giang (YouTube), Aug 2024 https://www.youtube.com/watch?v=ODYScnbB-Zk&t=0
+
+## vg-m-keep-feeling-in-rehearsal | vg | practice | Rehearse with real effort so the feeling doesn't wear out
+a: story feels flat after practising; rehearsed too much; lose emotion in a prepared talk; how to rehearse; practise a heartfelt story
+s: On Vanessa's channel Vinh says that how you rehearse is how you present, and that effort in rehearsal improves retention. He warns about rehearsing the emotion out: a student with a heartfelt story told it so many times that by the time they reached the stage they'd forgotten how it felt to discover it. Revisit the moment, not just the words.
+u: Before telling a practised story, take ten seconds to remember how it felt when it happened.
+r: vg-m-practise-as-you-deliver, vg-m-rehearse-three-ways
+f: How do I speak in front of a group? || How do I tell a good story?
+src: Vinh Giang (YouTube, joint video), Nov 2026 https://www.youtube.com/watch?v=5gTXJ7sl7AY&t=0

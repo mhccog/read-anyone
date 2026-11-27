@@ -1,6 +1,6 @@
 ## t-start | openers | How do I start a conversation?
 q: start a conversation; opener; openers; first thing to say; talk to a stranger; approach someone; break the ice; icebreaker; conversation starters; how to begin; first line; nice to meet you
-n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story
+n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story, vve-m-first-question-good
 b: Open warm, then ask something that needs a real answer. Vanessa's research says autopilot lines like "Nice to meet you" and "What do you do?" are forgettable, so swap in a sparker: "Working on anything exciting these days?" or "What was the highlight of your day?" If you're somewhere specific, use it — "How do you know the host?" works almost anywhere. Vinh's piece is energy: give your hello a little more life than feels necessary. Chase's is to keep it open and simple — "How did you get started in this?" — and then actually listen to the answer.
 say: "So good to meet you. Working on anything exciting these days?"
 tip: Smile first, then speak. Lift your voice slightly on the hello and let the question end with a gentle rise.
@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
@@ -30,7 +30,7 @@ src: The Behavior Ops Manual pp. 91–93 · Conversation, Level 1
 
 ## t-intros | smalltalk | How do I answer "How are you?" and "What do you do?"
 q: how are you; what do you do; answer what do you do; describe my job; elevator pitch; introduce myself; where are you from; tell me about yourself
-n: vve-how-are-you, vve-logline, ch-four-threads, vve-verbal-catch, vve-m-intro-formula, vve-m-fun-fact-prompts
+n: vve-how-are-you, vve-logline, ch-four-threads, vve-verbal-catch, vve-m-intro-formula, vve-m-fun-fact-prompts, vg-m-longer-intro
 b: Answer with something they can grab, then hand it back. For "How are you?", Vanessa suggests a tiny real story instead of "Good, you?" — something from your week — then turn it back with a better question. For "What do you do?", have a short, plain one-liner about your work. Chase's Four Threads trick works for any basic question: give the answer plus three or four hooks, so they can pick whichever interests them. Then finish with "How about you?" so it doesn't become a monologue.
 say: "Honestly, good — I finally fixed my bike this weekend. What's been good with you?"
 tip: Keep it under fifteen seconds, smile on the hook, and end with your voice rising gently on the question back.
@@ -40,7 +40,7 @@ src: Conversation, Level 1 · The Behavior Ops Manual pp. 96–97
 
 ## t-silence | smalltalk | What do I do in an awkward silence?
 q: awkward silence; awkward pause; silence; conversation dies; conversation died; lull; dead air; it went quiet; uncomfortable silence
-n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork
+n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork, vve-m-ask-what-you-love
 b: First, don't panic — a short silence feels far longer to you than to them. Vinh, the self-described "Pause Guy", says you don't have to fill a pause at all — a calm one makes you look composed. If it stretches, change lanes openly; Vanessa's line is "Totally shifting gears for a second…", which feels smooth rather than abrupt. Or pick up an earlier thread — something they mentioned in passing — or a FORK topic from Chase. Calling back to something they said earlier also shows you were really listening.
 say: "Going back to something you said earlier — how did the move go?"
 tip: Let the silence sit for one easy breath, smile, then speak a little slower than before.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.
@@ -90,7 +90,7 @@ src: Conversation, Levels 1–3
 
 ## t-interesting | story | How do I be more interesting?
 q: be interesting; more interesting; boring person; im boring; i have nothing interesting; interesting to talk to
-n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words
+n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words, vve-m-red-apple
 b: The quickest way to be interesting is to be interested — Chase's aim is that the other person leaves feeling interesting. But it helps to have a few things ready to share too. Vinh suggests a "Story Bank" on your phone: whenever something moves you — frustration, surprise, pride — jot it down. Vanessa says arrive prepared with a couple of fresh stories and questions, and tease a good one ("Can I tell you something weird that happened?"). Drop the urge to impress; being relaxed and curious is more magnetic than being clever.
 say: "Can I tell you the strangest thing that happened to me this week?"
 tip: Lean in slightly and drop your volume a touch on the tease — it pulls people closer.

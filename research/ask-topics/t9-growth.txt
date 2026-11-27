@@ -30,7 +30,7 @@ src:
 
 ## t-ethics | ethics | Is this manipulation?
 q: manipulation; manipulative; is this manipulation; ethical; ethics; dark psychology; influence ethically; is it fake; covert; sincerity test
-n: all-sincerity, lo-overview, all-six-needs, ch-people-are-reasons
+n: all-sincerity, lo-overview, all-six-needs, ch-people-are-reasons, vve-m-intent-not-trick
 b: It depends on whether you'd be happy for them to know exactly what you're doing. Read Anyone uses a sincerity test: would they agree, knowing your full intent, that it was in their interest? Listening, asking good questions, being warm and speaking clearly pass easily. Covert techniques — hidden commands, pressure, exploiting needs or fears — don't, so they're left out. All three teachers ultimately emphasise connection: making people feel seen, heard and comfortable.
 say: "I want to be upfront about why I'm asking."
 tip: If you'd feel awkward explaining your technique to them, use a more honest approach.

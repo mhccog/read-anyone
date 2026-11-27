@@ -60,7 +60,7 @@ src: Bond & DePaulo 2006 · The Behavior Ops Manual pp. 205–278 (excluded) · 
 
 ## t-bored | listening | They seem bored
 q: bored; they seem bored; seem bored; disengaged; not interested; losing them; looking at phone; looking around; zoning out; short answers; uninterested
-n: vg-vocal-radar, vg-visual-radar, vg-boring, vve-verbal-catch, vve-transition, vg-what-they-want, vve-exit
+n: vg-vocal-radar, vg-visual-radar, vg-boring, vve-verbal-catch, vve-transition, vg-what-they-want, vve-exit, vve-m-ask-what-you-love, vve-m-follow-their-gaze
 b: First, check it's not you holding the floor too long — that's the most common cause, and the easiest fix. Hand it back with a question about them. If they're still flat, Vinh's advice is to read what they want from the chat: some people want quick information, some connection, some just fun, so shift gears. Vanessa's open topic switch ("Totally shifting gears…") gives you a graceful reset. And if the energy really isn't there, end warmly rather than dragging it out; a good ending beats a long fade.
 say: "I've been rambling — what's been keeping you busy lately?"
 tip: Say it lightly with a smile and a slightly faster pace, so it feels playful, not apologetic.

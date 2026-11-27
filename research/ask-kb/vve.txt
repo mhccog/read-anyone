@@ -1590,3 +1590,61 @@ u: Rewrite one vague goal so it names a number and a date, then message one old 
 r: vve-m-fresh-start, vve-m-think-big-act-small
 f: How do I keep in touch or reconnect with people?
 src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=jPj9Cyf2_0Y&t=78
+
+## vve-m-ask-what-you-love | vve | openers | Backup question for one-word answers: 'What do you love talking about?'
+a: they only give one word answers; can't get them to open up; conversation dead; quiet person; awkward silence; shy partner
+s: Vanessa's backup plan for someone who only gives short answers: after trying open questions, context cues and warm openers, ask what they love talking about. It hands them the shortcut to their own topic. If they still don't have an answer, she says it's time to gracefully exit.
+u: With a quiet person, after two real attempts, ask 'What do you love talking about?' and follow their lead.
+r: vve-context-cues, vve-m-dont-click
+f: They seem bored || What do I do in an awkward silence?
+src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=QenVPLC-utM&t=18
+
+## vve-m-first-question-good | vve | openers | Avoid the accidental negative: start with something good
+a: start a conversation; don't know what to say; apologising when I arrive; complain about traffic; set a positive tone
+s: Vanessa warns about the accidentally negative start: when we don't know what to say, the first thing that pops up is often a complaint such as traffic or a crazy day, and the conversation stays in that space. Her alternative is a casual first question that searches for something good, like asking what's new and exciting. It breaks the script, is more memorable and sets up a better chat.
+u: Open your next conversation with a light good-news question rather than a complaint.
+r: vve-m-greeting-signals
+f: How do I start a conversation? || What are good questions to ask?
+src: Vanessa Van Edwards (YouTube), Apr 2026 https://www.youtube.com/watch?v=SPqjOyMdmNY&t=0
+
+## vve-m-follow-their-gaze | vve | tough | If they keep looking past you, look where they look
+a: they look over my shoulder; distracted person; scanning the room while I talk; feel ignored at networking; they check their phone
+s: For someone who keeps glancing past you, Vanessa gives two options: let it go and decide this isn't your person, or glance where they glance each time and say sorry, you saw them looking. The point is that it shows them how distracting it is, and people often stop.
+d: Keep it light and kind; if it continues, simply move on.
+u: Next time someone's eyes wander, try a light 'Sorry, did you see someone?' and see how they respond.
+r: vve-m-close-talker
+f: They seem bored || How do I deal with a difficult or annoying person?
+src: Vanessa Van Edwards (YouTube, with Ryan Hawk), Apr 2026 https://www.youtube.com/watch?v=OTLgeRc_8z0&t=20
+
+## vve-m-recent-example | vve | deeper | Ask for the most recent example, not the best one
+a: interview questions; tell me about a time; ask better interview questions; get real answers; behavioural question
+s: Vanessa says asking for an example of a past project is fine but not great, because people pick their best one. Ask instead about the most recent time, within the last few months, which pulls up a real rather than rehearsed answer.
+u: Next time you interview someone or ask for a story, say 'Tell me about the most recent time you...'.
+r: vve-m-trait-stories
+f: How do I do well in a job interview? || What are good questions to ask?
+src: Vanessa Van Edwards (YouTube), Nov 2026 https://www.youtube.com/watch?v=9kl6bvmP4CY&t=14
+
+## vve-m-red-apple | vve | groups | Be the red apple when networking
+a: stand out when networking; cold emails ignored; forgettable at events; how to be memorable; business cards
+s: Vanessa says the brain needs something to stand out, and networking is crowded: cold emails blend in and conferences are a blur. Her idea is to be the red apple, meaning do one distinctive, friendly thing in whatever channel you use. Her example is a friend who redesigned her business card with a playful line on the back inviting you to give her an award.
+u: Choose one small, friendly detail to add to how you introduce yourself or follow up, and try it once this month.
+r: vg-m-longer-intro, vve-logline
+f: How do I network without feeling fake? || How do I be more interesting?
+src: Vanessa Van Edwards (YouTube), Jun 2026 https://www.youtube.com/watch?v=wox3SkWTRYc&t=4
+
+## vve-m-intent-not-trick | vve | warmth | The line between charisma and manipulation is your intention
+a: is it manipulative to change my body language; fake it till you make it; am I being fake; authenticity worry; practising charisma cues
+s: Vanessa says there is a fine line between manipulation and charisma, and the line is intention. If you use cues to trick people with fake warmth or fake competence, that's manipulation. If you use them to show your real warmth and competence, and to do good, it's authentic charisma. She adds that remembering why you're sharing something, to help or improve it, brings warmth naturally, and humour helps even in technical talks.
+u: Before a high-stakes talk, say your intention in one line: 'I want to help them with __.'
+r: vve-m-trait-stories
+f: Is this manipulation? || New habits feel fake
+src: Vanessa Van Edwards (YouTube), May 2026 https://www.youtube.com/watch?v=CRAXEpPi0jI&t=3
+
+## vve-m-say-it-is-uncomfortable | vve | deeper | Awkward topic? Say it's uncomfortable instead of 'I'm fine'
+a: don't want to talk about it; how do I answer an awkward question; deflect personal questions; breakup question; avoid oversharing but be honest
+s: Vanessa prefers a more real answer to a painful question over a polished one. Something like 'I'm struggling with this answer; it's a bit uncomfortable for me' is better than 'we mutually agreed and moved on', if that isn't how it feels. It lets people meet you honestly and cuts to what matters.
+d: You don't have to explain more than you want to. Honest and brief is enough.
+u: Next time a personal question stings, try 'That's a bit uncomfortable to talk about,' and see what happens.
+r: vve-m-awkward-truth
+f: How do I make small talk less boring?
+src: Vanessa Van Edwards (YouTube, with Lisa Bilyeu), Mar 2026 https://www.youtube.com/watch?v=Uj9oc7AJAKQ&t=12
