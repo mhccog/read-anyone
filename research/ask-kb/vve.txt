@@ -1792,3 +1792,21 @@ u: In your next rehearsal, mark three spots on the floor for the start, middle a
 r: vg-presence, vve-m-five-minute-vocal-warmup
 f: How do I speak in front of a group?
 src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32
+
+## vve-m-prepare-dreaded-question | vve | confidence | Get ready for the question you dread, in advance
+a: question I hate answering; awkward question at parties; social anxiety; what do I say when asked about; dread small talk questions; introvert prep
+s: Vanessa suggests thinking of one question you dislike or don't have a good answer for, and preparing a short, light answer ahead of time. Her own example was a line her dad gave her for conversations about football, which she says worked. Being socially prepared lowers anxiety and makes you more charming because you're not scrambling.
+d: The point is to have an easy, honest answer ready, not to dodge people. A true answer you like saying works better than a trick to leave.
+u: Write down the question you dread most and say your short answer out loud twice.
+r: vve-m-say-it-is-uncomfortable, vg-m-pat
+f: I get nervous meeting people || How do I make small talk less boring?
+src: Vanessa Van Edwards (YouTube), Sep 2023 https://www.youtube.com/watch?v=5BsDLc1h488&t=0
+
+## vve-m-meeting-icebreakers | vve | groups | Warm up a meeting with a short, friendly icebreaker
+a: icebreaker for a meeting; team building; warm up a group; run an offsite; new team getting to know each other; awkward start to a workshop
+s: Vanessa cites a Harvard Business School study in which teams that did a quick rhythmic warm-up before a scavenger hunt finished faster and liked each other more. Her ideas include the candy game, where each colour of sweet means a question to answer, and the year-of-the-coin game, where you share what you were doing in the year on your coin. Others are a bowl of conversation starters people draw from and a hunt for one new thing you share with each person. She notes that introverts like a heads-up so nobody is put on the spot.
+d: Keep it optional and light. Let people pass on a question without any fuss.
+u: Before your next meeting, pick one question or game from this list and tell the group the format in advance.
+r: vve-m-first-question-good, vve-friends
+f: How do I make friends? || How do I start a conversation?
+src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61

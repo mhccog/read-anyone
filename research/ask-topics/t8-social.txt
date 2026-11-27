@@ -50,7 +50,7 @@ src:
 
 ## t-friends | social | How do I make friends?
 q: make friends; making friends; friendship; new friends; lonely; loneliness; no friends; adult friends; find my people
-n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend
+n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend, vve-m-meeting-icebreakers
 b: Show up repeatedly, go first, and assume people like you more than you think. Vanessa's approach: schedule regular social time, build shared contexts — a class, a club, a regular spot — and try small, low-key invitations. The liking gap research says people usually liked you more than you guessed, so ask again. Chase's go-first principle helps: share something real, and they'll find it easier to share back; people like imperfect people. Vinh adds that real struggles connect more than polished highlights. And reaching out is appreciated more than we expect.
 say: "I really enjoyed chatting last time — want to grab a coffee next week?"
 tip: Keep the invite specific and light, with a smile, and don't over-explain it.
