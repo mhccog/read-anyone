@@ -1738,3 +1738,21 @@ u: After your next conversation, write one small detail they mentioned and ask a
 r: vve-m-friendship-courtship, vve-m-remember-you-line
 f: How do I build trust quickly? || How do I make people feel remembered?
 src: Vanessa Van Edwards (YouTube, with Dr Kofi Essel), Aug 2020 https://www.youtube.com/watch?v=Y_DK-z5g25M&t=215
+
+## vve-m-box-breathing | vve | confidence | Box breathing: a quick way to calm down before a meeting
+a: calm my nerves; anxious before a meeting; nervous before speaking; breathing exercise; panic before talking; calm down fast
+s: Vanessa teaches box breathing, which she says Navy SEALs use. Picture a box with four sides: breathe in for four seconds, hold for four, breathe out for four, hold for four, and repeat for about four rounds. She says deep gulping breaths can make you more anxious, and that pairing the breathing with calming thoughts helps it work faster.
+d: If holding your breath feels uncomfortable or you have a health condition, make the counts shorter or skip the holds.
+u: Before your next meeting or call, do four rounds of in-hold-out-hold for four seconds each.
+r: vg-m-breath-then-speak, vg-m-breath-support
+f: I get nervous meeting people || How do I speak in front of a group?
+src: Vanessa Van Edwards (YouTube), Jan 2024 https://www.youtube.com/watch?v=iQ1IuEhzGmo&t=30
+
+## vve-m-five-minute-vocal-warmup | vve | voice | A five-minute vocal warm-up before you speak
+a: voice warm-up; stronger voice; shaky voice at the start; raspy voice before presenting; before a presentation; sound less anxious; speaking in the morning
+s: Vanessa says people prepare their first line but not how it will sound. She once opened a huge talk in a high, breathy voice. Her warm-up takes about five minutes. Loosen your shoulders, neck and jaw, and breathe low into the belly with a soft 'shh'. Do some tongue trills, then hum up and down, then chant a few M words with a loose mouth. Finish with a few clear, wide-mouthed syllables.
+d: This takes a bit of privacy. A short version in the bathroom or the car is enough.
+u: Before your next meeting where you'll speak, do belly breaths, a few hums and some tongue trills in private.
+r: vg-m-breath-support, vg-m-breath-then-speak
+f: How do I sound more confident? || How do I speak in front of a group?
+src: Vanessa Van Edwards (YouTube), Jan 2019 https://www.youtube.com/watch?v=7eDcHZZn7hU&t=133
