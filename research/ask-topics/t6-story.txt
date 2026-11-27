@@ -1,6 +1,6 @@
 ## t-story | story | How do I tell a good story?
 q: tell a story; storytelling; good story; stories; anecdote; tell stories better; story structure; my stories fall flat
-n: vg-spark-point-link, vg-storytelling, vg-story-bank, vg-stakes, vve-story-stack, vg-boring, ch-mammal, vg-vulnerability, ch-m-show-dont-tell, vg-m-scar-not-wound, vg-m-three-peaks, vg-m-open-loop, vve-m-maybe-a-point, vg-m-story-details-dialogue, vve-m-feeling-words, vg-m-keep-feeling-in-rehearsal
+n: vg-spark-point-link, vg-storytelling, vg-story-bank, vg-stakes, vve-story-stack, vg-boring, ch-mammal, vg-vulnerability, ch-m-show-dont-tell, vg-m-scar-not-wound, vg-m-three-peaks, vg-m-open-loop, vve-m-maybe-a-point, vg-m-story-details-dialogue, vve-m-feeling-words, vg-m-keep-feeling-in-rehearsal, vg-m-live-a-story-worth-telling
 b: Start at the peak, make the stakes clear, and land one point. Vinh's Spark, Point, Link: open at a moment of emotion or action ("So I'm standing at the gate and my passport's gone…"), fill in who, what, where and when, make one clear point, then link it to the listener. Say what could be lost so people lean in, and cut detours and "no wait, it was Tuesday" corrections. Vanessa's Story Stack adds a struggle and vivid words, then a boomerang back: "Has that ever happened to you?" Chase says save the emotional reveal for the end.
 say: "So I'm standing at the gate, and I realise my passport is still at home."
 tip: Relive the moment as you tell it, slow down at the tension, pause, then deliver the turn.

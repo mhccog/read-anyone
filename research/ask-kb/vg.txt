@@ -1327,3 +1327,12 @@ u: Do ten big yawns and a few rounds of 'ah' to 'ng' in private today, then say 
 r: vg-m-voice-tune-up, vg-volume
 f: My voice is too quiet || How do I sound more confident?
 src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250
+
+## vg-m-live-a-story-worth-telling | vg | story | Life feels boring and you've no stories? Do one new thing this week
+a: I have no stories to tell; my life is boring; nothing interesting to talk about; run out of things to say; stuck in a routine; stories for conversation
+s: Vinh says ordinary moments make good stories, and that the worth lies in the meaning you take from them, not in how dramatic they are. For someone who feels stuck, his suggestion is to live the story you'd like to tell: try a restaurant you've never visited and let the server choose for you, or see a film you wouldn't normally pick. Even an experience you didn't enjoy gives you something to tell, and it gives you something to say next time.
+d: Small experiments are enough. Nothing here asks you to make your life sound more exciting than it is.
+u: This week, do one small thing you've never done, then tell someone what you learned from it.
+r: vg-story-bank, vg-link, vg-m-three-peaks
+f: I have no good stories || I run out of things to say
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=BPDUxSHZrGY&t=500
