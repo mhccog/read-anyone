@@ -80,7 +80,7 @@ src: Before We Forget How to Connect ch. 29 · Conversation, Level 2
 
 ## t-angry | tough | How do I calm down someone who's angry?
 q: angry; calm someone down; furious; shouting; yelling; heated; de escalate; deescalate; temper; mad at me; customer is angry
-n: vve-calm, vg-calm-pace, vg-match-mirror-lead, ch-composure, ch-golden-bridge, all-label-feeling
+n: vve-calm, vg-calm-pace, vg-match-mirror-lead, ch-composure, ch-golden-bridge, all-label-feeling, vg-m-calm-isnt-universal
 b: Match first, then slow down — and never say "calm down". Vinh's technique: meet their pace and intensity for a moment so they feel met, then gradually lower your speed and volume; people tend to follow you down. Vanessa says name the feeling and invite more ("Can you tell me more about that?"), because suppressing anger tends to backfire. Chase adds composure: don't shrink and don't puff up — stay steady. When it's time to resolve things, give them a golden bridge, a way to step back without losing face.
 say: "I can hear how frustrating this is. Tell me what happened."
 tip: Start at their pace, then bring your voice down a notch with every sentence. Keep your hands open and still.

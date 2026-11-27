@@ -1016,3 +1016,45 @@ u: Before your next important call, do one minute each of sirens, lip trills and
 r: vg-melody, vg-m-breath-support, vg-instrument
 f: My voice is too quiet || How do I sound more confident?
 src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71
+
+## vg-m-grammar-check | vg | voice | Ask a speech pathologist for your top ten errors
+a: english is my second language; grammar mistakes when speaking; accent; non-native speaker; sound credible in english; tenses and plurals
+s: English is Vinh's third language. One of his best investments was recording several minutes of himself talking freely, getting it transcribed, and paying a local speech pathologist (about 150 dollars at the time) to list the ten grammar errors he made most often. Tenses and plurals are common ones. Small, repeated slips can quietly cost credibility, and a short list tells you exactly what to practise.
+u: Record yourself answering three questions out loud, and read the transcript for one pattern you'd like to fix.
+r: vg-m-overarticulate, vg-m-record-wait
+f: How do I speak more clearly? || How do I sound more confident?
+src: Vinh Giang (YouTube), Mar 2025 https://www.youtube.com/watch?v=BAJMNQXzrgg&t=181
+
+## vg-m-arena-feedback | vg | presence | You can't please everyone, so choose whose feedback counts
+a: worried what people think; criticism hurts; people pleaser; negative comments; handling critics; want everyone to like me
+s: Vinh's reminder: if a hundred people watch and six dislike it, trying to win those six over usually makes you blander for the ninety-four who liked you. Let some people not like you. When it comes to feedback, he gives most weight to people who are actually in the arena doing the same kind of work, not to those commenting from the stands.
+d: That isn't a licence to ignore all criticism. Seek out sharp feedback from people who do the work, and welcome it.
+u: Name the two or three people whose feedback on your work you most trust, and ask one of them for it this week.
+r: vg-m-welcome-disagreement
+f: I overthink conversations afterwards || How do I deal with a difficult person?
+src: Vinh Giang (YouTube), Feb 2025 https://www.youtube.com/watch?v=t_ftefQQCWM&t=38
+
+## vg-m-welcome-disagreement | vg | tough | Thank people for disagreeing with you
+a: surrounded by yes people; echo chamber; people disagree with me; take criticism well; open minded; team pushback
+s: Vinh says friends and colleagues who disagree with him are some of the most valuable people around him; without them he would be living in an echo chamber. When his new head of marketing pushed back on a rigid plan of his, the first thing Vinh did was thank him. He says the same about his wife: when she disagrees, she may be saving him from a bad decision.
+u: Next time someone pushes back on your idea, start your reply with "Thanks for disagreeing. Tell me more."
+r: vg-m-arena-feedback, vg-m-feedback-sandwich
+f: How do I disagree without a fight? || How do I handle sceptical pushback?
+src: Vinh Giang (YouTube), Jan 2025 https://www.youtube.com/watch?v=r5Dl33wtJ4Y&t=286
+
+## vg-m-breath-then-speak | vg | voice | Breathe in, let a little out, then speak
+a: stumble on first words; stutter; get stuck starting a sentence; voice catches; nervous speaking; blocks when talking
+s: Vinh notes that some people stumble when they start talking at the very top of a big breath, when the pressure is highest. His tip is to take a deep breath, let a little air out for a second or two, and then begin. He pairs it with slowing down and allowing pauses, which only seem weird if you treat them as weird.
+d: Stuttering has many causes. If it is persistent, a speech therapist is the right person to see. This is a simple tip some people find helps.
+u: Before your next sentence that matters, breathe in, let a little out, then start.
+r: vg-m-breath-support, vg-pause
+f: How do I stop being nervous? || How do I speak more clearly?
+src: Vinh Giang (YouTube), Jan 2025 https://www.youtube.com/watch?v=6lfoYKUoYB0&t=637
+
+## vg-m-calm-isnt-universal | vg | tough | Staying calm isn't always what they need
+a: partner angry with me; calm down an argument; de-escalate; stay calm makes it worse; heated conversation at home; angry spouse
+s: Vinh's lesson from early marriage: when his wife was upset and he answered in a very calm, reasoned voice, it made her more frustrated. Some people want you to meet their energy first, while others want the opposite. With people you're close to, you learn which by trial and error. With strangers in a heated moment, he defaults to the safer route of not escalating.
+u: Think of one person close to you: when they're upset, do they want you to match them or steady them? Ask them on a calm day.
+r: vg-match-mirror-lead
+f: How do I calm down someone who's angry? || How do I talk better with my partner or family?
+src: Vinh Giang (YouTube), Dec 2024 https://www.youtube.com/watch?v=jMG6Q0MGdMc&t=67

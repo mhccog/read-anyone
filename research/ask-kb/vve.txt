@@ -1359,3 +1359,44 @@ u: Fill in two prompts for yourself tonight so you have an answer ready next tim
 r: vve-m-intro-formula, vve-m-assume-a-story
 f: How do I answer "What do you do?" || How do I be more interesting?
 src: Vanessa Van Edwards (YouTube), Aug 2023 https://www.youtube.com/watch?v=SZ8KOqipK44&t=27
+
+## vve-m-nervous-laugh-rule | vve | presence | Swap the nervous laugh for an if-then rule
+a: nervous laughter; laugh when nervous; giggle at the wrong time; nervous around my boss; nervous habit
+s: Vanessa's approach to nervous laughter is to replace it rather than just trying to stop. Pick a positive nonverbal to do instead, such as a nod, a head tilt or a deep breath. Then make a small rule for the situation where it happens most: "If I feel a nervous laugh coming with my boss, I'll ask a question instead." The rule gives your brain something to do, so it doesn't fall back on its default.
+u: Write one if-then rule for your most common nervous habit and use it this week.
+r: vve-m-pause-is-normal
+f: I get nervous meeting people || How do I talk to my boss or someone important?
+src: Vanessa Van Edwards (YouTube), Apr 2023 https://www.youtube.com/watch?v=RQKCfRCm-pc&t=82
+
+## vve-m-close-talker | vve | body | Handling a close talker kindly
+a: someone stands too close; close talker; personal space invaded; how to get space politely; networking event too close
+s: People stand close for many reasons, so Vanessa keeps it kind. Her gentle ways to win back space: step back a little; hold a drink in front of you, which naturally sets a distance; or use slightly bigger hand gestures, which widen your personal bubble so the other person tends to ease back on their own.
+u: At your next event, keep a drink in hand. It gives you an easy, friendly buffer.
+r: vve-m-space-touch
+f: What should my body be doing? || How do I deal with a difficult person?
+src: Vanessa Van Edwards (YouTube), Mar 2023 https://www.youtube.com/watch?v=40olE7N1tb8&t=196
+
+## vve-m-awkward-truth | vve | tough | Telling someone about bad breath or body odour
+a: tell someone they smell; bad breath colleague; body odour at work; awkward conversation; tell someone something embarrassing
+s: Vanessa's script starts from compassion, because you don't know why it's happening. Ask permission privately ("Can I share something a bit uncomfortable?"), then name it plainly with "I've noticed…", then give your reason: you work closely together and you want them to do well. End with "I know this is awkward, but I wanted to tell you privately." If they seem open, you can gently suggest a dentist or doctor.
+u: If you ever need to have this talk, do it privately and early, and lead with why you care.
+r: vve-feedback, vg-m-feedback-sandwich
+f: How do I give feedback? || How do I deal with a difficult person?
+src: Vanessa Van Edwards (YouTube), Feb 2023 https://www.youtube.com/watch?v=fRM1NjcQqeg&t=9
+
+## vve-m-dont-click | vve | tough | Talking to someone you don't click with
+a: talk to someone i don't like; colleague i don't get along with; one-word answers; know-it-all; awkward with someone
+s: Vanessa's first move with someone you don't click with is to ask for their advice or opinion, since people tend to warm to those who ask, and know-it-alls especially enjoy it. Keep a few questions ready, such as asking what they've read or watched lately that they'd recommend. For someone who gives one-word answers, ask what they could happily talk about for hours, remember it, and bring it up next time.
+d: Her quiet hope is that the right question uncovers something you actually like about them.
+u: Ask the person you find hardest one advice question this week, and really listen.
+r: vve-m-assume-a-story
+f: How do I deal with a difficult person? || What are good questions to ask?
+src: Vanessa Van Edwards (YouTube), Oct 2022 https://www.youtube.com/watch?v=3f0YHEymxlk&t=13
+
+## vve-m-trait-stories | vve | presence | Talk about yourself through stories, not boasts
+a: talk about myself without bragging; tell me about yourself; job interview; self-promotion; humble; show my strengths
+s: Vanessa's method: list the traits you're proud of and want people to know, such as organised or detail-oriented. Then show each one through a short story that uses the word, like a project where being detail-oriented made it succeed. Another way is to share what someone else said about you, for example a boss's comment, which sounds less like boasting and can be checked.
+u: Pick your top trait and write a three-sentence story that shows it.
+r: vve-m-real-weakness, vg-m-speak-for-work
+f: How do I talk about myself without bragging? || How do I do well in a job interview?
+src: Vanessa Van Edwards (YouTube), Sep 2022 https://www.youtube.com/watch?v=qVQUoXuWSoM&t=9
