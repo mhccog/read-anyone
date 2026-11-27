@@ -1318,3 +1318,12 @@ u: Watch five minutes of yourself speaking and note the one thing that pulls you
 r: vg-m-record-wait, vg-m-three-pass-review, vg-m-small-slips
 f: How do I improve my speaking? || I talk too fast or ramble
 src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=HSJvpP1X_q0&t=1018
+
+## vg-m-quiet-voice-soft-palate | vg | voice | Speak quietly when unsure? Practise a louder volume in private
+a: my voice is quiet; speak up; low volume when nervous; nobody hears me; english is my second language and I speak softly; invisible in a room
+s: Vinh says that when people are unsure of themselves or a language, their volume drops, which makes them harder to hear and understand. His advice is to practise a louder volume in private first, three or four times a day, before trying it with strangers. A tactic he gives is to notice the soft palate, the soft part at the back of the roof of your mouth. Move between 'ah' (lifted, more resonance) and 'ng' (closed). Do ten loud yawns, a few times a day, so you learn how much voice you have.
+d: He isn't saying to be loud all the time, only to have the full range available when you need it, such as standing up for something.
+u: Do ten big yawns and a few rounds of 'ah' to 'ng' in private today, then say one sentence at a slightly higher volume than usual.
+r: vg-m-voice-tune-up, vg-volume
+f: My voice is too quiet || How do I sound more confident?
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250
