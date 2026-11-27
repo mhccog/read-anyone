@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
@@ -50,7 +50,7 @@ src: Before We Forget How to Connect ch. 7 · Conversation, Level 1
 
 ## t-keep-going | smalltalk | How do I keep a conversation going?
 q: keep a conversation going; keep it going; conversation flow; follow up; follow-up questions; what to ask next; conversation dies quickly; one word answers
-n: all-follow-ups, vg-threads, ch-four-threads, vve-thread-theory, ch-smalltalk, vve-tell-me-more, vg-three-followups, vg-m-three-to-one
+n: all-follow-ups, vg-threads, ch-four-threads, vve-thread-theory, ch-smalltalk, vve-tell-me-more, vg-three-followups, vg-m-three-to-one, vg-m-elaborate-replies
 b: The secret is follow-ups, not new topics. Research by Huang and colleagues found people who ask more follow-up questions are liked more, and all three teachers build on this. Listen for threads, as Vinh calls them — a detail, a feeling, a change in their voice — and pull on the one with the most life in it. Vanessa's "Tell me more?" and Chase's small-talk loop do the same job. Give threads back too: when it's your turn, answer with a few hooks they can grab. If someone shows strong feeling, Vinh's rule is three follow-ups before you say anything about yourself.
 say: "Wait, how did that happen?"
 tip: Ask it with real curiosity and a slight rise, then stay quiet and let them run with it.

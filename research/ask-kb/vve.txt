@@ -1475,3 +1475,68 @@ u: Next time the voice says you were terrible, ask it for the one specific thing
 r: vve-m-stop-replace-thought
 f: I overthink conversations afterwards
 src: Vanessa Van Edwards (YouTube, with Lisa Bilyeu), May 2022 https://www.youtube.com/watch?v=K9owHdtd3mQ&t=536
+
+## vve-m-ask-host-intro | vve | groups | Ask how you'll be introduced before a talk or meeting
+a: before a presentation; how to prepare for a big talk; first impression at a pitch; being introduced; video call awkward start
+s: Vanessa says your opening moment is shaped by how you are introduced, so ask the host or moderator beforehand how they'll present you. It prevents an awkward start, such as being called on without warning, and lets someone else mention your credentials, which comes across as more likeable than saying them yourself. In meetings, find out who is running the agenda.
+u: Before your next talk or call, message the host: 'How are you planning to introduce me?' and offer one line for them to use.
+r: vve-m-find-the-nodders
+f: How do I make a good first impression? || How do I speak in front of a group?
+src: Vanessa Van Edwards (YouTube), Dec 2021 https://www.youtube.com/watch?v=aSafzRZf5rI&t=275
+
+## vve-m-find-the-nodders | vve | groups | Speak to the people who nod
+a: nervous speaking to a room; where to look when presenting; audience looks blank; zoom call presenting; eye contact with a group
+s: Vanessa's tip for a room or a video call is to pick out one person at a time and speak to them like a friend, moving to someone new now and then, rather than fixing on one corner or sweeping the room. She looks especially for the people who are nodding, since they are receptive. When you find a nodder, speak to them, then look for the next one.
+u: In your next meeting, spot the first person nodding and speak a sentence directly to them.
+r: vg-eye-contact, vg-m-speak-to-one
+f: How do I speak in front of a group? || How much eye contact should I make?
+src: Vanessa Van Edwards (YouTube), Dec 2021 https://www.youtube.com/watch?v=aSafzRZf5rI&t=627
+
+## vve-m-think-big-act-small | vve | ideas | Think big when planning, small when starting
+a: can't stick to goals; start too big; give up on habits; new habit; keep failing at resolutions
+s: James Clear, a guest on Vanessa's show, says a habit must be established before it can be improved, and many people start too big and never master the art of showing up. Vanessa adds that her own mistake as a goal coach was encouraging big dreams too early. Her view is to switch mindsets: dream big when planning, then shrink to one tiny first step when it is time to act. Clear's useful question is who you want to become, since each small action is a vote for that identity.
+u: Name one big goal, then write the one-minute version you could do today.
+r: vve-m-tell-them-the-question
+f: What should I practise every day? || How do I get better at talking to people?
+src: Vanessa Van Edwards (YouTube, with James Clear), Jan 2022 https://www.youtube.com/watch?v=54LCf3ovc3M&t=247
+
+## vve-m-ten-ten-ten | vve | deeper | Overthinking? Ask if it will matter in ten weeks, months or years
+a: overthinking a comment; replay a conversation; stuck on a small thing; afraid to take a risk; spiralling over what someone said
+s: A guest coach who works with 'sensitive strivers' shares the 10-10-10 rule: when you find yourself overthinking, or hesitating over a risk, ask whether this will matter in ten weeks, ten months or ten years. It often cuts through the story you're spinning. They also suggest teaching the rule to partners and colleagues, so that instead of waving it off with 'don't worry about it', they can help you ask the question.
+u: Next time you replay a moment, ask the three-time-frame question and write down your honest answer.
+r: vve-m-should-check, vve-m-stop-replace-thought
+f: I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, guest interview), Nov 2021 https://www.youtube.com/watch?v=GlDNk3VH9pY&t=956
+
+## vve-m-self-soothing-touch | vve | confidence | Calm yourself with gentle self-touch
+a: anxious before a big moment; need to calm down quickly; stressed and shaky; calm myself in public; nerves on stage
+s: Vanessa highlights a technique shown in a documentary on Justin Bieber's team, called havening, which uses gentle self-touch to soothe stress. She suggests rubbing your arms, the back of your neck or your legs, or giving yourself a hug, and says many of us already do small versions of this. She notes it works alone, and that you can set up signals with people around you for when you need a break.
+d: Science on havening is limited. Treat it as a comforting habit, not a treatment, and speak to a professional if anxiety is heavy.
+u: Before your next nerve-wracking moment, rub your forearm slowly for thirty seconds and notice your breathing.
+r: vve-m-stop-replace-thought, vg-m-adrenaline
+f: Nerves before a big moment || I get nervous meeting people
+src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=sUOLlq7-ZNE&t=72
+
+## vve-m-end-mid-sentence | vve | practice | Beat the blank page: start with the easy bit, stop mid-sentence
+a: writer's block; blank page; can't start a speech; procrastinating on a presentation; stuck on a project
+s: Vanessa's tips for getting unstuck: start with the part that excites you or is easiest rather than the perfect opening line. End each work session in the middle of a sentence, slide or line, so the next day you know exactly how to finish it instead of staring at a blank page. And when stuck, write or explain it to a friend, because it takes off the pressure; most chapters in her books began as an email to a friend.
+u: At the end of your next working session, stop halfway through a sentence and leave yourself a short note.
+r: vve-m-ai-roleplay, vg-m-clean-thinking
+f: How do I get better at talking to people?
+src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=T1gHD-DLmWs&t=310
+
+## vve-m-overthinking-vs-prepared | vve | ideas | Prepared or overthinking? Prepared leads to action
+a: overthink everything; analysis paralysis; too detailed; can't decide; perfectionist about messages
+s: John Acuff, a guest on Vanessa's show, defines overthinking as when what you think gets in the way of what you want. His simple test: being prepared always leads to an action, while overthinking always leads to more overthinking. If you say you're just detail-oriented, he'd ask what actions your details led to.
+u: Next time you catch yourself researching, ask: what action will this lead to? Do that action within the hour.
+r: vve-m-ten-ten-ten, vve-m-stop-replace-thought
+f: I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, with John Acuff), Aug 2021 https://www.youtube.com/watch?v=WtEZ41L-RjU&t=32
+
+## vve-m-social-muscle | vve | groups | Rebuild your social muscle gently, with a friendship plan
+a: out of practice socially; awkward after time alone; lost touch with friends; want to make new friends; get back into socialising
+s: Vanessa compares getting back into socialising to returning to the gym after a year off: you rebuild slowly, and awkwardness is normal. She suggests a three-column plan. First, who you want in your life, including types of people you'd like to meet. Second, when and where you're at your best and what you're ready for, such as a walk or a quiet coffee shop with a loose agenda, rather than starting with a huge event. Third, at least three reasons why you want these people in your life, so a bad day doesn't make you forget why you're doing it.
+u: Write your three columns and book one easy meet-up in the place where you're at your best.
+r: vg-m-social-ladder, vve-m-trait-stories
+f: How do I make friends? || How do I keep in touch or reconnect with people?
+src: Vanessa Van Edwards (YouTube), Jun 2021 https://www.youtube.com/watch?v=3WNr3Q8lIrQ&t=117

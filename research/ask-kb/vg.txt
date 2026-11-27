@@ -1160,3 +1160,53 @@ u: Choose the one point you most want remembered from your next explanation, and
 r: vg-m-explain-loop, vg-m-open-loop
 f: How do I explain things clearly?
 src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=VudpIQVORSI&t=249
+
+## vg-m-new-topic-depth | vg | confidence | Speaking on a new topic? Go deeper first, then end sentences low
+a: speak confidently about something new; imposter feeling; new to the subject; don't want to fake it; sound credible when learning
+s: Vinh's advice for a topic that feels unfamiliar is not to fake it but to build more depth before you speak. If you have only read a book once, read it a few more times. While you're still learning, a quick way to sound surer is to finish your sentences on a lower pitch, since people new to a role often let the pitch lift at the end and sound like they are asking permission.
+u: Pick one sentence you'll say in your next meeting and practise ending it on a lower note, then say it out loud twice.
+r: vg-m-honest-dont-know, vg-m-look-sound-first
+f: How do I sound more confident?
+src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=-QDv1MHuTnM&t=0
+
+## vg-m-honest-dont-know | vg | confidence | It's fine to say 'I don't know yet, and I'll find out'
+a: asked a question I can't answer; caught out in a meeting; don't know the answer; afraid to admit I don't know; blank on a question
+s: Vinh says there's something beautiful about being honest when you can't answer: say that you don't have the answer in this moment, that the question matters, and that you will find it out, or find the right colleague who can help. It builds trust and takes the pressure off bluffing. He also notes the best protection is doing your homework before you walk in.
+u: Practise one sentence you can say calmly: 'I don't have that yet. I'll find out and come back to you by Friday.'
+r: vg-m-ask-for-time, vg-m-new-topic-depth
+f: What do I do when I'm put on the spot? || How do I do well in work meetings?
+src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=-QDv1MHuTnM&t=265
+
+## vg-m-elaborate-replies | vg | smalltalk | Answer 'How was your weekend?' with a little more than 'Good'
+a: short answers in small talk; shy and quiet; one-word replies; conversation dies after I answer; hard to share about myself
+s: Among Vinh's tips for shy people: elaborate on your replies. When someone asks about your weekend, don't say 'awesome' and then immediately ask about theirs. Caring about them is good, but they'll become curious about you too, so actually tell them one thing you did. He also says to keep a few stories ready, which only happens if you write down things that happen to you.
+u: At your next small-talk moment, answer with one specific thing you did and one small feeling about it, then ask them back.
+r: vg-story-bank, vg-m-join-with-question
+f: I'm shy at parties || How do I keep a conversation going?
+src: Vinh Giang (YouTube), Jan 2023 https://www.youtube.com/watch?v=PCS-dvQvXIw&t=625
+
+## vg-m-memory-lapse | vg | tough | If your mind goes blank on stage, pause, jump ahead or check your notes
+a: forgot what I was saying; mind went blank during a presentation; lose my place; fear of forgetting my speech; blank during a talk
+s: Vinh lists calm ways to recover from a memory lapse. Jump to the next point you remember and come back to the missing one later, so it looks planned. Keep one page of bullet points rather than a full script. If you need your notes, pause, check them once or twice without drama; if you don't make a big deal of it, the audience won't either. Remember they don't know what comes next, and you can hand the floor to questions if needed.
+d: Use the skip-ahead trick only when you're stuck. If you meant to follow an order, keep it.
+u: Cut your next talk down to one page of bullets, and practise pausing and glancing at it without saying sorry.
+r: vg-m-small-slips, vg-m-rehearse-three-ways
+f: How do I speak in front of a group? || Nerves before a big moment
+src: Vinh Giang (YouTube), Dec 2022 https://www.youtube.com/watch?v=OaZLfgPkL0U&t=62
+
+## vg-m-mic-volume | vg | voice | Wearing a mic? Don't drop your volume
+a: speaking with a microphone; voice gets quiet on stage; lapel mic; sound confident on stage; volume with a mic
+s: Vinh says that on a scale of one to ten, speaking around seven comes across as more confident and authoritative than dropping to three, which lowers perceived conviction and energy. Many people drop their volume the moment a lapel mic is clipped on. His fix is to ask the sound crew to turn the microphone down a little while you keep your full volume.
+u: Next time you're miked, ask the sound person to lower the mic level and keep speaking at your normal projecting volume.
+r: vg-volume, vg-m-camera-room
+f: My voice is too quiet || How do I sound more confident?
+src: Vinh Giang (YouTube), Nov 2022 https://www.youtube.com/watch?v=5aO3i1wNTSk&t=403
+
+## vg-m-practised-shy | vg | confidence | You've practised being shy, so practise something new
+a: I'm shy; I've always been quiet; can't change who I am; shyness is part of me; hard to become more confident
+s: Vinh's reminder to shy people is that if you feel shy now, you have practised being shy for years and become very good at it. So you need to practise different behaviours, which takes time. He suggests not clinging too tightly to who you are today so that you can grow into new habits.
+d: Quiet isn't a flaw. This is for people who want to change how they show up, not for people content as they are.
+u: Choose one small new behaviour, like saying hello first, and do it daily for a week.
+r: vg-m-social-ladder, vg-m-look-sound-first
+f: I'm shy at parties || New habits feel fake
+src: Vinh Giang (YouTube), Jan 2023 https://www.youtube.com/watch?v=PCS-dvQvXIw&t=785

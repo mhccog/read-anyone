@@ -50,7 +50,7 @@ src:
 
 ## t-friends | social | How do I make friends?
 q: make friends; making friends; friendship; new friends; lonely; loneliness; no friends; adult friends; find my people
-n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions
+n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle
 b: Show up repeatedly, go first, and assume people like you more than you think. Vanessa's approach: schedule regular social time, build shared contexts — a class, a club, a regular spot — and try small, low-key invitations. The liking gap research says people usually liked you more than you guessed, so ask again. Chase's go-first principle helps: share something real, and they'll find it easier to share back; people like imperfect people. Vinh adds that real struggles connect more than polished highlights. And reaching out is appreciated more than we expect.
 say: "I really enjoyed chatting last time — want to grab a coffee next week?"
 tip: Keep the invite specific and light, with a smile, and don't over-explain it.
@@ -60,7 +60,7 @@ src: Boothby et al. 2018 · Liu et al. 2023
 
 ## t-keep-touch | social | How do I keep in touch or reconnect with people?
 q: keep in touch; reconnect; reach out; rekindle; lost touch; old friend; follow up with someone; stay in touch; catch up
-n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude
+n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude, vve-m-social-muscle
 b: Reach out first with something specific. Vanessa's "thinking of you" message works because it shows you remembered — mention something they told you last time. Research by Liu and colleagues found people underestimate how much others appreciate being reached out to. Chase's go-first principle applies here too: suggest a concrete time rather than "we should catch up". If it's been a while, you can simply say you miss them. Small, regular contact matters more than big gestures.
 say: "I saw this and thought of you — how did the new job turn out?"
 tip: Send it warmly and briefly, with a question they can answer easily.
@@ -90,7 +90,7 @@ src:
 
 ## t-meetings | work | How do I come across well in work meetings?
 q: work meetings; meetings; meeting; speak up in meetings; contribute in meetings; team meeting; standup; workplace; colleagues; at work
-n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next
+n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next, vg-m-honest-dont-know
 b: Speak early, keep it short, and land your point. Vinh's Spark, Point, Link keeps you tight: a quick hook, one clear point, then link it to what the meeting needs. Speaking in the first few minutes makes it easier to contribute later. Vanessa's competence cues help: sit up, hands visible, explanatory gestures. Chase says drop the hedges and say it once. When you share a win, Vinh suggests crediting the people who helped. And Vanessa's trick for opening your own meeting: "What's something good?" lifts the room.
 say: "Building on Sam's point — I think the key is the deadline. Can we decide by Friday?"
 tip: Lean in slightly, keep a steady pace, and let your pitch drop at the end of your point.
