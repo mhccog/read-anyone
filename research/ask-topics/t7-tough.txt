@@ -70,7 +70,7 @@ src:
 
 ## t-boss | work | How do I talk to my boss or someone important?
 q: boss; manager; senior people; important people; vip; ceo; executive; intimidating person; leadership; impress my boss
-n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first, vve-m-micromanager, vg-m-style-colours, vg-m-expert-shift-gears, vg-m-natural-breaks
+n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first, vve-m-micromanager, vg-m-style-colours, vg-m-expert-shift-gears, vg-m-natural-breaks, vve-m-two-kinds-of-vip
 b: Be calm, brief and genuinely curious. Vanessa's advice for VIPs is to skip the fan compliment and ask for their take on something real. Vinh says watch the low-status habits — over-apologising, shrinking your body, rushing — and start with a pause instead of "sorry". Chase sees authority as self-work: comfort first, then calm, gratitude and visible enjoyment of the moment. If you have an update, lead with the headline. And asking a senior person for advice tends to make you look more competent, not less.
 say: "Quick headline: the launch is on track. I'd love your take — what's the biggest risk you see?"
 tip: Lead with your conclusion, keep an unhurried pace, and hold eye contact as you finish.

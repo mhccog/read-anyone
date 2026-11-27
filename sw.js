@@ -1,4 +1,4 @@
-const CACHE = "read-anyone-v24";
+const CACHE = "read-anyone-v25";
 const ASSETS = [
   "./",
   "./index.html",

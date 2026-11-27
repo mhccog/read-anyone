@@ -1675,3 +1675,39 @@ u: Next time you're asked for a favour, reply 'Let me check and get back to you'
 r: vve-say-no, vve-m-say-no-calendar
 f: How do I say no? || I feel guilty setting boundaries
 src: Vanessa Van Edwards (YouTube), May 2017 https://www.youtube.com/watch?v=G5MDEcHJ25w&t=71
+
+## vve-m-numbers-questions | vve | openers | Easy to answer: ask a numbers question
+a: what do I say to someone nervous; small talk with an introvert; talk to someone shy; I go blank; icebreaker for quiet people; talk to a famous person
+s: Vanessa shares a tip she says Jerry Seinfeld uses: ask a question with a number in the answer, such as 'How long have you been teaching?' or 'When did you move here?'. It's concrete, has no wrong answer and only needs a quick memory check, so it works well when someone is nervous or quiet, or when you are. Big open questions can feel like too much in the first seconds, and a number gives you something to build on.
+d: Follow the number with a real curiosity, for example 'Five years, what's kept you in it?', so it doesn't feel like a quiz.
+u: At your next first meeting, start with a question that has a number in the answer, then follow what they say.
+r: vve-break-script, vve-m-first-question-good
+f: How do I start a conversation? || How do I talk to someone shy?
+src: Vanessa Van Edwards (YouTube, on a Jerry Seinfeld tip), Nov 2020 https://www.youtube.com/watch?v=BExVtFFyEgw&t=33
+
+## vve-m-two-kinds-of-vip | vve | tough | Important person going quiet? They may want to be entertained, not asked
+a: talk to my boss; nervous around important people; short vague answers from a senior person; famous person shuts down; build rapport with someone senior
+s: Vanessa says important people come in two kinds. Some enjoy performing and tell stories when asked, so give them room and keep asking. Others perform all day and want a break, so more questions make them quieter. Try one simple question and watch. If the answers are short, offer something interesting you have, such as a real customer story. She also suggests watching for signs they need to go and offering them the exit: 'I don't want to take up your time.'
+d: Share something true and useful, not a performance. Honouring their time matters more than any story.
+u: Next time a senior person gives short answers, share one short, interesting thing from your week instead of asking another question.
+r: vve-vips, vve-m-numbers-questions
+f: How do I talk to my boss? || How do I talk to someone important?
+src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=rYN24UgsSBQ&t=60
+
+## vve-m-ease-out-cues | vve | exits | Signal the end before you say it: body first, then words
+a: end a conversation politely; can't get away from someone; networking exit; they keep talking; leave without being rude; wrap up a call
+s: Vanessa says people remember the first moments and the end of a conversation, so don't spoil a good chat with an abrupt goodbye. Warm them up first with your body: point your toes toward the door, take a small step back or lean back. Then say it: at work, swap contact details and promise to follow up; at a social event, ask about their weekend plans and wish them well for them.
+d: The overhead glance or checking your phone is a last resort, since it can feel dismissive.
+u: Next time you want to leave, turn your feet toward the door, then wish them well for something they mentioned.
+r: vve-exit, all-end-on-purpose, vg-m-exit-one-more
+f: How do I end a conversation? || How do I get away from someone who won't stop talking?
+src: Vanessa Van Edwards (YouTube), Apr 2015 https://www.youtube.com/watch?v=yJG--x80VxI&t=60
+
+## vve-m-remember-you-line | vve | exits | A closing line: 'It's been great talking to you. I'm going to remember you.'
+a: end a good conversation; leave on a high; what to say at the end; wrap up a chat warmly; networking goodbye
+s: Vanessa passes on a line her mother uses at the end of any good conversation: 'It's been so great talking to you. I'm going to remember you.' She notes it gives a compliment and calms two common worries, 'Was I likeable?' and 'Will they remember me?'.
+d: Vanessa stresses it only works when you mean it, because people notice a fake. Use it only after a genuinely good conversation.
+u: After your next good conversation, say it, and make sure it's true.
+r: vve-m-ease-out-cues, vve-exit
+f: How do I end a conversation? || What do I say at the end of a good chat?
+src: Vanessa Van Edwards (YouTube, a line from her mother), Sep 2020 https://www.youtube.com/watch?v=cujUSFamR4I&t=63

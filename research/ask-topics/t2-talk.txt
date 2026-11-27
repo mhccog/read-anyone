@@ -1,6 +1,6 @@
 ## t-start | openers | How do I start a conversation?
 q: start a conversation; opener; openers; first thing to say; talk to a stranger; approach someone; break the ice; icebreaker; conversation starters; how to begin; first line; nice to meet you
-n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story, vve-m-first-question-good
+n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story, vve-m-first-question-good, vve-m-numbers-questions
 b: Open warm, then ask something that needs a real answer. Vanessa's research says autopilot lines like "Nice to meet you" and "What do you do?" are forgettable, so swap in a sparker: "Working on anything exciting these days?" or "What was the highlight of your day?" If you're somewhere specific, use it — "How do you know the host?" works almost anywhere. Vinh's piece is energy: give your hello a little more life than feels necessary. Chase's is to keep it open and simple — "How did you get started in this?" — and then actually listen to the answer.
 say: "So good to meet you. Working on anything exciting these days?"
 tip: Smile first, then speak. Lift your voice slightly on the hello and let the question end with a gentle rise.
@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.
