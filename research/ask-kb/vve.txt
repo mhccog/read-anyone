@@ -1765,3 +1765,12 @@ u: Before your next big moment, choose one positive intention and one process cu
 r: vg-m-adrenaline, vve-m-box-breathing, vve-m-five-minute-vocal-warmup
 f: I get nervous meeting people || How do I speak in front of a group?
 src: Vanessa Van Edwards (YouTube, citing Don Greene), Sep 2018 https://www.youtube.com/watch?v=W1T7VlHbM3A&t=96
+
+## vve-m-video-first-impression | vve | openers | Start a video call well: step back, show your hands, wave first
+a: first impression on video; start of a zoom call; awkward video start; can you hear me; look good on camera; online meeting opening
+s: Vanessa's tips for the first seconds of a video call. Sit about a foot and a half back from the camera, because a face too close feels intrusive. Keep your hands and upper body in the frame, since hands show intention and help your points land. Check how you look before you join, so you aren't tempted to watch yourself. Then look at the camera dot, not the screen, which is how you make eye contact on video, and open with a smile, a wave and a simple line like 'Good morning, how are you?' instead of 'Can you hear me?'.
+d: Adjust to your space and setup; the aim is to be seen clearly and feel natural.
+u: Before your next video call, open your camera for ten seconds, step back until your hands show, then wave and look at the dot when it connects.
+r: vg-video, vg-m-camera-distance, vve-m-mute-listening
+f: How do I come across well on video calls?
+src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60
