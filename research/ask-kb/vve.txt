@@ -1228,3 +1228,78 @@ u: With someone you find hard, open with a shared goal: "What do you think of th
 r: vve-m-platinum-rule, vve-curious-critical
 f: How do I deal with a difficult or annoying person? || We have nothing in common
 src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=1366
+
+## vve-m-maybe-a-point | vve | story | Maybe it shouldn't be a story
+a: people don't listen to my stories; story falls flat; should i tell a story; get to the point; story or point; hook
+s: Vanessa's question for a story that keeps losing people: should it be a story at all? Sometimes the listener just wants the lesson, and saying it plainly works better than a long setup. When it does need to be a story, open an information gap first, such as telling them it's the weirdest thing that has ever happened to you, so they want to know where it's going.
+u: Before your next story, ask yourself whether a one-line point would do. If not, start with a hook that tells them why to listen.
+r: vve-m-slides-failed, vve-charisma
+f: What makes a story boring? || How do I tell a better story?
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=1925
+
+## vve-m-slides-failed | vve | story | The day the slides failed
+a: presentation without slides; slides broke; too much data in a talk; boring presentation; research talk; turn data into stories
+s: Vanessa tells of a big talk where her slides wouldn't work, so she had to give an hour on data-heavy research from memory. With nothing to show, she told every lab study as a story, plus stories from her own life and her students. It became her highest-rated talk, and she realised she had been giving audiences a long list of tips instead of something to feel.
+u: Take one fact you want to share this week and tell it as a short story about one person.
+r: vve-m-maybe-a-point, vve-m-warm-competent-switch
+f: How do I speak in front of a group? || How do I tell a better story?
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=2061
+
+## vve-m-warm-competent-switch | vve | ideas | Switch between warm and competent every minute
+a: keep an audience engaged; boring presentation; too much data; presentation structure; teaching a class; engaging talk
+s: Vanessa asks the advanced speakers she coaches to switch roughly every minute between warmth and competence: a case study about one student, then the research, then something funny, then the data, then a takeaway. She also varies how she presents a single study: the numbers, then telling it as if she were a participant, then having the audience try it, then a video or cartoon of it.
+d: Staying in one mode for too long, whether all data or all jokes, is what loses people.
+u: Plan your next talk or update in one-minute blocks, and alternate a human moment with a fact.
+r: vve-charisma, vve-m-slides-failed
+f: How do I speak in front of a group? || What is charisma?
+src: Vanessa Van Edwards (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=2195
+
+## vve-m-ingroup-reading | vve | body | You read your own group best
+a: reading people from other cultures; cultural differences body language; misread someone; different culture; international team; emotions universal
+s: Vanessa points to a large review of 97 studies: people everywhere recognise basic emotions better than chance, but they are more accurate with people from their own national, ethnic or regional group. That gives you a home advantage when reading cues, and a real blind spot with people whose background differs from yours.
+d: The fix isn't to stop reading people. Take more time to learn someone's baseline, and check with a question before trusting your read.
+u: With a colleague from a different background, ask one clarifying question before acting on how you think they feel.
+r: vve-charisma
+f: How do I read people better? || How do I adapt to different people?
+src: Vanessa Van Edwards (YouTube), Sep 2024 https://www.youtube.com/watch?v=Tw5dstqWIUo&t=284
+
+## vve-m-mentor-offer | vve | groups | Find a mentor for knowledge, then offer first
+a: find a mentor; ask someone to mentor me; career advice; how to approach someone senior; networking with experts
+s: Vanessa names two mistakes. The first is choosing a mentor because they inspire you; instead, look for someone whose specific knowledge can help with your next step. The second is approaching them only to take. Mentors are busy, so offer something first: every mentee she has taken on began by being generous to her before asking for anything.
+u: Think of one person whose know-how you need, and work out one useful thing you could offer them before you ask.
+r: vve-m-expert-power
+f: How do I network without being fake? || How do I build relationships at work?
+src: Vanessa Van Edwards (YouTube), Jun 2024 https://www.youtube.com/watch?v=Etdw_cGawXs&t=22
+
+## vve-m-expert-power | vve | presence | Become the go-to person for one useful skill
+a: stand out at work; get noticed by my boss; career growth; become valuable; be known for something; promotion
+s: Vanessa built her early career by becoming the person who ran a new tool nobody else in her office understood. Her advice: pick a skill tied to your job and become a real power user of it. You can even ask your manager which skill would help the team most. Being the go-to person also builds relationships, like the colleague who loved finding cheap flights and got invited to plenty of lunches for it.
+u: Ask your manager this week: "Which skill would be most useful for me to level up?"
+r: vve-m-mentor-offer, vg-m-speak-for-work
+f: How do I come across well in work meetings? || How do I build relationships at work?
+src: Vanessa Van Edwards (YouTube), May 2024 https://www.youtube.com/watch?v=URe4WldVTIY&t=199
+
+## vve-m-team-questions | vve | groups | Two questions for your next team meeting
+a: team bonding questions; one-to-one questions; get to know my team; manager questions; team meeting icebreaker; support a stressed colleague
+s: Two of Vanessa's team-meeting questions. For fun: "What's something you don't like that everyone else seems to like?", which sparks a light debate about real tastes. For support: "What can I do to help when you're stressed?" Some people want space to process alone, while others want company, and you can only know which by asking.
+u: At your next one-to-one, ask how they like to be supported when things get stressful, and write it down.
+r: vve-m-ask-preferences
+f: How do I build relationships at work? || How do I go deeper and have meaningful conversations?
+src: Vanessa Van Edwards (YouTube), Apr 2024 https://www.youtube.com/watch?v=2X-r9Pj3xOM&t=153
+
+## vve-m-abcd-delegate | vve | groups | Delegate with A, B, C and D work
+a: how to delegate; too much on my plate; what to hand off; manager overwhelmed; give work away without guilt; team workload
+s: Vanessa's ABCD sort. List your tasks in four columns: A is work you're excellent at and love, B is work you're good at, C is work you're slow at, D is work you dread. Never give away your A work. Hand off your D and C work first, ideally to someone for whom it is A or B work, which you can find out by asking them to do the same exercise. When you hand it over, explain why: "You're great at this and I'm not, so it'll be done faster and better with you."
+d: Framed that way, delegation lands as a compliment rather than a dumped chore.
+u: Write your own ABCD list this week and pick one D task to pass to someone who'd enjoy it.
+r: vve-m-team-questions, vve-m-expert-power
+f: How do I build relationships at work? || How do I come across well in work meetings?
+src: Vanessa Van Edwards (YouTube), Mar 2024 https://www.youtube.com/watch?v=fPJv4Tdt1CA&t=19
+
+## vve-m-happy-not-impressive | vve | warmth | Think "what makes me happy", not "how do I impress"
+a: flirting nerves; how to flirt; be more attractive; pressure to be impressive; dating confidence; first impressions
+s: Asked how to start flirting, Vanessa takes the pressure off: you don't need lines or to be funny. In research she cites, people caught a genuine smile and their mood lifted, while a fake smile passed on nothing. So instead of thinking "I've got to be impressive", walk into the call, shop or bar thinking about what makes you happy. A real smile is what spreads.
+u: Before your next social event, spend a minute thinking of something that genuinely makes you happy, and let it show.
+r: vve-m-ingroup-reading
+f: How do I make a great first impression? || How do I come across as warm?
+src: Vanessa Van Edwards (YouTube), Mar 2024 https://www.youtube.com/watch?v=fzFEkk0jLY4&t=267

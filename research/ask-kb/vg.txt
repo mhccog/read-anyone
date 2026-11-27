@@ -865,3 +865,104 @@ u: Pick one thing you know well, write it out, and explain it aloud in two minut
 r: vg-m-ccc, vg-m-clean-thinking
 f: How do I explain something complex? || I talk too fast or ramble
 src: Vinh Giang (YouTube), Jul 2026 https://www.youtube.com/watch?v=Rj5W40LjspA&t=160
+
+## vg-m-three-peaks | vg | story | Tell the story from its peak
+a: people lose interest in my stories; stories too long; boring story; long setup; how to tell a story; get to the point of a story
+s: Asked why people drift halfway through a story, Vinh says it's usually the setup: we take too long to reach the moment that matters. His fix is to find one of three peaks (the emotional peak, the action peak, or the moment the lesson landed) and tell only the part around it. Like a film, drop the listener straight into the scene instead of explaining what happened the day before.
+d: He still defends stories: three quick tips may be useful, but people remember what they felt, and stories are what make them feel.
+u: Take a story you tell often and start it at the peak moment instead of at the beginning.
+r: vg-m-explain-loop
+f: What makes a story boring? || How do I tell a better story?
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=1865
+
+## vg-m-gesture-vocab | vg | body | Widen your gesture vocabulary
+a: same gesture all the time; what to do with my hands; repetitive gestures; monotone; open palms; stiff body when speaking
+s: Vinh says that after learning about open palms, he used that one gesture for everything. His advice is to grow a wider vocabulary of gestures so your hands can do different jobs. He also realised his old monotone came from never moving his body: voice and body are one instrument, and when one is locked the other goes flat.
+u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
+r: vg-m-be-engaged, vg-power-sphere
+f: What should my body be doing? || My voice is monotone
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997
+
+## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
+a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
+s: Vinh calls it the apology prefix: "Sorry, just a quick thought", "This might sound stupid", "I'm probably wrong". Its twin is the trailing qualifier tacked on the end: "I think", "could be wrong", "but that's just my opinion". Both are a habit of protecting yourself from criticism, but they shrink the idea and signal that you don't trust it. His swaps: "Here's my thought." "One idea we could explore is…" "Here's my recommendation." "Before we continue, I want to clarify one point."
+d: You can still be open to being wrong. Say the idea cleanly, then invite pushback: "What am I missing?"
+u: In your next meeting, catch one apology prefix before it comes out and start with "Here's my thought" instead.
+r: vg-m-headline-first, vve-confident-language
+f: How do I sound more confident? || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=ha5qaiwNHTc&t=57
+
+## vg-m-speak-for-work | vg | presence | Let your work speak, and speak for your work
+a: nobody notices my work; hate self-promotion; how to talk about achievements; bragging; get credit at work; promotion
+s: Vinh's point is that quiet good work often goes unseen. You don't need to brag or make yourself the hero; you need to give context for the value you created without shrinking it. Something like: "Here's the part of the results I was able to drive" or "I'd love to share the impact of the changes I made."
+d: Sharing what you did is information your team needs, not showing off.
+u: At your next check-in, name one result and the specific part you played in it.
+r: vg-m-apology-prefix
+f: How do I come across well in work meetings? || How do I talk about myself without bragging?
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=ha5qaiwNHTc&t=896
+
+## vg-m-two-beats | vg | listening | Wait two extra beats
+a: conversations stay shallow; people give short answers; how to get people to open up; i jump in too fast; listening better
+s: When someone finishes talking, Vinh suggests staying quiet for two extra beats before you reply. People usually fill that small gap themselves, and what they add is often the deeper, more personal reason behind what they just said.
+d: It can feel awkward at first. Keep a warm, interested face so the pause reads as attention rather than judgement.
+u: In your next chat, count two silent beats after the other person stops, and see what they add.
+r: vg-pause, vg-m-offer-and-echo
+f: How do I go deeper and have meaningful conversations? || How do I listen better?
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=CBbapaz9v2E&t=321
+
+## vg-m-one-clean-sentence | vg | voice | Shorter sentences carry more conviction
+a: ramble; long sentences; sound unsure; lose people halfway; repeat myself; get to the point
+s: Vinh notes that long, looping sentences drain conviction: by the time you land, people have lost the thread. His example turns a stumbling explanation about ducklings into one clean line: ducklings are bright yellow, but their feathers darken as they grow. Say the point in the shortest sentence that still makes sense.
+u: Before your next message or update, cut your longest sentence in half.
+r: vg-m-apology-prefix, vg-spark-point-link
+f: I talk too fast or ramble || How do I sound more confident?
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=CBbapaz9v2E&t=672
+
+## vg-m-open-loop | vg | story | Open a loop and close it later
+a: keep people listening; hook; suspense in a story; people lose interest; presentation opening; storytelling trick
+s: Vinh's storytelling device: open a loop early with a question or a small mystery, and don't close it until later. Our brains hang on to unfinished things, so an open loop keeps people with you while you get through the middle.
+d: Always close it. A loop left open feels like a trick rather than a story.
+u: Start your next story with the strange detail ("I ended up apologising to a parrot") and explain it at the end.
+r: vg-m-three-peaks, vve-m-maybe-a-point
+f: What makes a story boring? || How do I tell a better story?
+src: Vinh Giang (YouTube), Oct 2025 https://www.youtube.com/watch?v=TbB7hSBVKDM&t=684
+
+## vg-m-voice-notes | vg | practice | Send a voice note instead of a text
+a: practise speaking every day; build rapport online; networking message; linkedin outreach; sound more natural; reach out to people
+s: Vinh sends voice notes where most people would type, from friends to people he contacts on LinkedIn, and says most reply warmly, often surprised the feature exists. It's daily speaking practice that costs nothing, and hearing a real voice builds rapport faster than text.
+u: Today, reply to one message with a short voice note instead of typing.
+r: vg-practice, vg-m-random-word
+f: How do I practise these skills? || How do I build rapport quickly?
+src: Vinh Giang (YouTube), Oct 2025 https://www.youtube.com/watch?v=VrUBS3xX0s4&t=175
+
+## vg-m-numbers-context | vg | ideas | Give numbers a picture
+a: explain data; numbers in a presentation; boring statistics; make data clear; people switch off at numbers; reporting results
+s: The more technical the number, the faster people switch off, says Vinh. Swap decimals and big exact figures for simple comparisons: instead of a 7.3-point score change, "for every ten customers, seven now love us, compared with five before"; instead of a twelve-million reach figure, "more people than live in Belgium".
+u: Take one number from your next update and turn it into a comparison someone could picture.
+r: vg-m-one-clean-sentence, vve-m-warm-competent-switch
+f: How do I speak in front of a group? || How do I come across well in work meetings?
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=3v0q70uCXQM&t=636
+
+## vg-m-look-sound-first | vg | presence | Work on looking and sounding confident, not feeling it
+a: don't feel confident; nervous before presentation; how to feel confident; fake it till you make it; confidence hack; job interview nerves
+s: Vinh's look, feel and sound framework. Almost everyone says they want to feel more confident, yet feeling is the hardest of the three to control. So start with the two you can control: how you look (posture, eye contact, gestures) and how you sound (volume, pace, pitch). He says the feeling tends to follow the behaviour.
+u: Before your next nervous moment, fix two things you can control: stand tall and slow your first sentence.
+r: vg-m-be-engaged, vg-m-apology-prefix
+f: How do I sound more confident? || How do I stop being nervous?
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ebkSxOSaQ4o&t=209
+
+## vg-m-random-word | vg | practice | The random word drill
+a: mind goes blank; can't think on my feet; speak on the spot; impromptu speaking; turn thoughts into words; practice exercise
+s: Vinh's favourite drill for linking mind and mouth: open a random word generator, take whatever word comes up, and speak about it for a minute straight away. Pair it with a simple structure, such as one thing, two types or three steps, so you practise organising your thoughts as you speak.
+u: Do one random word today and talk about it for 60 seconds out loud.
+r: vg-practice, vg-m-voice-notes
+f: What do I do when I'm put on the spot? || How do I practise these skills?
+src: Vinh Giang (YouTube), Aug 2025 https://www.youtube.com/watch?v=aUBPWT-D5_U&t=47
+
+## vg-m-try-on-styles | vg | practice | Try on other people's styles like outfits
+a: how to improve communication fast; learn from great speakers; find my style; who to learn from; copy a speaker
+s: Vinh's fast track: choose three to five communicators you admire (a speaker, a colleague, someone online), study how they move, sound and handle hard questions, then try their habits on like outfits. It feels odd at first, but over time you keep what fits and your own style forms from the mix.
+u: Pick one communicator you admire and borrow just one habit of theirs in a conversation this week.
+r: vg-practice, vg-m-random-word
+f: How do I practise these skills? || How do I find my own style?
+src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=uZRMykRmJRg&t=884

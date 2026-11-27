@@ -1,6 +1,6 @@
 ## t-listening | listening | How do I become a better listener?
 q: better listener; listening; listen better; how to listen; active listening; bad listener; not listening; zoning out while listening
-n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story
+n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story, vg-m-two-beats
 b: Good listening is mostly catching your own habits. Vinh lists five traps — judging, advising, one-upping, mind reading and daydreaming — and says spend a week just noticing which one is yours. To stop planning your reply while they talk, try his theatre game Last Word, Last Letter. Then show you're listening: Vanessa's slow nods and little "mm-hm… and then?" sounds invite more, and Chase says let your face react to the good bits. Finish with reflection: give back a key word they used, and let them go further.
 say: "Hang on — 'stuck'? Tell me more about that."
 tip: Repeat their word softly with a slight rise, then nod slowly and say nothing until they carry on.
@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.

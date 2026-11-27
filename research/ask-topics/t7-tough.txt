@@ -90,7 +90,7 @@ src:
 
 ## t-apologise | tough | How do I apologise well (and stop over-apologising)?
 q: apologise; apologize; apology; say sorry; sorry; over apologising; i say sorry too much; made a mistake; messed up; my fault
-n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin
+n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin, vg-m-apology-prefix
 b: Apologise once, properly, for real mistakes — and drop the reflex "sorry" everywhere else. Vinh lists over-apologising as a low-status habit that makes people take you less seriously; his swap is to start with a pause, not an apology, or to say "thank you" instead ("Thanks for waiting" rather than "Sorry I'm late"). Chase's composure point fits: grovelling is collapse. When you do need to apologise, name exactly what you did, how it affected them, and what you'll do now — then stop. Vanessa notes that owning a small flaw makes you easier to warm to, not weaker.
 say: "I got that wrong, and it cost you an evening. I've fixed it, and it won't happen again."
 tip: Say it slowly and plainly, with eye contact. One clear apology lands; three nervous ones don't.

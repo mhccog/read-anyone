@@ -50,7 +50,7 @@ src: Boothby et al. 2018, the liking gap
 
 ## t-big-moment | confidence | Nerves before a big moment
 q: presentation nerves; big meeting; speech nerves; before a presentation; stage fright; public speaking nerves; interview nerves; pitch nerves; before a talk
-n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline, ch-m-interview-excited
+n: ch-nervous-excited, vg-pause, vg-rate, vg-presence, ch-stop-worrying, all-label-feeling, vg-m-adrenaline, ch-m-interview-excited, vg-m-look-sound-first
 b: Treat the hour before like an athlete would. Burn off the adrenaline first — Vinh says a shaky voice is your body shaking, so a brisk walk or a few press-ups genuinely helps. Then breathe out slowly and name the feeling. Chase suggests calling it excitement and asking two questions: what's actually worrying me, and what can I do about it right now? Then move your focus to the audience: you can only be self-conscious if you're thinking about yourself, so ask "how can I help them?" Once you start, pause before your first sentence and speak slower than you think you need to.
 say: "Before I start, the one thing I want you to leave with is this…"
 tip: Plant your feet, take one breath, and let the first word come out lower and slower than normal.
