@@ -1309,3 +1309,12 @@ u: Before telling a practised story, take ten seconds to remember how it felt wh
 r: vg-m-practise-as-you-deliver, vg-m-rehearse-three-ways
 f: How do I speak in front of a group? || How do I tell a good story?
 src: Vinh Giang (YouTube, joint video), Nov 2026 https://www.youtube.com/watch?v=5gTXJ7sl7AY&t=0
+
+## vg-m-distraction-rule | vg | practice | The golden rule: if it distracts from your message, fix it
+a: distracting habits when I speak; tics; fidgeting; filler sounds; what to work on first; improve my speaking; clicking sounds
+s: Vinh's rule when you review a recording of yourself is to ask what distracts people from the message. It might be a habit you never noticed, like clicking your tongue, repeated grammar slips or filler words, and he says to address it rather than wave it away. If it bothers you on playback, it will bother listeners. An AI transcript can help you spot repeated mistakes and structure.
+d: One or two slips in twenty minutes are fine; it becomes a problem when the same one keeps repeating.
+u: Watch five minutes of yourself speaking and note the one thing that pulls your attention from the message.
+r: vg-m-record-wait, vg-m-three-pass-review, vg-m-small-slips
+f: How do I improve my speaking? || I talk too fast or ramble
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=HSJvpP1X_q0&t=1018
