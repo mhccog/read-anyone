@@ -80,7 +80,7 @@ src: Ranehill et al. 2015
 
 ## t-hands | body | What do I do with my hands?
 q: hands; what to do with my hands; gestures; gesturing; fidgeting; hands in pockets; arms; talking with hands
-n: vg-power-sphere, vve-triple-threat, vve-power-cues, vve-danger-cues, vg-movement, vg-m-gesture-vocab
+n: vg-power-sphere, vve-triple-threat, vve-power-cues, vve-danger-cues, vg-movement, vg-m-gesture-vocab, vg-m-too-close
 b: Keep them visible and let them help you explain. Vinh's Power Sphere is the zone between your navel and your eyes, elbows off your sides — gestures there look purposeful. Palms up invite people in; palms down sound firm and certain. Vanessa says visible hands build trust, explanatory gestures help people follow your point, and fidgeting or self-touching reads as nerves. When you're not gesturing, let your hands rest loosely. Vinh's simplest rule: move to mark a point, then go still.
 say: "There are really three things here — one… two… three."
 tip: Count the points on your fingers at chest height, then let your hands settle while you pause.

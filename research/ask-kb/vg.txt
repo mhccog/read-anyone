@@ -1058,3 +1058,105 @@ u: Think of one person close to you: when they're upset, do they want you to mat
 r: vg-match-mirror-lead
 f: How do I calm down someone who's angry? || How do I talk better with my partner or family?
 src: Vinh Giang (YouTube), Dec 2024 https://www.youtube.com/watch?v=jMG6Q0MGdMc&t=67
+
+## vg-m-style-colours | vg | warmth | Shape your first sentences to their style
+a: talk to different personalities; adapt my style; direct boss; chatty colleague; slow to decide; detail person; they don't connect with me
+s: Vinh sorts communication styles into four rough colours. Direct, decisive people want the headline, the result and the next step. Upbeat people want energy, ideas and a light touch, not a long manual. Calm, steady people want patience, support and a pace that feels comfortable. Precise people want the data, a clear plan and no exaggeration. His point is to adjust your delivery for whoever is in front of you without changing who you are, and to judge people less once you see they simply speak a different language.
+d: It's a rough lens, not a label for a person. Most people mix styles and shift under stress, so treat your read as a guess and check it by listening to how they talk and what they ask for.
+u: Before your next important chat, ask yourself what would make it easy for them: a headline, a fun idea, reassurance or the details? Shape your first two sentences to fit.
+r: vg-match-mirror-lead, vg-m-meet-their-level
+f: How do I adapt to different people? || How do I talk to my boss or someone important?
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ikbcrpowlIs&t=757
+
+## vg-m-social-ladder | vg | confidence | Climb social confidence one small rung at a time
+a: social anxiety; scared to talk to people; avoid social situations; shy; nervous about speaking up at work; start small
+s: Vinh believes social anxiety mostly comes from unfamiliarity: we spend so much time on screens that we practise face-to-face talk far less. Drawing on ideas from a psychologist on his team, he says to start small, because going from scared of snakes straight to holding one would be too much. His ladder: send a friend a short voice message and then a video message, then use a staffed checkout instead of self-checkout and ask the person a few questions, then ask your manager for a few minutes in the next meeting to share something useful. He adds that something only feels weird because it is unfamiliar.
+d: If anxiety is severe or gets in the way of daily life, a therapist is the right person to see. This is a gentle practice ladder, not treatment.
+u: Choose one rung and do it this week: at a staffed checkout, ask the person one question about their day.
+r: vg-m-pragmatic-mentors, vve-m-nervous-laugh-rule
+f: I get nervous meeting people || I'm shy at parties
+src: Vinh Giang (YouTube), Nov 2024 https://www.youtube.com/watch?v=t3g49YHLYlk&t=392
+
+## vg-m-story-details-dialogue | vg | story | Bring a story to life with detail, a line of dialogue and a point
+a: my stories are flat; make a story more engaging; tell a story about a person; stories fall flat; add detail to a story
+s: Coaching a participant live, Vinh shows three upgrades to a plain story about meeting her teacher. First, be specific: instead of just naming the person, describe how he looked and dressed. Second, give him a line of dialogue, even a grumpy one, because it shows personality. Third, invite listeners in with the word imagine, then close by saying why you are telling it, such as how meeting your heroes and finding they are human can be inspiring rather than disappointing.
+u: Take a story you tell often and add one detail we could see, one thing someone said, and one sentence on why it matters.
+r: vg-link, vg-m-three-peaks, vg-stakes
+f: How do I tell a good story? || How do I be more interesting?
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=YzbzIzgvRLY&t=578
+
+## vg-m-heckler-park-it | vg | tough | When someone challenges you mid-talk: thank, park it, carry on
+a: heckler; someone argues with me in a meeting; audience member interrupts; something goes wrong while presenting; stay in control when speaking
+s: Vinh's way to handle a heckler is to pause, look at them and thank them for their view. Then say you're partway through and would love to hear it properly afterwards, and ask if it's okay to finish first. His wider rule for anything that goes wrong while you hold the floor, whether tech or a challenge: acknowledge it, take charge, say what happens next, and stay calm and authoritative while you fix it. For formal events he suggests lining up someone beforehand who can deal with disruptions.
+d: This suits a pushy interruption. If the challenge is a fair point, address it or say you will come back to it. Vinh's own advice elsewhere is to welcome disagreement.
+u: Write one calm sentence you could use to park a challenge, such as 'Thanks, I'd like to hear that after I finish this part.'
+r: vg-m-welcome-disagreement, vg-hard-to-interrupt
+f: How do I handle sceptical pushback? || How do I speak to a group?
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=_NY-Mw97UsU&t=315
+
+## vg-m-get-a-word-in | vg | tough | Can't get a word in? Signal, add a sound, then commit
+a: someone never stops talking; can't get a word in; dominates the conversation; keeps talking over me; need to interrupt politely
+s: Vinh describes himself as someone who gets carried away, so it is usually passion rather than rudeness. His steps, softest first: give a visible signal that you have something to say, like a lifted hand or finger. Pair it with a short sound or phrase such as 'just quickly'. If that fails, say you need a minute to share your idea, and carry on speaking even if they are still talking, committing fully rather than trailing off or sighing.
+d: Use the gentler steps first. With a boss or in a tense setting, 'Can I add one thing?' is usually enough.
+u: Practise your own 'just quickly' sentence out loud once so it comes out steady when you need it.
+r: vg-m-interrupted-kindly, vg-hard-to-interrupt
+f: I keep getting interrupted || How do I get away from someone who won't stop talking?
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=_NY-Mw97UsU&t=394
+
+## vg-m-too-close | vg | body | Someone standing too close? Hold a drink and step back
+a: someone stands too close; invades my personal space; awkward at networking events; don't know what to do with my hands; get some space
+s: Vinh's two easy moves at networking events: hold a drink so your hands have something to do, and if someone crowds you, take a step back with a light excuse such as not wanting to spill on them. He also notes that some people simply don't realise they are stepping into your space.
+d: Comfortable distance varies between people and cultures. Assume good intent and stay friendly.
+u: At your next event, pick up a drink early and notice how it changes what your hands do.
+r: vve-m-close-talker, vg-m-adrenaline
+f: What do I do with my hands? || I get nervous meeting people
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=f0Zgfg4hce8&t=291
+
+## vg-m-camera-distance | vg | voice | Frame yourself on camera at a comfortable distance
+a: video call feels awkward; how to position my camera; look better on zoom; laptop camera too close; improve video quality
+s: Vinh uses the study of personal distance to explain video framing. If only your face fills the screen, it feels like intimate space, which can make people uneasy. Head and shoulders feels like personal space. Showing your torso and above feels like a normal social distance, and people tend to feel more connected. Moving a laptop back helps but lowers quality, so he recommends an external camera and microphone.
+u: Sit back until the camera shows you from the chest up, then check whether your voice and picture still look clear.
+r: vg-video, vg-m-camera-room
+f: How do I come across well on video calls?
+src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=RlDnw7NjhvE&t=21
+
+## vg-m-ai-question-rehearsal | vg | practice | Ask an AI for the questions you might get, then answer on camera
+a: prepare for Q&A; fear of unexpected questions; practise answering tough questions; think on my feet; speak in a conference session
+s: Vinh suggests describing your situation to an AI chatbot, such as the topic and audience, and asking it for around twenty questions people might ask. Then switch on your camera and answer each one out loud. When you watch it back you will spot both delivery habits and knowledge gaps, because a stumble can simply mean you did not know the answer yet.
+d: Treat the AI list as a starting point. It can't know your real audience.
+u: Ask a chatbot for ten likely questions on your next talk, record yourself answering three, and watch them back.
+r: vg-m-impromptu-drill, vg-m-pat
+f: What do I do when I'm put on the spot? || How do I speak in front of a group?
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=_NY-Mw97UsU&t=38
+
+## vg-m-story-as-evidence | vg | story | In an interview, show a trait with a short story
+a: tell me about yourself; job interview; interview question tell me a time; prove I'm a good fit; sound confident without bragging
+s: Vinh says that when you claim a quality like being a risk taker, the interviewer is silently asking for evidence. So answer with a short story that shows it. He keeps a back pocket of stories because he writes them down and reviews them. His example for an innovation role: in the first week of the pandemic he let himself panic for about a week, then focused on what he could control and moved his training online from his garage.
+u: Pick the quality the role needs most and write a four-sentence story that shows it, ending with why it makes you a good fit.
+r: vve-m-trait-stories, vg-story-bank
+f: How do I do well in a job interview? || How do I talk about myself without bragging?
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121
+
+## vg-m-list-answer | vg | practice | Buy thinking time by answering in a list
+a: put on the spot; blank when asked a question; need time to think; can't organise my answer; ramble
+s: Vinh's trick for questions you didn't expect: pause for a few seconds and find just the first point. Then answer as a short list: 'the first reason is…'. While you speak the first point, the second tends to arrive, and since nobody knows how many you planned, you can stop after two or one.
+u: Next time you get a surprise question, give yourself a three-second pause, then start with 'the first thing is…' and take it one point at a time.
+r: vg-321, vg-m-pat, vg-pause
+f: What do I do when I'm put on the spot?
+src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=BlrCVoh5gsk&t=190
+
+## vg-m-feedback-with-care | vg | tough | Giving feedback: ask first, name what works, then say 'I noticed'
+a: how to give feedback; criticise without upsetting; coach someone; tell someone to improve; manager feedback
+s: Vinh opens by asking whether the person wants feedback and saying it comes from care and a wish to see their best parts shine. He praises what they did well first, because new people often don't know. Then he gives specific points using 'I noticed' rather than 'you' statements, which feel less like an attack, and avoids vague remarks like 'could be better'.
+u: Before your next piece of feedback, write one specific 'I noticed…' sentence and one thing that worked.
+r: vg-m-feedback-sandwich, vg-situation-not-person
+f: How do I give feedback?
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=f0Zgfg4hce8&t=463
+
+## vg-m-say-it-again | vg | ideas | If it matters, say it again in a different way
+a: people forget what I say; teach someone; explain something important; train my team; they didn't listen
+s: A learning specialist told Vinh that his teaching had too little repetition. Teachers often assume that once they've explained something, it's learned, which is a flawed assumption. Repetition is a core part of learning, so recap the key idea and revisit it in a new form.
+u: Choose the one point you most want remembered from your next explanation, and say it at the start, the middle and the end.
+r: vg-m-explain-loop, vg-m-open-loop
+f: How do I explain things clearly?
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=VudpIQVORSI&t=249

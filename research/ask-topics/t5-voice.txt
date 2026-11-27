@@ -50,7 +50,7 @@ src:
 
 ## t-video | voice | How do I come across well on video calls?
 q: video call; zoom; teams call; online meeting; on camera; webcam; virtual meeting; video
-n: vg-video, vve-imagery, vg-expression, vve-triple-nod, vg-m-camera-room, vve-m-mute-listening
+n: vg-video, vve-imagery, vg-expression, vve-triple-nod, vg-m-camera-room, vve-m-mute-listening, vg-m-camera-distance
 b: Bring a bit more of everything than you would in person. Vinh's checklist: camera on at hello, torso and hands in shot, good light and sound, and a little more energy than feels natural, since the screen flattens you. Let your face move — a blank face reads as "doesn't care". Vanessa notes your background and picture send warmth or competence signals too, so check what's behind you. Nod visibly while others talk. And for your key point, looking at the lens rather than the faces makes it feel like eye contact.
 say: "Can I jump in with one thought here?"
 tip: Look at the lens on your key sentence, smile, and speak about 10% more energetically than in person.

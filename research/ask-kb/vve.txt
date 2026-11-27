@@ -1400,3 +1400,78 @@ u: Pick your top trait and write a three-sentence story that shows it.
 r: vve-m-real-weakness, vg-m-speak-for-work
 f: How do I talk about myself without bragging? || How do I do well in a job interview?
 src: Vanessa Van Edwards (YouTube), Sep 2022 https://www.youtube.com/watch?v=qVQUoXuWSoM&t=9
+
+## vve-m-ai-roleplay | vve | practice | Rehearse a hard conversation with an AI role-play
+a: difficult conversation with an employee; practise before a hard talk; accountability conversation; nervous about feedback; role-play
+s: Vanessa's team demonstrates an AI tool built on their teaching. You describe the situation and your goal, say how difficult the other person is, and give the setting, because where you talk matters. Naming both characters helps you treat them as real people. The tool plays the other person, replies in turn and gives feedback on each of your lines.
+d: Don't share confidential details. An AI is a rehearsal partner, not the real person, who will react differently.
+u: Write a three-line brief with who it is, the setting and what you want, and ask any AI chatbot to play the other person for five minutes.
+r: vve-m-awkward-truth, vg-m-ai-question-rehearsal
+f: How do I give feedback? || How do I deal with a difficult person?
+src: Vanessa Van Edwards (YouTube, with her team), May 2024 https://www.youtube.com/watch?v=1b9WNnVVq-w&t=72
+
+## vve-m-tell-them-the-question | vve | confidence | Make a promise to yourself stick: tell someone, and tell them what to ask
+a: can't keep promises to myself; hold myself accountable; stay consistent with habits; skip the gym; follow through
+s: Alex Sheen, a guest on Vanessa's show, says small promises we make only to ourselves are the ones we break most, since nobody knows if we skip them. His fix is to bring other people in: announce the promise to someone. Vanessa adds that you should also tell that person how to check in, because some people respond to playful nudges and others to a direct question.
+u: Tell one person a small promise for tomorrow, and tell them the exact way you'd like them to ask about it.
+r: vg-m-prime-the-change
+f: What should I practise every day? || How do I get better at talking to people?
+src: Vanessa Van Edwards (YouTube, with Alex Sheen), Aug 2022 https://www.youtube.com/watch?v=DZio5xOpP6M&t=651
+
+## vve-m-should-check | vve | confidence | Catch the word 'should' and ask where it came from
+a: I should do more; guilt about time; I never have enough time; stories I tell myself; autopilot thoughts
+s: Kindra Hall, a guest on Vanessa's show, suggests treating the word 'should' as a signal to pause. Ask where the idea came from and whether it is true. Her example is a rule that a child's birthday party must be the weekend right after the birthday; it probably came from how you grew up, not from a real requirement. She also says to notice stock phrases like 'I don't have enough time' that you repeat to yourself and others, since saying them keeps them true.
+u: This week, write down each 'should' you catch and ask one question: whose rule is this?
+r: vve-m-trait-stories
+f: I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, with Kindra Hall), Aug 2022 https://www.youtube.com/watch?v=rTOdSdsy7fQ&t=847
+
+## vve-m-start-fresh-question | vve | ideas | Ask: 'If I were starting fresh, would I take this on?'
+a: overloaded; too busy; can't prioritise; keep doing things I don't want to; stuck on a project that isn't working
+s: Dorie Clark, a guest on Vanessa's show, uses a short checklist of questions for her to-do list, including whether she should be doing the task at all and whether she would choose it if she were starting over. The second question counters the habit of throwing more effort at something just because you already put effort in. Vanessa says she went through her own to-do list with these questions.
+u: Open your to-do list and ask of each big item: would I start this today? Remove or pause one.
+r: vve-m-say-no-calendar
+f: How do I say no?
+src: Vanessa Van Edwards (YouTube, with Dorie Clark), Jun 2022 https://www.youtube.com/watch?v=BRrwj2fAOok&t=539
+
+## vve-m-say-no-calendar | vve | tough | Before saying yes to a request, ask two quick questions
+a: say no to meetings; someone wants to pick my brain; overcommitted; regret saying yes; calendar full
+s: Jenny Blake, a guest on Vanessa's show, describes the habit of saying yes to a request weeks away and regretting it when the day comes. Her checks: would I have proactively invited this? And if this were tomorrow, would I still say yes? Tomorrow is a shorter time frame, which makes it easier to see the real cost.
+u: Next time you're asked for a favour, say you'll check and get back, then run the two questions before replying.
+r: vve-m-start-fresh-question
+f: How do I say no?
+src: Vanessa Van Edwards (YouTube, with Jenny Blake), Sep 2022 https://www.youtube.com/watch?v=sQOirEERiZE&t=4
+
+## vve-m-hug-before-talk | vve | deeper | At the end of the day, hug first and talk after
+a: partner and I argue after work; reconnect with my partner; stressed when we get home; relationship; feel distant
+s: John Howard, a guest on Vanessa's show, shares a reunion exercise from couples therapy: when you reunite after work, hug for a while before you talk, and hold it until you both relax. He says words can overload a stressed nervous system, while a hug gives it something simple to settle on. He also suggests a weekly moment of deeper, direct appreciation, looking at your partner and saying the true things that feel slightly awkward to say.
+d: Only if you both welcome touch, and not as a way to avoid a conversation that needs to happen.
+u: Tonight, try thirty seconds of a hug before you ask each other about the day.
+r: vve-appreciation
+f: How do I talk better with my partner or family?
+src: Vanessa Van Edwards (YouTube, with John Howard), Feb 2022 https://www.youtube.com/watch?v=MSAFP4C7M30&t=546
+
+## vve-m-stop-replace-thought | vve | confidence | Spiralling after a stumble? Acknowledge, stop, replace
+a: spiral after a mistake; negative thoughts before a presentation; flubbed my intro; mental toughness; lose confidence mid-talk
+s: Performance psychologist Dr Nate Zinsser, a guest on Vanessa's show, says you can't win a fight you don't know you're in, so first notice that your mind is feeding you the wrong story. Next, stop it with a signal such as a stop sign in your mind. Then replace it with a constructive memory or fact about yourself, like how well a past review went. He says mentally tough people still feel nerves; they just steer.
+u: Choose one 'proof' memory now, like a time you did well, so you have a replacement ready for the next wobble.
+r: vve-m-should-check, vg-m-small-slips
+f: Nerves before a big moment || I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, with Dr Nate Zinsser), Mar 2022 https://www.youtube.com/watch?v=AWTKaSAF8Qo&t=690
+
+## vve-m-plan-vs-actual | vve | tough | Team member not pulling their weight? Compare planned and actual work
+a: coworker doesn't do their share; free rider; group project; unfair workload; team member lets others pick up work
+s: Tessa West, a guest on Vanessa's show, calls a team member who offloads work a free rider, the most common type of difficult colleague. Her first step is for everyone to write down what they plan to do and then what they actually did, including unplanned tasks. The gap shows up when you compare. She adds that a named note-taker who turns meeting tasks into a shared list helps.
+d: Do this for the whole team so it doesn't feel like singling someone out.
+u: Start a shared list for your next team project where each person writes planned and done.
+r: vve-m-awkward-truth, vg-m-firm-friendly
+f: How do I deal with a difficult or annoying person?
+src: Vanessa Van Edwards (YouTube, with Tessa West), Feb 2022 https://www.youtube.com/watch?v=SsuCSyWc604&t=446
+
+## vve-m-inner-critic-coach | vve | confidence | Turn your inner critic into a blunt friend
+a: inner critic; mean voice in my head; fear of embarrassment; self-doubt; stop being hard on myself
+s: Lisa Bilyeu, a guest on Vanessa's show, suggests imagining the harsh inner voice as a friend who wants you to reach your goal and tells you the truth. Instead of trying to silence it, listen for the practical point inside, such as what you're actually weak at and what to do about it. She calls choosing to listen and use it an act of confidence.
+u: Next time the voice says you were terrible, ask it for the one specific thing to do differently, and write that down.
+r: vve-m-stop-replace-thought
+f: I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, with Lisa Bilyeu), May 2022 https://www.youtube.com/watch?v=K9owHdtd3mQ&t=536

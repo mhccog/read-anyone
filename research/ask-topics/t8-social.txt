@@ -10,7 +10,7 @@ src: Mastroianni et al. 2021
 
 ## t-escape | endings | How do I get away from someone who won't stop talking?
 q: wont stop talking; cant get away; trapped in conversation; stuck talking; escape a conversation; talker; chatterbox; monopolise; get out of a conversation
-n: vve-exit, vve-connector, all-end-on-purpose, ch-gratitude
+n: vve-exit, vve-connector, all-end-on-purpose, ch-gratitude, vg-m-get-a-word-in
 b: Wait for a breath, then end kindly and firmly. Vanessa's gentle sequence for a monologue: the Fish (open your mouth slightly, as if about to speak), then the Bookmark (raise a hand, palm out), and use the pause to say a warm goodbye. Mention something they said so they know you listened. An introduction is the easiest way out: bring someone in, then step back. A quick thank-you keeps it warm, not abrupt. Don't invent elaborate excuses; one clear line and moving your feet does it.
 say: "I've loved hearing about your trip — I promised I'd catch up with Sam, so I'll let you go."
 tip: Touch your glass or bag as you speak, turn your feet towards your exit, and keep smiling as you go.
@@ -100,7 +100,7 @@ src:
 
 ## t-interview | work | How do I do well in a job interview?
 q: job interview; interview; interviewing; hiring; recruiter; job application; tell me about yourself interview
-n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories
+n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence
 b: Prepare stories, not just answers. Pick three or four from your work with real stakes, and shape them Vinh's way: start at the moment of tension, give one clear point, then link it to the job. Vanessa suggests a short, hooky logline for "Tell me about yourself" and her Triple Threat for the first seconds: hands visible, Launch Stance and good eye contact. Nervous? Chase's reframe is "I'm excited", not "calm down". End by asking a real question about the team or the work.
 say: "One example: we were three weeks behind, so I split the project into two releases — and we shipped on time."
 tip: Practise your top stories aloud, and pause after the result so it lands.
@@ -110,7 +110,7 @@ src: Brooks 2014
 
 ## t-family | social | How do I talk better with my partner or family?
 q: partner; family; spouse; parents; kids; children; relationship; boyfriend; girlfriend; husband; wife; close people; people closest to me
-n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing, ch-m-do-right, vve-m-year-end-questions, vg-m-calm-isnt-universal
+n: vg-listening, vg-traps, vve-appreciation, vve-dreambuilding, ch-heard-seen, ch-one-new-thing, ch-m-do-right, vve-m-year-end-questions, vg-m-calm-isnt-universal, vve-m-hug-before-talk
 b: Listen to them like someone new, and say the appreciation out loud. Vinh says listening is the bigger half of connection; ask yourself afterwards what seemed to matter most to them. Watch his traps — judging, advising, mind reading — which creep in most with people we know well. Chase's habit is to learn one new thing in every conversation, even with people you've known for years. Vanessa says thank people their way (words, time, help), and when they share a goal, get excited and help them dream it up.
 say: "I noticed how much effort you put into today — thank you."
 tip: Put your phone away, face them fully, and keep your voice soft and warm.
