@@ -1810,3 +1810,12 @@ u: Before your next meeting, pick one question or game from this list and tell t
 r: vve-m-first-question-good, vve-friends
 f: How do I make friends? || How do I start a conversation?
 src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61
+
+## vve-m-phone-hello-mood | vve | voice | On the phone, your mood is in your hello
+a: sound good on the phone; phone interview; call a client; sound friendly on calls; nervous at the start of a call; answer the phone well
+s: Vanessa says people form a view of you from your first word on a call. In her lab's small test, the same people recorded their hello while thinking of something happy, sad or angry, and listeners could hear the mood. The happy hello was rated most likeable and the angry one least. Her tips: think of something that makes you genuinely happy before you speak, and don't read stressful emails while you wait on hold. Look at the person's photo while you talk, and smile when you say hello.
+d: It's a small informal experiment, not a large study. Don't force a cheerful tone you don't feel; thinking of something good is enough.
+u: Before your next call, take one breath, think of something that makes you smile, then say hello.
+r: vve-permission-warmth, vve-m-outbreath-hello
+f: How do I sound more confident? || How do I sound warmer?
+src: Vanessa Van Edwards (YouTube), Aug 2018 https://www.youtube.com/watch?v=5HKVPQOaT7c&t=60
