@@ -1774,3 +1774,21 @@ u: Before your next video call, open your camera for ten seconds, step back unti
 r: vg-video, vg-m-camera-distance, vve-m-mute-listening
 f: How do I come across well on video calls?
 src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60
+
+## vve-m-work-with-boss-traits | vve | tough | Working with a boss: adapt to how they like to work
+a: work better with my boss; boss is different from me; communicate with my manager; send my boss information; boss gets sidetracked; manager is anxious
+s: Vanessa and her colleague Danielle go through the five personality traits and how each shows up at work. A boss who loves new ideas may need someone who helps finish what's started, while one who dislikes change wants to hear what's staying the same. With a boss who prefers the big picture, give the top three points; with a detail-lover, give more. Chatty bosses gain energy from drop-ins, while quieter ones can find them draining. Skeptical bosses appreciate data sent ahead of time, and an anxious one may like a short 'don't panic, here's what I'm doing' heads-up.
+d: This is a way to guess at preferences, not a label. If you're unsure, ask your boss how they like to receive updates.
+u: Next time you update your boss, add one thing they'd value, such as three key points, the data, or a short heads-up.
+r: vve-speed-read, vve-vips
+f: How do I talk to my boss or someone important?
+src: Vanessa Van Edwards (YouTube, with Danielle), Jul 2017 https://www.youtube.com/watch?v=re2n4wiSv6k&t=60
+
+## vve-m-work-the-stage | vve | presence | Plan your stage as well as your talk: plant, move, match
+a: stage presence; where to stand when presenting; move on stage; locked to the podium; presenting to a large audience; look confident on stage
+s: Vanessa says how you use the stage signals confidence in your content. If you're tied to the podium, it looks as if you need the notes. Movement keeps an audience awake, so plan it with your content: beginning, middle and end on one axis of the stage, or the back for big picture, the middle for personal stories and the front when you speak directly to them. Plan your entrance too, and pick a place to plant both feet, usually front and centre if people haven't met you. If you're restricted to a spot or a podium, the same ideas still work on a smaller scale.
+d: Move to serve the message. Pacing around because you're nervous distracts, so plant, then move on purpose.
+u: In your next rehearsal, mark three spots on the floor for the start, middle and end of your talk, and walk between them.
+r: vg-presence, vve-m-five-minute-vocal-warmup
+f: How do I speak in front of a group?
+src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32
