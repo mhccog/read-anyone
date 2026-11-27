@@ -1720,3 +1720,21 @@ u: Choose one regular activity where your kind of person might be, and invite so
 r: vve-friends, vve-pebbling
 f: How do I make friends? || How do I make friends as an adult?
 src: Vanessa Van Edwards (YouTube, on AM Northwest), May 2016 https://www.youtube.com/watch?v=YLxGyUxblBk&t=30
+
+## vve-m-level-up-a-friend | vve | deeper | Deepen a friendship: try something new together and share a goal
+a: deepen a friendship; stuck in surface relationship; get closer to a colleague; bond with someone; level up a relationship; best friend
+s: Vanessa says relationships stall when they stay at the same dinners and coffees. Her three ideas: do something new together, like a climbing wall or a pottery class, since novelty makes people more open; share a goal, including being each other's accountability partner; and ask deeper questions, such as the ones from researcher Arthur Aron: what quality would you wake up with tomorrow, or what have you always wanted to do but haven't?
+d: Go at the other person's pace. Deeper questions work best when you answer them yourself too, and when both of you are comfortable.
+u: Suggest one new activity to someone you'd like to know better, and ask one deeper question while you do it.
+r: vve-m-friendship-courtship, vve-friends
+f: How do I make friends? || How do I go deeper with someone?
+src: Vanessa Van Edwards (YouTube), May 2016 https://www.youtube.com/watch?v=Q82wfAwBO7Q&t=60
+
+## vve-m-short-visit-trust | vve | warmth | Build trust in a short meeting: name, their people, a small note
+a: build trust quickly; first minutes with a client; bedside manner; short appointment; make someone feel remembered; remember details about people
+s: Dr Kofi Essel, a paediatrician, shares what he does in the first seconds with families. Check the name and whether you've met, and don't act surprised if you have. Greet the child first and ask them to introduce who they brought, which helps the parent relax and gives the child a role. Then ask what brings them in. Keep a short note of what people mention, such as a soccer match, and ask about it next time. Vanessa adds that remembering something unexpected tells people they matter. When you want to suggest a change, say first what makes sense about what they're already doing.
+d: Notes are for caring, not for leverage. Keep them to harmless everyday details that people would be happy to be asked about.
+u: After your next conversation, write one small detail they mentioned and ask about it next time.
+r: vve-m-friendship-courtship, vve-m-remember-you-line
+f: How do I build trust quickly? || How do I make people feel remembered?
+src: Vanessa Van Edwards (YouTube, with Dr Kofi Essel), Aug 2020 https://www.youtube.com/watch?v=Y_DK-z5g25M&t=215
