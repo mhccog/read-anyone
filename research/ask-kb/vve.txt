@@ -1648,3 +1648,30 @@ u: Next time a personal question stings, try 'That's a bit uncomfortable to talk
 r: vve-m-awkward-truth
 f: How do I make small talk less boring?
 src: Vanessa Van Edwards (YouTube, with Lisa Bilyeu), Mar 2026 https://www.youtube.com/watch?v=Uj9oc7AJAKQ&t=12
+
+## vve-m-repair-first-impression | vve | warmth | Made a bad first impression? Five ways to start again
+a: bad first impression; met someone on a bad day; awkward first meeting; embarrassed when I see them again; second chance with someone; fix a poor start
+s: Vanessa met someone again after a rough first meeting and used five steps. First, name it lightly: 'I was having a terrible day when we met.' Second, change the setting, so a stiff networking event becomes tacos or a walk. Third, ask for real advice, because people tend to like you more when you ask for help. Fourth, skip the autopilot small talk and ask something more interesting. Fifth, show your liking by sending a message such as 'this made me think of you'.
+d: Each step only works if it's true: the bad day must have been real, the advice something you want, and the 'thinking of you' a real thought.
+u: If you owe someone a better second meeting, pick one step, such as inviting them somewhere different for a coffee or a walk.
+r: vve-franklin, vve-thinking-of-you, vve-break-script
+f: How do I make a good first impression? || What if I made a bad first impression?
+src: Vanessa Van Edwards (YouTube), Aug 2020 https://www.youtube.com/watch?v=8zE1OAxw5Ms&t=69
+
+## vve-m-assertive-habits | vve | tough | Five small habits that make you sound assertive
+a: sound more assertive; speak up in meetings; unsure of myself; apologise too much; get ignored; confident in conversation; people talk over me
+s: Vanessa's list is: lead with your idea instead of a qualifier or an apology; keep your gaze high on the face, between the eyes and forehead; be the first to introduce yourself or others on a call; finish your point and stop, so people know you're done; and know when to say a plain 'no thank you'. She notes that trailing off teaches people they can cut in.
+d: Taking the first move is kind as well as confident when you use it to bring others in, for example by introducing people warmly.
+u: In your next meeting, say your idea in one sentence with no 'sorry' or 'maybe' in front, then stop talking.
+r: vg-m-apology-prefix, vve-assertive, vg-hard-to-interrupt
+f: How do I sound more confident? || I keep getting interrupted
+src: Vanessa Van Edwards (YouTube), Mar 2023 https://www.youtube.com/watch?v=fk-4B6WAbuo&t=0
+
+## vve-m-no-without-excuse | vve | tough | Saying no kindly: skip the excuse, buy time, offer something else
+a: say no; I'm a people pleaser; guilty saying no; can't set boundaries; decline an invitation; stop over-explaining; overcommitted
+s: Vanessa's tips for saying no: buy time with 'let me get back to you', so you can answer by text when it's easier. Don't give a reason, because a reason invites people to solve it ('you can leave early'). Offer an alternative you'd really enjoy, such as brunch next week. In another video she adds: start with small noes, don't apologise for your priorities, and know your own goals so the answer is clearer.
+d: Warm and short is the aim. If someone is owed an explanation, such as a close friend or your manager, give one.
+u: Next time you're asked for a favour, reply 'Let me check and get back to you' and decide before you answer.
+r: vve-say-no, vve-m-say-no-calendar
+f: How do I say no? || I feel guilty setting boundaries
+src: Vanessa Van Edwards (YouTube), May 2017 https://www.youtube.com/watch?v=G5MDEcHJ25w&t=71
