@@ -966,3 +966,53 @@ u: Pick one communicator you admire and borrow just one habit of theirs in a con
 r: vg-practice, vg-m-random-word
 f: How do I practise these skills? || How do I find my own style?
 src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=uZRMykRmJRg&t=884
+
+## vg-m-tongue-twisters | vg | voice | Tongue twisters, slow first
+a: mumble when i speak fast; speak faster clearly; articulation drill; words run together; diction exercise
+s: Most people can only speak fast by mumbling, says Vinh. His drill is three to five minutes of tongue twisters, but read slowly first, the way you'd learn a new lift with light weights, so your lips, tongue and jaw learn the exact shapes. Only then build up speed. The aim isn't speaking fast all the time; it's having the full range of speed available without losing clarity.
+u: Pick one tongue twister and say it slowly five times, then a little faster each time.
+r: vg-rate, vg-m-overarticulate
+f: I talk too fast or ramble || How do I speak more clearly?
+src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=cAn2Wq9p_XE&t=395
+
+## vg-m-playful-questions | vg | openers | Lighter, more curious questions
+a: boring small talk; how are you; yes or no answers; be more playful; conversation dies; questions for colleagues
+s: Vinh's fix for flat chats is a lighter, more curious question. Instead of "How are you?", try "What's been the most fun thing that's happened today?" Instead of "Did you enjoy the concert?" (yes, no, done), try "What did you love most about the concert?" He also says to prepare once for the situations you meet every week, such as new people at work, so you have a few good open questions ready.
+u: Write down three open questions for the situation you're in most often, and use one tomorrow.
+r: vg-threads, vg-m-two-beats
+f: How do I make small talk less boring? || What are good questions to ask?
+src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=PY-QiUZBFlw&t=300
+
+## vg-m-feedback-sandwich | vg | tough | The feedback sandwich still works, if it's real
+a: give feedback; criticise without upsetting; tell someone they did something wrong; compliment sandwich; correct a colleague
+s: Vinh admits the feedback sandwich has become a cliché, which is exactly why people stopped using it. His reasoning: the moment you pull someone aside, they're on alert. Opening with something they genuinely did well lowers that guard so the correction can land. Then finish by showing confidence in them.
+d: The praise must be true and specific. A made-up compliment makes the whole thing feel like a trick.
+u: Before your next piece of feedback, note one specific thing they truly did well and start with it.
+r: vve-feedback, vg-m-interrupted-kindly
+f: How do I give feedback? || How do I disagree without a fight?
+src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=WvPdhqJF7dw&t=123
+
+## vg-m-record-wait | vg | practice | Record five minutes, then wait a day
+a: hate watching myself; how to start improving; self-review; record myself speaking; too self-critical
+s: Vinh's starting point for a 30-day plan: record a five-minute, unplanned video of yourself talking, and don't redo it to make it perfect, because the flaws are the point. Then don't watch it straight away. Leave it at least a day, because we are far too harsh on ourselves in the moment. When you do watch, list what you'd change in how you sound and how you look.
+d: This differs from his quick review after a conversation. That review is about what you said; the recording is about how you come across, and that needs some distance.
+u: Record five minutes on any topic today and put a reminder in to watch it tomorrow.
+r: vg-instrument, vg-m-review-right-after
+f: How do I practise these skills? || What should I practise every day?
+src: Vinh Giang (YouTube), May 2025 https://www.youtube.com/watch?v=U40qvUiefQo&t=40
+
+## vg-m-name-association | vg | groups | Make names stick with a wild picture
+a: remember names; forget names instantly; name memory trick; meeting lots of people; my name is hard to remember
+s: Vinh links a new name to something that stands out about the person, and the wilder the picture, the better it sticks: "Vinh is wearing vintage glasses." If your own name is unusual, be kind to strangers. Say it more than once, and give them a hook or a sound-alike to hold on to.
+u: At your next meeting, make one silly picture for one new name, and use the name once before you leave.
+r: vve-m-ingroup-reading
+f: How do I remember names?
+src: Vinh Giang (YouTube), May 2025 https://www.youtube.com/watch?v=byMvk6Nqz7I&t=261
+
+## vg-m-voice-tune-up | vg | voice | A daily tune-up: siren, lip trills, yawn
+a: voice warm-up; vocal exercises; stronger voice; deeper voice; resonance; before a presentation
+s: Vinh treats vocal exercises like tuning a guitar before you play it. His routine is three minutes each. Sirens: glide your voice from low to high and back, with your mouth closed and then open, to widen your range. Lip trills: blow air through relaxed lips, playing with pitch and volume, to bring your voice forward. Yawning: open the soft palate for a fuller, more resonant sound.
+u: Before your next important call, do one minute each of sirens, lip trills and a slow yawn.
+r: vg-melody, vg-m-breath-support, vg-instrument
+f: My voice is too quiet || How do I sound more confident?
+src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71

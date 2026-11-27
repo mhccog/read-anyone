@@ -1303,3 +1303,59 @@ u: Before your next social event, spend a minute thinking of something that genu
 r: vve-m-ingroup-reading
 f: How do I make a great first impression? || How do I come across as warm?
 src: Vanessa Van Edwards (YouTube), Mar 2024 https://www.youtube.com/watch?v=fzFEkk0jLY4&t=267
+
+## vve-m-assume-a-story | vve | deeper | Assume they have a fascinating story
+a: small talk feels scripted; how to be curious; boring conversations; get past how are you; show interest
+s: Vanessa says most conversations run on social scripts: how are you, what do you do, where are you from. Her mental trick for getting past them is to assume the person has a fascinating story and that her job is to find it. That makes her far more curious, and that curiosity is where empathy starts.
+u: In your next conversation, silently assume there's a great story somewhere in this person, and ask one more question to find it.
+r: vve-m-friend-questions, vg-m-playful-questions
+f: How do I go deeper and have meaningful conversations? || How do I make small talk less boring?
+src: Vanessa Van Edwards (YouTube), Dec 2023 https://www.youtube.com/watch?v=-3Fen7DIIho&t=166
+
+## vve-m-micromanager | vve | tough | Working with a micromanager
+a: micromanager; boss checks everything; manager doesn't trust me; constant check-ins; controlling boss
+s: Vanessa says micromanagers are usually anxious themselves: secretly afraid the work will go wrong. First, work out what level of management helps you thrive: how often you like check-ins, by which channel, and what helps you work best. Then ask for a meeting to agree it together. Build trust with some human check-ins too ("What was the highlight of your weekend?"). When they ease off, thank them for trusting you so the better pattern sticks.
+u: Write down how often and how you'd like to be checked in on, and bring it to your next one-to-one.
+r: vve-m-abcd-delegate, vve-m-team-questions
+f: How do I talk to my boss or someone important? || How do I deal with a difficult person?
+src: Vanessa Van Edwards (YouTube), Dec 2023 https://www.youtube.com/watch?v=LhCsCm21yE0&t=60
+
+## vve-m-intro-formula | vve | openers | A simple formula for introducing yourself
+a: introduce myself; rush my name; nervous introductions; how to introduce yourself at work; self introduction
+s: Vanessa's introduction in order: a quick greeting, your name said slowly (most of us rush or swallow it), a positive word such as "excited" or "thrilled", then your reason for being there or your role that day. If you're brave, add a fun fact. Use first name only in casual settings and full name in formal ones.
+u: Practise saying your own name slowly and clearly three times before your next event.
+r: vve-m-fun-fact-prompts
+f: How do I make a great first impression? || How do I answer "What do you do?"
+src: Vanessa Van Edwards (YouTube), Nov 2023 https://www.youtube.com/watch?v=5c5P8YQeymI&t=140
+
+## vve-m-one-to-one | vve | groups | A shape for one-to-ones: wins, challenges, goals, help
+a: one-to-one meeting structure; manager check-in questions; team check-ins; how to run a 1:1; raise problems at work
+s: Vanessa gives her team check-ins a little structure. Start on a high by asking for a win. Then ask what they are struggling with and what you can help with, which lets issues come up naturally and makes them a shared problem rather than a complaint. Finish on growth: ask about their goals this month and how you can support them.
+u: Use the four questions (win, challenge, goal, help) in your next one-to-one, whichever side of the table you're on.
+r: vve-m-team-questions, vve-m-abcd-delegate
+f: How do I build relationships at work? || How do I come across well in work meetings?
+src: Vanessa Van Edwards (YouTube), Oct 2023 https://www.youtube.com/watch?v=mqP3jcGdh8E&t=20
+
+## vve-m-real-weakness | vve | presence | Answering "What's your greatest weakness?"
+a: greatest weakness interview question; job interview weakness; talk about flaws; icebreaker weakness
+s: Vanessa's rule: never give a fake positive like "I'm too detail-oriented". Give a real weakness as a short story that's a little funny, endearing or vulnerable, then say what you learned and how you work on it now. Her own answer is being optimistic to the point of being unrealistic, told through a funny story from school.
+u: Draft your honest weakness as a 30-second story with a lesson, before your next interview.
+r: vve-m-intro-formula
+f: How do I do well in a job interview?
+src: Vanessa Van Edwards (YouTube), Oct 2023 https://www.youtube.com/watch?v=Om7-6tW3J68&t=30
+
+## vve-m-summarise-next | vve | listening | Sum up the feeling, then ask what's next
+a: meeting going in circles; tense discussion; help people feel heard and move on; wrap up a meeting; sound smart
+s: Vanessa's way of sounding smart in a meeting is to be the person who sums up and moves things on. Name what people seem to feel and why, then ask: "What can we do next?" It shows people they were heard and gives the group a next step. She pairs it with short, plain sentences: clarity, not big words, is what makes people sound smart.
+u: In your next stuck discussion, sum up what people feel and why, then ask what the next step should be.
+r: vg-m-one-clean-sentence
+f: How do I come across well in work meetings? || How do I make someone feel heard?
+src: Vanessa Van Edwards (YouTube), Jul 2023 https://www.youtube.com/watch?v=WM2XB8si3Lc&t=269
+
+## vve-m-fun-fact-prompts | vve | openers | Have a fun fact ready
+a: tell me about yourself; fun fact about me; icebreaker; don't know what to say about myself; boring about myself
+s: Vanessa keeps a couple of fun facts ready, using prompts like "When I was young I wanted to be…" or "The first concert I ever went to was…". A good fun fact opens a story and gives the other person something to ask about. Hers: as a child she wanted to be a teacher, which led to how she ended up teaching on YouTube.
+u: Fill in two prompts for yourself tonight so you have an answer ready next time someone asks.
+r: vve-m-intro-formula, vve-m-assume-a-story
+f: How do I answer "What do you do?" || How do I be more interesting?
+src: Vanessa Van Edwards (YouTube), Aug 2023 https://www.youtube.com/watch?v=SZ8KOqipK44&t=27

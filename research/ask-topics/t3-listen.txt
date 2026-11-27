@@ -10,7 +10,7 @@ src: Before We Forget How to Connect ch. 24–26, 29
 
 ## t-heard | listening | How do I make someone feel heard?
 q: feel heard; make them feel heard; feel understood; validate; validation; empathy; empathise; show i understand; be supportive
-n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction
+n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next
 b: People feel heard when you show them what you heard, not when you say "I understand". Chase calls making people feel heard and seen the most important people skill there is. Vinh's method: notice a strong word, reflect it back, pause, then gently name the feeling as a question. Labelling a feeling, research suggests, can actually take the edge off it. Chase's verbal mirror — repeating their last few words — does the same thing. Hold off on advice; fixing too early tells them you've stopped listening.
 say: "That sounds exhausting. Did it feel like nobody noticed?"
 tip: Lower your volume, slow down, and let your face show a little of the feeling — then wait.

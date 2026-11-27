@@ -30,7 +30,7 @@ src: Fiske, Cuddy & Glick 2007
 
 ## t-names | likeability | How do I remember names?
 q: remember names; forget names; forgot their name; names; name game; bad with names; name; use their name
-n: vve-name-game, ch-use-names, ch-names-stories
+n: vve-name-game, ch-use-names, ch-names-stories, vg-m-name-association
 b: Make the name stick in the first ten seconds, and decide that it matters. Vanessa's Name Game has three steps: really hear it, repeat it straight back ("Priya, lovely to meet you"), then anchor it — picture them next to someone you already know with the same name. Chase's view is that remembering names is about motivation more than memory, so care about it on purpose and use the name naturally a couple of times — not every sentence. And if you've forgotten, admit it early and warmly; it's far less awkward than dodging it for an hour.
 say: "I'm so sorry — tell me your name one more time? I want to get it right."
 tip: Say their name back with a smile and full eye contact the moment you hear it.

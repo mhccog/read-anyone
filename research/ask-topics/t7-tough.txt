@@ -30,7 +30,7 @@ src:
 
 ## t-feedback | tough | How do I give feedback?
 q: give feedback; feedback; criticism; criticise; tell someone they did badly; performance conversation; constructive criticism; correct someone
-n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism
+n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich
 b: Lead with belief, be specific, and aim at the work. Vanessa's approach: start by saying you believe in them, describe exactly what happened, then ask how you can help it not happen again. Research on "wise feedback" found notes framed around high standards and belief in the person were taken up far more. Vinh says keep it about the situation — "this report", not "you". Chase's plain-speech habit matters here: no hedging or burying the point; say it once, kindly and clearly. Expecting the best from people tends to bring it out.
 say: "I'm telling you this because I know you can hit a high bar — the intro needs to be shorter. How can I help?"
 tip: Keep your voice warm and level, say the main point once, then pause for their reply.
@@ -70,7 +70,7 @@ src:
 
 ## t-boss | work | How do I talk to my boss or someone important?
 q: boss; manager; senior people; important people; vip; ceo; executive; intimidating person; leadership; impress my boss
-n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first
+n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first, vve-m-micromanager
 b: Be calm, brief and genuinely curious. Vanessa's advice for VIPs is to skip the fan compliment and ask for their take on something real. Vinh says watch the low-status habits — over-apologising, shrinking your body, rushing — and start with a pause instead of "sorry". Chase sees authority as self-work: comfort first, then calm, gratitude and visible enjoyment of the moment. If you have an update, lead with the headline. And asking a senior person for advice tends to make you look more competent, not less.
 say: "Quick headline: the launch is on track. I'd love your take — what's the biggest risk you see?"
 tip: Lead with your conclusion, keep an unhurried pace, and hold eye contact as you finish.
