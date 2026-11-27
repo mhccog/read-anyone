@@ -1711,3 +1711,12 @@ u: After your next good conversation, say it, and make sure it's true.
 r: vve-m-ease-out-cues, vve-exit
 f: How do I end a conversation? || What do I say at the end of a good chat?
 src: Vanessa Van Edwards (YouTube, a line from her mother), Sep 2020 https://www.youtube.com/watch?v=cujUSFamR4I&t=63
+
+## vve-m-friendship-courtship | vve | groups | Making friends as an adult: treat it like slow courtship
+a: make friends as an adult; no friends in a new city; lonely; how do I invite someone to hang out; friendship feels awkward; best friend
+s: Vanessa says adults lose the built-in places kids had, such as camp and classes, and that it feels odd to say 'I'm looking for friends'. Her fix is to approach it like courtship. Picture the kind of friend you'd like. Go where they'd be, and expect it to take several tries. Test your chemistry with the 'elevator test' (could I spend 30 seconds with them?) and 'airport test' (would I be happy stuck with them?). Invite them with something old ('my favourite spot is...') or something new ('have you tried...?'). Go slowly and keep it light, and when it grows, ask about their goals and help.
+d: This is a mental model for making effort feel less awkward. Real friends are people, not stages, so adjust to the person.
+u: Choose one regular activity where your kind of person might be, and invite someone from it to something 'old or new'.
+r: vve-friends, vve-pebbling
+f: How do I make friends? || How do I make friends as an adult?
+src: Vanessa Van Edwards (YouTube, on AM Northwest), May 2016 https://www.youtube.com/watch?v=YLxGyUxblBk&t=30
