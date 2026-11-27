@@ -1540,3 +1540,53 @@ u: Write your three columns and book one easy meet-up in the place where you're 
 r: vg-m-social-ladder, vve-m-trait-stories
 f: How do I make friends? || How do I keep in touch or reconnect with people?
 src: Vanessa Van Edwards (YouTube), Jun 2021 https://www.youtube.com/watch?v=3WNr3Q8lIrQ&t=117
+
+## vve-m-name-the-voice | vve | confidence | Give a loud worry a name, then talk to it kindly
+a: perfectionism; imposter syndrome; fear of being judged; scared to start; anxious voice in my head; stuck on a first draft
+s: Amber Rae, a guest on Vanessa's show, found her fear noisy while writing her first book, so she gave the critical voice a name and a character. Naming it let her speak to it kindly, saying she knew it was scared of being judged and asking it to step back for the messy first draft, with an invitation to return during editing. Even a simple version works: 'Hey, inner critic, I see you, you're safe here.'
+u: Name the voice that shows up when you're about to speak up, and tell it in one kind sentence what you need from it today.
+r: vve-m-inner-critic-coach, vve-m-stop-replace-thought
+f: I get nervous meeting people || I overthink conversations afterwards
+src: Vanessa Van Edwards (YouTube, with Amber Rae), Jan 2022 https://www.youtube.com/watch?v=VuUkQqeC2TQ&t=842
+
+## vve-m-feeling-words | vve | story | Add feeling and sensory words to your facts
+a: presentation falls flat; people don't remember what I say; sound too technical; persuade with facts; make my message stick
+s: Noah Zandan, a guest on Vanessa's show, reports from his research that very influential leaders use about three times more emotional words than logical ones. His point is that audiences remember how a speaker made them feel more than the exact content. Sensory, feeling and vivid language helps people recall, so pair every fact with how it feels or what it looks like.
+d: Emotional language is a way to make true things clear and memorable; it should support honest facts, never replace them.
+u: Take one fact you plan to share and add one sentence about how it feels or what it looks like.
+r: vg-m-numbers-context, vg-m-story-details-dialogue
+f: How do I be more interesting? || How do I persuade someone honestly?
+src: Vanessa Van Edwards (YouTube, with Noah Zandan), Jul 2021 https://www.youtube.com/watch?v=-bhjqbERvec&t=275
+
+## vve-m-kids-friend-plan | vve | deeper | Help a child plan friendships by asking what they want to do
+a: my child is shy; teach kids social skills; kid struggles to make friends; playdates; parenting
+s: Vanessa teaches two small social skills for kids. First, 'Can I play with you?' is a phrase worth teaching because it builds positive assertiveness. Second, help them plan: on the way to school ask which kids they like or feel nervous about, then ask what they want to do about it, such as inviting someone to a playdate or sitting together at lunch. For emotional radar she suggests asking 'How do you think he feels?' and 'What do you think he thinks?'
+u: On the next school run, ask your child about one classmate and 'What would you like to do about it?'
+r: vve-m-social-muscle
+f: How do I make friends?
+src: Vanessa Van Edwards (YouTube), May 2021 https://www.youtube.com/watch?v=nTKjIGHN7Mg&t=246
+
+## vve-m-fresh-start | vve | ideas | Start a change on a 'fresh start' day
+a: can't change a habit; starting over; when to begin a new routine; new job or new city; keep failing at resolutions
+s: Katie Milkman, a guest on Vanessa's show, explains the fresh start effect: moments that feel like a new chapter, such as a new week, a new month, a birthday, a move or a new job, give people a sense of a clean slate and make them more likely to start changes. She says to use such moments on purpose, and Vanessa adds setting reminders to keep momentum after the initial burst.
+u: Pick the next 'new chapter' date in your calendar and decide the one small change you'll start on it.
+r: vve-m-think-big-act-small, vve-m-social-muscle
+f: What should I practise every day?
+src: Vanessa Van Edwards (YouTube, with Katie Milkman), Apr 2021 https://www.youtube.com/watch?v=k9J7xafYypE&t=330
+
+## vve-m-esteemable-acts | vve | confidence | Confidence follows doing things you're proud of
+a: low self-esteem; don't like myself; want to feel better about myself; self-worth; compare myself on social media
+s: Francine, a guest on Vanessa's show, says self-esteem comes from esteemable acts: things you do that genuinely make you feel okay about who you are, not mirror pep talks. Likes and comments feel good for a second but don't last. Her prompts include what you value now, what you used to value but no longer do, and a personal mission statement. She adds that stepping outside your comfort zone in small ways makes you like yourself a little more.
+d: If low self-worth is heavy or persistent, talking to a counsellor or therapist can help alongside any self-help.
+u: Write one thing you could do this week that you'd be proud of, and do it before you check your phone.
+r: vve-m-name-the-voice, vve-m-inner-critic-coach
+f: How do I come across more confident?
+src: Vanessa Van Edwards (YouTube, with Francine, author of Esteemable Acts), Aug 2021 https://www.youtube.com/watch?v=uZjXf_v_Z5s&t=92
+
+## vve-m-specific-resolution | vve | ideas | Turn a vague goal into a specific, exciting, trackable one
+a: new year's resolution; keep failing at goals; make goals stick; vague goals; more friends; stay motivated
+s: Vanessa says only about twelve percent of people stick to their resolutions, and gives common fixes. Make it specific and measurable, such as '20 push-ups' instead of 'get in shape'. Make it exciting, such as 'make five deep friendships' instead of 'network more'. Make it trackable. For friendship, she suggests turning it into 'reconnect with one old friend a month' and starting by reaching out to three people today.
+u: Rewrite one vague goal so it names a number and a date, then message one old friend today.
+r: vve-m-fresh-start, vve-m-think-big-act-small
+f: How do I keep in touch or reconnect with people?
+src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=jPj9Cyf2_0Y&t=78

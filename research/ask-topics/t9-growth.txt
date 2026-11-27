@@ -1,6 +1,6 @@
 ## t-get-better | growth | How do I get better at talking to people?
 q: get better at talking; better at talking; improve social skills; social skills; communication skills; better communicator; improve communication; people skills; awkward; socially awkward
-n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence
+n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence, vve-m-fresh-start
 b: Practise one small skill at a time, in low-stakes moments. Vinh's method: record a short "before" video, stretch by exaggerating one skill, then compare, and finish with "The one thing I need to work on is…". Expect the clunky stage — it feels unnatural before it feels normal. Chase says fix comfort before scripts, and set a tiny goal like learning one new thing in every conversation. Vanessa's game plan is to practise where you thrive first. Start with low-stakes people like a barista before conversations that matter.
 say: "Tell me more about that."
 tip: Pick one skill for the week, use it three times a day, and notice what changes.
@@ -10,7 +10,7 @@ src:
 
 ## t-daily | growth | What should I practise every day?
 q: practise every day; practice every day; daily practice; exercises; drills; practice routine; voice exercises; warm up; train myself; habit
-n: vg-practice, vg-melody, vg-321, vg-story-bank, vg-practical-magic, ch-one-new-thing, vve-m-practice-spots, vg-m-impromptu-drill, vg-m-three-pass-review, vg-m-voice-notes, vg-m-record-wait, vg-m-voice-tune-up, vve-m-tell-them-the-question, vve-m-think-big-act-small
+n: vg-practice, vg-melody, vg-321, vg-story-bank, vg-practical-magic, ch-one-new-thing, vve-m-practice-spots, vg-m-impromptu-drill, vg-m-three-pass-review, vg-m-voice-notes, vg-m-record-wait, vg-m-voice-tune-up, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-fresh-start, vve-m-specific-resolution
 b: Five minutes of voice and one small real-world rep. Vinh's daily practice: a siren (slide from your lowest note to your highest and back), a few minutes reading aloud with pauses instead of fillers, and one tiny rep like a "Good morning!" with eye contact and a smile. Practise his 3-2-1 for off-the-cuff answers — three steps, two types, or one thing. Add one story a day to your Story Bank. Chase's addition: in one real conversation, learn one new thing about the person.
 say: "Good morning! How's your day going so far?"
 tip: Record one practice a week and listen back — it's the fastest way to hear progress.
@@ -40,7 +40,7 @@ src:
 
 ## t-persuade | ethics | How do I persuade someone honestly?
 q: persuade; persuasion; convince; influence; get someone to agree; sell; sales; win an argument; change someones mind; get a yes
-n: ch-values-map, ch-their-words, ch-decision-style, vve-primary-value, vve-own-it, ch-objections, all-sincerity
+n: ch-values-map, ch-their-words, ch-decision-style, vve-primary-value, vve-own-it, ch-objections, all-sincerity, vve-m-feeling-words
 b: Find out what matters to them, then show plainly how your idea serves it. Chase listens for the end goal behind what people want — often heard as "so I can finally…" — and speaks in their words so he's understood. Vanessa's Primary Value idea: people value different things (status, information, service, money), so offer what means something to them. Give a real reason; "because" makes requests feel fair. Answer doubts with the true picture. And accept no — if they'd feel steered knowing your full intent, it isn't honest.
 say: "You said you want to finally get your evenings back. This would save about five hours a week — does that help?"
 tip: Use their exact words, slow down on the benefit, and pause so they can respond.
