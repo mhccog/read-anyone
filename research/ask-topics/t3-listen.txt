@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.
@@ -70,7 +70,7 @@ src: Before We Forget How to Connect ch. 19, 27–28 · Conversation, Level 1
 
 ## t-upset | tough | Someone is upset — what do I say?
 q: upset; someone is upset; crying; sad friend; emotional; they are stressed; comfort someone; what to say to someone upset; console
-n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news, vve-r-bounce-forward
+n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news, vve-r-bounce-forward, vve-r-same-fight
 b: Lead with presence, not solutions. Vinh says ask yourself "what might they be feeling or needing?", then name it gently as a question. Vanessa's research-backed point is to acknowledge the feeling rather than smooth it over — never "calm down" or "it's not that bad". Ask before fixing: do they want ideas, or just someone to listen? And watch Vinh's listening traps — advice, one-upping, or "that happened to me too" can all wait. Three follow-up questions before anything about you is a good guide.
 say: "That sounds really hard. Do you want ideas, or do you just want me to listen?"
 tip: Drop your volume, slow your pace, and sit with the silence after you ask. Don't rush to fill it.
@@ -80,7 +80,7 @@ src: Before We Forget How to Connect ch. 29 · Conversation, Level 2
 
 ## t-angry | tough | How do I calm down someone who's angry?
 q: angry; calm someone down; furious; shouting; yelling; heated; de escalate; deescalate; temper; mad at me; customer is angry
-n: vve-calm, vg-calm-pace, vg-match-mirror-lead, ch-composure, ch-golden-bridge, all-label-feeling, vg-m-calm-isnt-universal, vg-r-walls-down, vg-r-intense-talker, vg-r-context-before-speaking
+n: vve-calm, vg-calm-pace, vg-match-mirror-lead, ch-composure, ch-golden-bridge, all-label-feeling, vg-m-calm-isnt-universal, vg-r-walls-down, vg-r-intense-talker, vg-r-context-before-speaking, vve-r-revenge
 b: Match first, then slow down — and never say "calm down". Vinh's technique: meet their pace and intensity for a moment so they feel met, then gradually lower your speed and volume; people tend to follow you down. Vanessa says name the feeling and invite more ("Can you tell me more about that?"), because suppressing anger tends to backfire. Chase adds composure: don't shrink and don't puff up — stay steady. When it's time to resolve things, give them a golden bridge, a way to step back without losing face.
 say: "I can hear how frustrating this is. Tell me what happened."
 tip: Start at their pace, then bring your voice down a notch with every sentence. Keep your hands open and still.

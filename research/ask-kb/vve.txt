@@ -610,7 +610,7 @@ s: Vanessa uses the Big Five traits to adapt how you talk: openness, conscientio
 u: Notice, adapt a little, and stay open to being wrong.
 r: all-six-needs, vve-archetypes
 f: Are the six needs labels? || What is the Appreciation Matrix?
-src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lmxzS2akpGI || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fqOUYshvs3k
+src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lmxzS2akpGI || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fqOUYshvs3k || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=5jUbDk7V904&t=67
 
 ## vve-appreciation | vve | warmth | The Appreciation Matrix
 g: Appreciation Matrix; appreciation languages
@@ -2573,3 +2573,51 @@ f: How do I support someone who's struggling? || How do I build a deeper connect
 pc: emotion, stress, care
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=u2tkEk6MgWA&t=126
+
+## vve-r-wear-blue | vve | presence | Choosing what to wear for an interview or first meeting? Blue tends to come across as dependable
+a: what to wear to an interview; colour psychology; what colour to wear; first meeting outfit; look trustworthy; job interview clothes; tie colour
+s: Vanessa shares a light finding from her lab: when people rated photos of the same man in different coloured ties, the blue tie was most often seen as the loyal, dependable one. She links blue with stability and knowledge, so it's a safe pick when you want to come across as steady and trustworthy, such as at an interview or a first client meeting. Treat it as a small nudge, not a rule. Fit, comfort and feeling like yourself matter more, and your warmth and words do most of the work.
+d: How to say it: wear what feels like you on a good day. If you're torn between options, the blue one is a sensible tie-breaker.
+e: Try saying (to yourself): "Comfortable, fits well, and a touch of blue."
+u: Before your next interview, lay out your outfit the night before and check it fits and feels comfortable.
+r: vve-r-profile-photo, vve-m-repair-first-impression
+f: How do I make a good first impression? || How do I prepare for an interview?
+pc: appearance, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MAwuB8HAleY&t=61
+
+## vve-r-revenge | vve | tough | Someone wronged you and you want to get even? Put that energy into your own goals instead
+a: revenge; get even; someone wronged me; want to get back at them; betrayed; hurt by a colleague; can't let it go; grudge
+s: Vanessa points to brain research showing that planning revenge lights up the reward system for a moment, which is why it's so tempting. But studies suggest that acting on it tends to keep the hurt alive rather than end it, and often starts a cycle of retaliation. Her healthier route is to admit the feeling, then redirect its intensity into something that's yours: a goal, a project, getting better at what you do. That gives your brain a reward without reopening the wound, and it shifts your focus to your own path, so the other person matters less.
+d: How to say it: if you talk about it, name the hurt plainly, then talk about what you're doing next, not about them.
+e: Try saying: "That really hurt. I'm putting my energy into the project now." || Try saying (to yourself): "What would I rather spend this anger on?"
+u: Next time you catch yourself replaying a wrong, write one concrete step towards a goal of yours and do it that day.
+r: vg-m-negativity-not-yours, vve-m-subtle-drainers
+f: How do I handle someone who's angry? || How do I handle a difficult person?
+pc: emotion, conflict, stress
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=J-eMTaPklBo&t=61
+
+## vve-r-burnout-power-statement | vve | ideas | Burnt out and nothing excites you? Fill in: I want to…, so I can…, my first step is…
+a: burnt out; burnout; nothing excites me; in a funk; exhausted; lost motivation; overwhelmed; doing too much
+s: Vanessa says burnout is normal, even for very successful people, and often shows up as a loss of fuel or passion. She borrows David Allen's line that you can do anything, but not everything, so let go of the guilt about not doing it all. Then refocus with a power statement in three parts. 'I want to…' names what you actually want. '…so I can…' names why it matters to you. 'My first step is…' names one small action you can take now. Revisit it every six months, because your answer will change.
+d: How to say it: if you share it with someone, say it out loud as one sentence. Saying the first step to another person makes it more likely to happen.
+e: Try saying: "I want to write a memoir so I can share my story. My first step is learning the laptop." || Try saying (to yourself): "I can do anything, just not everything."
+u: Write your power statement today and do the first step within 48 hours. If exhaustion lasts or feels heavy, talk to a doctor or someone you trust.
+r: vve-m-specific-resolution, vg-r-five-energy-buckets
+f: Why do I feel drained? || How do I feel more confident?
+pc: stress, needs, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=TOL7I0CKgEM&t=61
+
+## vve-r-same-fight | vve | tough | Having the same fight with your partner again? Keep it to this issue, start with agreement, find what's underneath
+a: same argument; couples fight; partner argument; always fighting about money; chores fight; in-laws argument; recurring fight; relationship conflict
+s: Vanessa draws on John Gottman's research: many of the issues couples argue about, such as money, chores, family, free time and intimacy, keep coming back and are never fully solved. First, know your top few repeat issues. In the moment, keep it local: talk about this purchase, not 'you always'. Start with what you agree on, which signals you want a solution. Then look underneath: the dirty sock may really be about feeling appreciated, and the in-laws trip about wanting time alone together. Some differences won't go away, so accept them with affection and even give them a playful nickname.
+d: How to say it: open with the shared ground in a calm, warm voice, then name the real need under the issue as an 'I' statement.
+e: Try saying: "We both agree we need a new TV. Let's just work out what size makes sense." || Try saying: "This isn't really about the sock. I want to feel appreciated for the laundry."
+u: List your top three repeat arguments, and for each one write what you think the real need underneath is.
+r: vve-r-growth-not-destiny, vve-r-couple-questions, vve-m-charged-talks
+f: How do I handle a disagreement? || How do I talk to someone who's upset?
+pc: conflict, needs, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fCM4L2ll0YM&t=123

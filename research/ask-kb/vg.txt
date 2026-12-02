@@ -13,7 +13,7 @@ s: Vinh's starting point: good ideas lose to poor delivery. How you say somethin
 u: Before an important line, decide how you'll say it, not just what you'll say.
 r: vg-instrument, all-voice-competence
 f: What is the voice as an instrument? || What are the five vocal foundations?
-src: Before We Forget How to Connect ch. 1 || Schroeder & Epley 2015, as cited in the handbook
+src: Before We Forget How to Connect ch. 1 || Schroeder & Epley 2015, as cited in the handbook || Vinh Giang (YouTube) https://www.youtube.com/watch?v=zyS4nckeWBY&t=30
 
 ## vg-instrument | vg | voice | Your voice is an instrument
 g: communication mirror; voice baseline; vocal foundations
@@ -126,7 +126,7 @@ s: Only move to mark a new point; otherwise stay still. Vinh's "three-zone story
 u: Stand still while you make a point, then move as you change topics.
 r: vg-presence, vg-power-sphere
 f: What is the Power Sphere? || How do I make eye contact in a group?
-src: Before We Forget How to Connect ch. 12 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CcEX18DUGqc
+src: Before We Forget How to Connect ch. 12 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CcEX18DUGqc || Vinh Giang (YouTube) https://www.youtube.com/watch?v=XCwuqNQJ3aE
 
 ## vg-eye-contact | vg | body | Eye contact: triangle and one thought, one person
 g: triangle technique; one thought one person
@@ -626,7 +626,7 @@ d: The words can stay firm. It's the delivery that tells them you're reminding t
 u: Next time you ask for a change, keep the words direct and lift the melody and your eyebrows.
 r: vg-melody, vg-expression
 f: How do I sound more confident? || How do I give feedback?
-src: Vinh Giang (YouTube), Oct 2026 https://www.youtube.com/watch?v=5kpscm-ekFY&t=390
+src: Vinh Giang (YouTube), Oct 2026 https://www.youtube.com/watch?v=5kpscm-ekFY&t=390 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=zyS4nckeWBY
 
 ## vg-m-criticism | vg | tough | Taking criticism without shutting down
 a: criticism; can't take criticism; defensive; negative feedback; hate comments; someone criticised me
@@ -1883,4 +1883,64 @@ r: vg-competence-stages, vg-r-bank-of-evidence
 f: How do I get better at talking to people? || How do I feel more confident?
 pc: personality, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZXYuWN72Pw8&t=31
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZXYuWN72Pw8&t=31 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RobWIGTGcZY
+
+## vg-r-before-youre-ready | vg | confidence | Waiting until you feel ready to speak up, pitch or start? That moment rarely comes, so begin anyway
+a: not ready yet; waiting to feel ready; scared to start; when will I be ready; procrastinating; imposter; first talk; start speaking up
+s: Vinh says that when people asked him how he knew he was ready, he used to list conditions, like the right money, the right team or everyone's support, partly because he was afraid to say 'I don't know'. The truth was he wasn't ready to become a professional magician or a speaker, and he did both anyway. His point is that the feeling of being fully ready rarely shows up first; readiness tends to grow from doing. So pick a small version of the thing and start before you feel prepared, and be honest when you don't have every answer yet.
+d: How to say it: when you volunteer before you feel ready, say it plainly and without apology. Confidence sounds like commitment, not certainty.
+e: Try saying: "I haven't done this before, but I'd like to try. I'll take it." || Try saying: "Honestly, I don't know yet. Here's how I'll find out."
+u: Name one thing you're waiting to feel ready for, and do the smallest first step this week.
+r: vg-m-honest-dont-know, vg-r-consistency-beats-intensity
+f: How do I feel more confident? || How do I stop being nervous?
+pc: stress, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZjvIvDh4SuU&t=31
+
+## vg-r-assume-they-didnt-notice | vg | tough | Someone pushes in or seems rude? Remember when you've done the same, assume they didn't notice, say it lightly
+a: someone cut in line; queue jumper; rude stranger; someone pushed in; annoyed at a stranger; keep calm; emotional intelligence; assume the worst
+s: Vinh says the first quality of high emotional intelligence is understanding yourself, because we're more alike than different. When a woman pushed in front of his family in a queue, the people behind got angry and assumed she was rude. Vinh remembered times he had done something careless without thinking, guessed she hadn't seen the line, and pointed it out lightly. She apologised and went to the back. Noticing the situation and giving a charitable first guess kept everyone calm, and it still solved the problem.
+d: How to say it: a friendly, matter-of-fact tone, as if passing on useful information, not making an accusation.
+e: Try saying: "Oh, hey, I don't think you realised, but the line goes round the corner." || Try saying (to yourself): "Have I ever done this without noticing?"
+u: Next time someone annoys you in public, ask yourself whether you've ever done the same thing by accident before you react.
+r: vg-r-eq-listening, vg-m-negativity-not-yours, vg-r-context-before-speaking
+f: How do I handle a difficult person? || How do I read people better?
+pc: emotion, conflict, baseline
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=4xdp590PGKE&t=30
+
+## vg-r-journal-for-clarity | vg | practice | Head too noisy to think or speak clearly? Write your thoughts down regularly, like clearing an inbox
+a: overwhelmed; head is noisy; can't think straight; lack clarity; overthinking; journaling; mind racing; too much going on
+s: Vinh compares uncaptured thoughts to unread emails: leave them for weeks or years and the pile becomes overwhelming, not because you're lost but because nothing has been dealt with. His habit is to journal: write the thoughts down, then reflect on why you're having them. Each one you capture is like opening an email. Work, health, relationships and house jobs stop shouting at once, and clarity comes from that review. A clearer head also makes it easier to say what you mean when you talk to people.
+d: How to say it: when someone asks how you're doing and your head is full, it's fine to say you're still sorting your thoughts. Then come back once you've written them out.
+e: Try saying: "I've got a lot on my mind. Let me get it straight and come back to you." || Try saying (to yourself): "What's on my mind right now, and why?"
+u: Tonight, spend ten minutes writing down every thought that's nagging at you, then pick one to act on.
+r: vg-m-clean-thinking, vve-r-burnout-power-statement
+f: How do I stop overthinking? || Why do I feel drained?
+pc: stress, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ODE8wz4Ge1Q&t=0
+
+## vg-r-imposter-as-friend | vg | confidence | Imposter syndrome telling you you're a fraud? Hear it as a friend reminding you to keep improving
+a: imposter syndrome; feel like a fraud; they'll find me out; not good enough; self doubt; inner critic; new role nerves
+s: Vinh used to hear imposter syndrome as a mean voice: they're going to work out you're a fraud. He reframed it as a friend whose message is 'don't get complacent: prepare, keep your skills sharp, live up to what people expect of you'. His reasoning is that the alternative, believing you're already the best, is the moment you stop improving. So instead of trying to silence the doubt, he lets it point him to the next bit of preparation or practice. That turns a feeling that freezes you into a prompt to act.
+d: How to say it: talk back to the voice the way you would to a helpful friend: thank it, then name the one thing you'll prepare.
+e: Try saying (to yourself): "Thanks for the reminder. I'll rehearse the opening once more." || Try saying: "I'm still learning this, and that keeps me sharp."
+u: When the doubt shows up this week, write down the one concrete thing it's nudging you to prepare, and do it.
+r: vve-m-name-the-voice, vg-r-before-youre-ready
+f: How do I feel more confident? || How do I stop being nervous?
+pc: stress, emotion, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=RDU5ih2utQ4&t=0
+
+## vg-r-bigger-version | vg | presence | Fun and lively with friends but small and flat at work? Give the bigger version of you some stage time
+a: boring at work; flat in meetings; hold back at work; feel too much; afraid of being over the top; dull presenter; show personality at work
+s: Vinh borrows Shakespeare's 'all the world's a stage': we step on and off many stages each day, as parent, partner, professional, and on each one we bring a bigger or smaller version of ourselves. Many people bring only the small version to work. In his workshops, when students finally turn up the energy and volume, they come off asking 'Was that too much?', while the room says it was the best they've been. Feeling fake is usually just feeling unfamiliar. He isn't saying be big all the time, which wears people out; he's saying give both versions a fair share of stage time, and match it to the moment.
+d: How to say it: in your next meeting, bring a bit more volume and expression to one story or point, then notice how people respond rather than how it feels.
+e: Try saying (with real energy): "Okay, I have to tell you what happened with this client." || Try saying (to yourself): "Unfamiliar, not fake."
+u: Pick one work moment this week to bring 20% more energy, and ask one trusted person how it came across.
+r: vg-competence-stages, vg-m-match-weight, vg-r-spotlight
+f: How do I sound more confident? || How do I stop being boring?
+pc: voice, personality, impressions
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=4bQtrJUym6w&t=307

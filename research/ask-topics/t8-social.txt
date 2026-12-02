@@ -100,7 +100,7 @@ src:
 
 ## t-interview | work | How do I do well in a job interview?
 q: job interview; interview; interviewing; hiring; recruiter; job application; tell me about yourself interview
-n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual, vve-r-interview-questions
+n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual, vve-r-interview-questions, vve-r-wear-blue
 b: Prepare stories, not just answers. Pick three or four from your work with real stakes, and shape them Vinh's way: start at the moment of tension, give one clear point, then link it to the job. Vanessa suggests a short, hooky logline for "Tell me about yourself" and her Triple Threat for the first seconds: hands visible, Launch Stance and good eye contact. Nervous? Chase's reframe is "I'm excited", not "calm down". End by asking a real question about the team or the work.
 say: "One example: we were three weeks behind, so I split the project into two releases — and we shipped on time."
 tip: Practise your top stories aloud, and pause after the result so it lands.
