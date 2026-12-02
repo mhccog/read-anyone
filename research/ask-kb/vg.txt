@@ -33,7 +33,7 @@ d: He describes people reading his neutral face as unhappy, and fixing it by lif
 u: Before a warm line, let your face warm up first.
 r: vg-expression, vve-danger-cues
 f: What does Vinh say about facial expression? || What are the five vocal signals?
-src: Before We Forget How to Connect ch. 3
+src: Before We Forget How to Connect ch. 3 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=XluLgh7XWk0
 
 ## vg-rate | vg | voice | Rate of speech: find your home base
 g: home base; rate of speech
@@ -135,7 +135,7 @@ s: If eye contact feels intense, Vinh's triangle technique helps: look at the le
 u: Speaking to a group, say "you" to one person at a time while you look at them.
 r: vve-triple-threat, vg-presence
 f: What is the Triple Threat? || What does Vinh say about video calls?
-src: Before We Forget How to Connect ch. 13 (p. 122)
+src: Before We Forget How to Connect ch. 13 (p. 122) || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Du52IubQK38
 
 ## vg-practice | vg | practice | Practice: replace, don't just remove
 a: practice; habits; change a habit; good morning; daily practice; feels fake
@@ -573,7 +573,7 @@ s: Vinh separates aspirational mentors (famous names who inspire you) from pragm
 u: Name one person a step or two ahead of you in a skill you want, and send them one specific question this week.
 r: vg-m-pick-three
 f: How do I practise these skills?
-src: Mamak Sessions Podcast, Nov 2023 https://www.youtube.com/watch?v=_He5Ct1hdeM&t=660 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=8GJ9gHT0i10
+src: Mamak Sessions Podcast, Nov 2023 https://www.youtube.com/watch?v=_He5Ct1hdeM&t=660 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=8GJ9gHT0i10 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=agK7lzkQgnQ
 
 ## vg-m-camera-room | vg | voice | On camera, speak to a room of 10 to 20
 a: video calls; zoom energy; sound flat on camera; online meetings; camera presence; webinar
@@ -676,7 +676,7 @@ s: Vinh admits he used big words and acronyms to sound clever when explaining ta
 u: Before your next explanation, ask how familiar they are with the topic, and drop one acronym.
 r: vg-m-ccc, vg-m-clean-thinking
 f: How do I explain something complex?
-src: Vinh Giang (YouTube), Jun 2026 https://www.youtube.com/watch?v=Sqh6rt1hN2A&t=197
+src: Vinh Giang (YouTube), Jun 2026 https://www.youtube.com/watch?v=Sqh6rt1hN2A&t=197 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CjCcfwYcWPg&t=94
 
 ## vg-m-three-to-one | vg | listening | Reflect, pause, and the 3-to-1 ratio
 a: grilling people; too many questions; when to share about myself; make conversation effortless; deep conversation
@@ -1135,7 +1135,7 @@ s: Vinh says that when you claim a quality like being a risk taker, the intervie
 u: Pick the quality the role needs most and write a four-sentence story that shows it, ending with why it makes you a good fit.
 r: vve-m-trait-stories, vg-story-bank
 f: How do I do well in a job interview? || How do I talk about myself without bragging?
-src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=0siE31sqz0Q&t=91 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m9-fUdrHfbs
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=0siE31sqz0Q&t=91 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m9-fUdrHfbs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=lEW-NR3xwSE
 
 ## vg-m-list-answer | vg | practice | Buy thinking time by answering in a list
 a: put on the spot; blank when asked a question; need time to think; can't organise my answer; ramble
@@ -1260,7 +1260,7 @@ d: Keep what's useful. If several people say the same thing, treat it as informa
 u: Next time a comment stings, ask: what might be going on for them? Then decide if there's any useful point.
 r: vg-m-criticism, vg-m-arena-feedback
 f: Someone is being rude to me || I overthink conversations afterwards
-src: Vinh Giang (YouTube), Jul 2024 https://www.youtube.com/watch?v=Wmlc-cjDCRM&t=0
+src: Vinh Giang (YouTube), Jul 2024 https://www.youtube.com/watch?v=Wmlc-cjDCRM&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=G_OXas1URps
 
 ## vg-m-expert-shift-gears | vg | presence | When you're the expert, shift gears so people make room
 a: coworkers ignore me; nobody listens to my expertise; technically skilled but unheard; hired for skills but not listened to
@@ -1944,3 +1944,39 @@ f: How do I sound more confident? || How do I stop being boring?
 pc: voice, personality, impressions
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=4bQtrJUym6w&t=307
+
+## vg-r-five-new-questions | vg | openers | Meeting someone new and think you've nothing in common? Try questions that hunt for overlap, not 'What do you do?'
+a: nothing in common; questions to ask someone new; what to ask a stranger; first conversation; better than what do you do; get to know someone; icebreaker questions
+s: Vinh's starting point is that you always share something with someone, because you're both human. The job of your questions is to hunt for it. Instead of reaching for 'So, what do you do?', he uses five favourites: your ideal full day off; your bucket-list place and why; the TV series you'd happily binge; what you'd do if money were no object; and the top three lessons you'd give your younger self. Each one invites a story and reveals what someone cares about, which makes common ground much easier to spot. Then follow whatever lights them up.
+d: How to say it: ask one at a time, with genuine curiosity, and share your own answer too so it feels like a swap, not an interview.
+e: Try saying: "What's your favourite way to spend a full day off?" || Try saying: "If money were no object, what would you be doing?"
+u: Pick two of these and use them with the next new person you meet.
+r: vg-m-offer-and-echo, vve-stories-not-facts, vve-pq-exciting
+f: We have nothing in common || What do I say to someone I just met?
+pc: rapport, needs, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bAq_yq0wkXM&t=0
+
+## vg-r-random-word | vg | practice | Thoughts jumble when you speak on the spot? Practise talking about a random word for a minute
+a: think on my feet; speak off the cuff; mind goes blank; articulate; can't put thoughts into words; impromptu speaking; ramble off topic
+s: Vinh says speaking clearly while thinking is its own skill, a mind and mouth connection that grows with practice. Many people can think or talk, but struggle to do both when asked something point blank at work. His drill: generate a random word online and talk about it out loud straight away. Describe it, link it to a memory, tell a tiny story, and keep going. It feels silly at first, but it trains you to put thoughts into words in real time, which makes it easier to stay on topic when a real question comes.
+d: How to say it: keep talking without judging what comes out. Aim for one minute, then two, and record a few to hear your progress.
+e: Try saying (practice): "Ducks. When I was a kid, a duck chased me round the pond…"
+u: Do three random-word minutes a day for a week.
+r: vg-321, vve-r-one-word-story, vg-r-prep
+f: How do I stop my mind going blank? || How do I get better at talking to people?
+pc: words, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=okLw0lO-3GY&t=30
+
+## vg-r-empty-tank-talk | vg | deeper | Relationship feels like you're both running on empty? Have the honest 'are we meeting each other's needs' talk
+a: unhappy relationship; partner doesn't meet my needs; running on empty; drifting apart; bitter in marriage; relationship check in; talk about needs
+s: Vinh's view is that many couples who stay together still struggle quietly: they never have the open, vulnerable conversation about whether each other's emotional needs are being met, so both run on empty for years and resentment builds. His suggestion is to talk about it before it gets that far: name honestly that your tank feels low, admit you may not be filling theirs either, and work out together what each of you needs. Tools like learning how each person likes to receive love can give you shared words for it.
+d: How to say it: start with your share of it, gently and without blame, then invite theirs. Pick a calm moment, not the middle of a row.
+e: Try saying: "I don't think I've been meeting your needs lately, and I'm feeling a bit empty too. Can we talk about it?" || Try saying: "What makes you feel most loved by me?"
+u: Choose a calm moment this week to ask your partner one question about what they need more of.
+r: vve-r-same-fight, vve-r-couple-questions, vve-r-growth-not-destiny
+f: How do I build a deeper connection? || How do I handle a disagreement?
+pc: needs, care, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=k5aqPjLUZ6k&t=30

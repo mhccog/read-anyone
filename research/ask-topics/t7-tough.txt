@@ -30,7 +30,7 @@ src:
 
 ## t-feedback | tough | How do I give feedback?
 q: give feedback; feedback; criticism; criticise; tell someone they did badly; performance conversation; constructive criticism; correct someone
-n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay, vve-r-review-questions, vve-r-start-stop-continue, vg-r-challenge-network, vg-r-honest-feedback
+n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay, vve-r-review-questions, vve-r-start-stop-continue, vg-r-challenge-network, vg-r-honest-feedback, vve-r-invite-honesty
 b: Lead with belief, be specific, and aim at the work. Vanessa's approach: start by saying you believe in them, describe exactly what happened, then ask how you can help it not happen again. Research on "wise feedback" found notes framed around high standards and belief in the person were taken up far more. Vinh says keep it about the situation — "this report", not "you". Chase's plain-speech habit matters here: no hedging or burying the point; say it once, kindly and clearly. Expecting the best from people tends to bring it out.
 say: "I'm telling you this because I know you can hit a high bar — the intro needs to be shorter. How can I help?"
 tip: Keep your voice warm and level, say the main point once, then pause for their reply.
@@ -40,7 +40,7 @@ src: Yeager et al. 2014
 
 ## t-say-no | tough | How do I say no?
 q: say no; saying no; decline; turn down; boundaries; set boundaries; people pleaser; people pleasing; refuse; overcommitted
-n: vve-say-no, ch-plain-speech, ch-composure, vg-low-status, vve-m-say-no-calendar, vve-m-start-fresh-question, vve-m-no-without-excuse, vve-m-assertive-habits, vve-r-open-office
+n: vve-say-no, ch-plain-speech, ch-composure, vg-low-status, vve-m-say-no-calendar, vve-m-start-fresh-question, vve-m-no-without-excuse, vve-m-assertive-habits, vve-r-open-office, vve-r-when-feel-need
 b: Say no to the thing, yes to the person. That's Vanessa's approach: decline clearly, then offer something smaller you're genuinely happy to do ("I can't do dinner, but let's grab a coffee"). Chase's plain-speech rule keeps it short — no pile of excuses, no "I'll try", just say it once and stop. Over-explaining invites negotiation. Vinh's point about low-status habits applies too: skip the over-apologising. You can be warm and still mean no.
 say: "I can't take that on this month — but I'm happy to look over the plan on Friday."
 tip: Keep a friendly tone, a level pitch on "can't", and don't rush to fill the pause afterwards.
@@ -50,7 +50,7 @@ src:
 
 ## t-ask-for | tough | How do I ask for what I want?
 q: ask for what i want; be assertive; assertive; assertiveness; ask for a raise; ask for help; stand up for myself; request; speak up for myself; negotiate; get a raise; raise; pay rise; salary; promotion
-n: vve-assertive, vve-own-it, ch-plain-speech, ch-composure, vve-vocal-power, vve-franklin, vg-m-pro, vve-r-ask-for-advice, vve-r-armrest
+n: vve-assertive, vve-own-it, ch-plain-speech, ch-composure, vve-vocal-power, vve-franklin, vg-m-pro, vve-r-ask-for-advice, vve-r-armrest, vve-r-when-feel-need
 b: Get clear, give a real reason, then ask plainly and stop. Vanessa's assertive approach starts with curiosity — ask what, who and why so you understand the situation — then claim it: "I need X. Can you do Y?" She also notes the word "because", with a genuine reason, makes requests feel fair. Chase's plain-speech rule: drop "just", "maybe" and "sorry to bother you", say it once, then let the silence work. And asking for advice or help often makes people like you more, not less.
 say: "I'd like to talk about my pay, because I've taken on the team lead role. Can we review it this month?"
 tip: Drop your pitch at the end, keep eye contact, and wait through the silence that follows.

@@ -10,7 +10,7 @@ src: Schroeder & Epley 2015
 
 ## t-um | voice | How do I stop saying "um"?
 q: um; uh; filler words; fillers; like; you know; stop saying um; ums and ahs; stammering
-n: vg-pause, vve-vocal-power, vg-practice, vg-instrument, vg-m-filler-drill, vg-m-distraction-rule, vg-r-on-a-continuum
+n: vg-pause, vve-vocal-power, vg-practice, vg-instrument, vg-m-filler-drill, vg-m-distraction-rule, vg-r-on-a-continuum, vg-r-random-word
 b: Don't fight the "um" — replace it with a pause. Vinh, who calls himself the Pause Guy, says when you feel a filler coming, stop, breathe, find your next thought and carry on. A pause sounds composed and gives people time to take in what you said; Vanessa calls it a power pause. To find your pattern, record yourself telling a two-minute story and listen back. Then practise in tiny daily reps, because you can't just delete a habit — you have to replace it.
 say: "That's a good question. [pause] Here's how I'd look at it."
 tip: When you feel an "um" coming, close your mouth, breathe in through your nose, then carry on.

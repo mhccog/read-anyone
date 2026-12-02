@@ -663,7 +663,7 @@ s: Showing a small human imperfection early helps people relax, because they sto
 u: Admit something small and true, lightly.
 r: vve-franklin, ch-insecurities, vg-vulnerability
 f: What does Vinh say about vulnerability? || What is the Franklin Effect?
-src: Captivate ch. 12 || Read Anyone handbook §5.1
+src: Captivate ch. 12 || Read Anyone handbook §5.1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=aPhNnk7MDRI&t=61
 
 ## vve-nut-job | vve | tough | The NUT Job
 g: NUT Job
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=63
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=63 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wkfYzs2Qv-M
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -816,7 +816,7 @@ s: Vary your voice so people stay with you. For important talks, Vanessa suggest
 u: Mark three words to stress and one place to pause in your next talk.
 r: vg-melody, vg-rate, vve-vocal-power
 f: What is Vinh's siren technique? || How does Vinh think about rate?
-src: Cues ch. 8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=184
+src: Cues ch. 8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=184 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wkfYzs2Qv-M&t=122
 
 ## vve-verbal-chameleon | vve | voice | Warm vs competent words (verbal chameleon)
 g: verbal chameleon; warm words; competent words
@@ -1110,7 +1110,7 @@ d: Add a small head tilt if you like, as it signals engagement. The simpler the 
 u: Next time you'd like to talk to someone, try a relaxed "Hey" and see what comes back.
 r: vve-head-tilt, vve-break-script
 f: How do I start a conversation? || What do I say on a date?
-src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=Kw6W1TlTnz8&t=47
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=Kw6W1TlTnz8&t=47 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hkd7c9AhdQM&t=31
 
 ## vve-m-greeting-signals | vve | body | Signal hug or handshake clearly
 a: awkward hug; hug or handshake; bad handshake; greeting someone; how to shake hands; handshake tips
@@ -1146,7 +1146,7 @@ d: Don't worry about being the funniest or smartest in the room. Arrive curious,
 u: At your next gathering, aim to leave one person feeling clever, not to look clever yourself.
 r: vve-at-ease, vve-tell-me-more
 f: How do I be more interesting? || How do I be more likeable?
-src: Vanessa Van Edwards (YouTube), Apr 2025 https://www.youtube.com/watch?v=DLxYiSym1c0&t=6
+src: Vanessa Van Edwards (YouTube), Apr 2025 https://www.youtube.com/watch?v=DLxYiSym1c0&t=6 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=aPhNnk7MDRI&t=121
 
 ## vve-m-friend-questions | vve | deeper | Questions that help you know a friend better
 a: questions for friends; get to know a friend; deepen a friendship; fun questions; friend date questions
@@ -1547,7 +1547,7 @@ s: Amber Rae, a guest on Vanessa's show, found her fear noisy while writing her 
 u: Name the voice that shows up when you're about to speak up, and tell it in one kind sentence what you need from it today.
 r: vve-m-inner-critic-coach, vve-m-stop-replace-thought
 f: I get nervous meeting people || I overthink conversations afterwards
-src: Vanessa Van Edwards (YouTube, with Amber Rae), Jan 2022 https://www.youtube.com/watch?v=VuUkQqeC2TQ&t=842
+src: Vanessa Van Edwards (YouTube, with Amber Rae), Jan 2022 https://www.youtube.com/watch?v=VuUkQqeC2TQ&t=842 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OnYWEHITOlc&t=123
 
 ## vve-m-feeling-words | vve | story | Add feeling and sensory words to your facts
 a: presentation falls flat; people don't remember what I say; sound too technical; persuade with facts; make my message stick
@@ -2296,7 +2296,7 @@ r: vve-m-subtle-drainers, vve-m-shared-goals
 f: How do I deal with difficult people? || How do I read people?
 pc: rapport, care, conflict
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=2XGFcfRenDA&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=2XGFcfRenDA&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=aPhNnk7MDRI&t=183
 
 ## vve-r-resonance-point | vve | voice | Want a fuller, easier-to-listen-to voice? Find your comfortable range and speak about a quarter of the way up
 a: make my voice sound better; voice sounds thin; nasal voice; find my natural pitch; deeper voice; speaking pitch; resonant voice
@@ -2440,7 +2440,7 @@ r: vve-imagery, vve-r-dating-profile, vve-m-video-first-impression
 f: How do I make a good first impression? || How do I come across as approachable?
 pc: appearance, impressions, eyes
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=-QGaV1E5hWc&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=-QGaV1E5hWc&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=566TLCvpzBA&t=63
 
 ## vve-r-social-saves | vve | tough | Made an awkward social slip? Say 'nice to see you', own it with light humour, apologise quickly and move on
 a: awkward moment; embarrassed myself; forgot their name; put my foot in my mouth; laughed at a joke I didn't get; we've met before; social fail
@@ -2512,7 +2512,7 @@ r: vve-r-kind-approach, vve-r-friendly-three
 f: How do I ask for what I want? || How do I handle a difficult person?
 pc: body, eyes, conflict
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OGXg4O_S2I8&t=244
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OGXg4O_S2I8&t=244 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y92_v4DuF1Y&t=123
 
 ## vve-r-partner-in-joy | vve | ideas | Feeling flat about life? Plan a specific thing to look forward to with a 'partner in joy'
 a: feel unhappy; nothing to look forward to; bored with life; want to be happier; feeling flat; plan fun with friends; dread mornings
@@ -2621,3 +2621,63 @@ f: How do I handle a disagreement? || How do I talk to someone who's upset?
 pc: conflict, needs, emotion
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fCM4L2ll0YM&t=123
+
+## vve-r-invite-honesty | vve | deeper | Want people to be straight with you in an interview or meeting? Ask for honesty openly at the start
+a: want honest answers; interview honesty; get people to tell the truth; candid feedback; open meeting; safe space; people fudge the truth
+s: Summarising Dan Ariely's research on dishonesty, Vanessa notes that most people aren't calculating liars: they fudge a little when they aren't thinking about honesty, while still seeing themselves as good people. Research suggests a reminder before the moment of decision, like an honour code signed at the start rather than the end, makes people noticeably more honest. Her practical version is a sincere, open request at the beginning: tell an interviewee or a group that you value candour and ask if that works for them. It isn't a trap or a test; it simply makes honesty the shared norm from the start, and it invites people to bring values they already hold.
+d: How to say it: ask warmly and plainly, then show you mean it by welcoming the first honest answer you get, even if it's not what you hoped.
+e: Try saying: "I'd love for today to be completely honest, good and bad. Does that sound okay?" || Try saying: "This is a space where it's fine to say what isn't working."
+u: At the start of your next interview or feedback chat, ask for candour out loud and see what changes.
+r: vg-r-honest-feedback, vve-r-interview-questions
+f: How do I get honest feedback? || How do I tell if someone is lying?
+pc: deception, influence, rapport
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zUyx-f8SlB4&t=727
+
+## vve-r-sales-five | vve | presence | Pitching or selling? Open on a positive, never knock competitors, give true compliments, end on a high
+a: sales tips; how to sell; sales meeting; pitch a client; persuade a customer; sell my idea; client meeting; business development
+s: Vanessa's research-backed selling habits. Open with something positive, like good weather or a fun weekend, not traffic or how busy you are; in one study, a single positive comment at the door raised tips. Never bad-mouth a competitor: research on 'spontaneous trait transference' suggests the traits you describe in others get attached to you. Offer genuine positive labels, like 'You're a pleasure to work with'; people tend to live up to them, but only say what's true. And end on a high, because people remember the ending most: a final compliment, a small extra or a warm thank-you.
+d: How to say it: keep it real. Pick a true positive to open and close with, and when asked about a rival, stay gracious and steer back to what you offer.
+e: Try saying: "Great to see you. How was the weekend away?" || Try saying: "I'd rather not comment on them. Here's what we do well." || Try saying: "Honestly, you're one of the easiest clients to work with."
+u: Before your next pitch, plan your positive opener and your high-note ending.
+r: vve-r-pitch-panel, vve-m-first-question-good, vve-r-good-gossip
+f: How do I persuade people? || How do I make a good first impression?
+pc: influence, impressions, words
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=blmqKqJ0BMw&t=61
+
+## vve-r-spot-boredom | vve | body | Sense you're losing them? Watch for leaning back, head propped up, or eyes searching the room
+a: are they bored; losing their attention; person seems disengaged; am I boring; they're not listening; date seems bored; meeting losing people
+s: Vanessa's cluster of signs someone may be disengaging: leaning back with arms crossed, rubbing the neck or propping up their head, and eyes scanning the room or a body turning towards the exit. Read them against how that person normally sits and in clusters, not as single proof; they might just be cold or tired. If you see a few together, change something: ask them a question, hand them the floor, switch to a story, or check in kindly.
+d: How to say it: re-engage with curiosity rather than pushing on. A light check-in works better than talking louder.
+e: Try saying: "I've been talking a lot. What's your take?" || Try saying: "Shall we take a quick break, or is it a good time to wrap up?"
+u: In your next conversation, notice the other person's posture at the start, so you can spot when it shifts.
+r: vve-r-signs-of-interest, vve-exit, ch-baseline
+f: How do I know if I'm boring someone? || How do I read body language?
+pc: body, clusters, baseline
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oZIFv6nbPwI&t=0
+
+## vve-r-when-feel-need | vve | tough | Asking for something you want? Decide your limit first, say it plainly, then use 'when, feel, need'
+a: ask for what I want; negotiate; ask partner to help; get my way; ask for help at home; haggling; be assertive; stop qualifying
+s: Vanessa's approach to asking. Start with intention: know what you want and your limit before you speak, because working it out mid-sentence makes you sound unsure. Then be clear and concise, dropping qualifiers like 'I'm not sure if this is okay'; say it plainly and politely. For people close to you, add the feeling behind it and the benefit, so they hear a why and not an accusation. Her memory aid is when, feel, need: when this happens, I feel this, I need this. Leave out blame, like 'you're lazy', and keep it about your experience.
+d: How to say it: calm and warm, with no apology in your voice. Then pause and let them answer.
+e: Try saying: "When the house is messy at night, I feel overwhelmed. I need five minutes of help before bed." || Try saying: "I'll give you three pounds for it."
+u: Before your next request, write your limit and one 'when, feel, need' sentence.
+r: vve-r-kind-approach, vve-m-charged-talks, vve-r-same-fight
+f: How do I ask for what I want? || How do I say no?
+pc: words, needs, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=huyLXBd7_JQ&t=126
+
+## vve-r-gestures-abroad | vve | body | Travelling abroad? Watch how locals greet and gesture first, because friendly signs at home can offend
+a: gestures in other countries; travel etiquette; rude gestures abroad; thumbs up offensive; greeting customs; handshake or kiss; culture shock
+s: Vanessa warns that common gestures change meaning across borders. The OK sign can mean 'zero' in France. A palm-in V sign is crude in Britain. An open palm pushed towards someone is insulting in Greece and Turkey. The 'rock on' sign can be an insult around the Mediterranean, and a thumbs up is rude in parts of the Middle East and Africa. Greetings vary too, from handshakes to bows, hugs and one, two or three kisses. Her simplest rule is 'when in Rome': before you gesture or greet, watch what the locals do and follow their lead.
+d: How to say it: when unsure, keep your hands calm and let words and a smile do the work. It's fine to ask a local what's polite.
+e: Try saying: "How do people usually greet each other here?" || Try saying: "Sorry, I'm still learning the customs here."
+u: Before your next trip, look up the greetings and the gestures to avoid in that country.
+r: vve-m-ingroup-reading, vve-m-greeting-signals, vve-r-friends-travelling
+f: How do I make a good first impression? || How do I read people from other cultures?
+pc: body, background, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y92_v4DuF1Y&t=245
