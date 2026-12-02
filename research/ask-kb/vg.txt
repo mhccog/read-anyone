@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -81,7 +81,7 @@ u: Next time you're asked a question, pause for one breath before answering.
 e: "Here is what I think. / We should wait a week." (pause at the slash, where an "um" would have gone)
 r: vve-vocal-power, vg-rate, vg-presence
 f: What is Vinh's home base speed? || What does Vanessa say about vocal power?
-src: Before We Forget How to Connect ch. 7 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Nj0ocruWGwk
+src: Before We Forget How to Connect ch. 7 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Nj0ocruWGwk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=zdVDo2XaJ2w
 
 ## vg-presence | vg | body | Presence: stillness
 g: stillness; presence
@@ -477,7 +477,7 @@ s: If you rehearse sitting down, reading flatly from a script, that is how you'l
 u: Rehearse your opening line standing up, at full energy, ten times.
 r: vg-practical-magic, vg-m-clean-thinking
 f: How do I practise? || How do I speak with more presence?
-src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_n23PZRevIk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=WrFQC8j7SNk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7hdmKgd4Z0o
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_n23PZRevIk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=WrFQC8j7SNk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7hdmKgd4Z0o || Vinh Giang (YouTube) https://www.youtube.com/watch?v=gzSscqKilZs&t=31
 
 ## vg-m-vocal-image | vg | voice | Your vocal image is earned
 a: vocal image; first impression voice; sound competent; image; how i come across
@@ -1871,7 +1871,7 @@ r: vg-r-spotlight, vg-m-excitement-label, vg-r-make-it-land
 f: How do I stop being nervous before a presentation? || How do I give a great presentation?
 pc: stress, influence, care
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=aDxdqbeVqz8&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=aDxdqbeVqz8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=gzSscqKilZs&t=62
 
 ## vg-r-consistency-beats-intensity | vg | practice | Feel stuck being the way you are? Change a tiny bit, then again: consistency beats intensity
 a: can't change; stuck the way I am; improve my communication; self improvement; motivation; build a habit; give up on goals; get better slowly
@@ -1883,7 +1883,7 @@ r: vg-competence-stages, vg-r-bank-of-evidence
 f: How do I get better at talking to people? || How do I feel more confident?
 pc: personality, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZXYuWN72Pw8&t=31 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RobWIGTGcZY
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZXYuWN72Pw8&t=31 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RobWIGTGcZY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_inPLOZM4mo
 
 ## vg-r-before-youre-ready | vg | confidence | Waiting until you feel ready to speak up, pitch or start? That moment rarely comes, so begin anyway
 a: not ready yet; waiting to feel ready; scared to start; when will I be ready; procrastinating; imposter; first talk; start speaking up
@@ -1980,3 +1980,51 @@ f: How do I build a deeper connection? || How do I handle a disagreement?
 pc: needs, care, emotion
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=k5aqPjLUZ6k&t=30
+
+## vg-r-check-your-vibe | vg | presence | Not sure how you come across? Ask a trusted friend what vibe you give off when you talk
+a: how do I come across; what vibe do I give off; first impression; seem frustrated; people think I'm annoyed; self awareness; resting face
+s: Vinh points out that everyone gives off a vibe, whether frustrated, flat or upbeat, and most of us don't know which. The catch is that people don't read a frustrated vibe as you being frustrated with yourself; they assume you're frustrated with them. So build self-awareness by asking someone close, and make it safe for them to be honest. Explain that you want a straight answer about your first impressions, then listen without defending yourself. Once you know, you can deliberately turn up the parts of you that you want people to meet.
+d: How to say it: make the request specific and reassuring, then thank them for whatever they say, even if it stings.
+e: Try saying: "I'm working on how I come across. What vibe do I give off when we first talk? Be honest, I won't be offended."
+u: This week, ask one honest friend or partner what vibe you give off, and note one thing to adjust.
+r: vg-r-honest-feedback, vg-tonality, vve-m-repair-first-impression
+f: How do I make a good first impression? || How do I get honest feedback?
+pc: impressions, face, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=G5PtRGCuO8Y&t=31
+
+## vg-r-bullet-points-not-script | vg | presence | Tempted to take your whole speech up as a script? Rehearse well, then bring one page of bullet points
+a: should I script my presentation; notes on stage; read my speech; lose my place; presentation notes; scared to forget; speech cards
+s: Nervous new presenters often print the whole talk, thinking a full script means they can't forget. Vinh's problem with that: once you get going and stop looking down, you lose your place, and then you can't find it again in a sea of paper. Instead, rehearse properly, then take a single page with bullet points of your key speaking points. A glance tells you where you are and what's next, and you stay free to look at people and speak naturally.
+d: How to say it: when you glance at your page, pause, find the next bullet, look back up, and then speak. The pause looks deliberate, not lost.
+e: Try saying (to yourself): "One page, key points only. I know the rest."
+u: For your next talk, cut your notes down to one page of bullets and rehearse with only that.
+r: vg-m-memory-lapse, vg-m-practise-as-you-deliver
+f: How do I give a great presentation? || How do I stop being nervous before a presentation?
+pc: stress, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=LZ5gGuQwNPU&t=0
+
+## vg-r-one-skill-a-week | vg | practice | Not sure which communication skill to work on first? Pick one, practise only that for seven days, then check
+a: where do I start; what to work on first; improve communication; too many things to fix; practice plan; voice training plan; self improvement plan
+s: Vinh's answer to 'what should I work on first?' is that you choose, then go narrow. Say your everyday volume is low: for seven days, work only on bringing it up to about a six or seven out of ten. At the end of the week, check whether it has changed, ideally with a recording. If it has, move on to the next skill, such as pausing; if not, give it another week. He says the best communicators, like the best musicians, get there by focusing on one thing at a time rather than trying to fix everything at once.
+d: How to say it: name your one focus to a friend or colleague so they can tell you if they notice the change.
+e: Try saying: "This week I'm only working on speaking up a bit louder. Tell me if you notice."
+u: Choose one skill tonight, write it on a sticky note, and record a one-minute check-in on day one and day seven.
+r: vg-r-consistency-beats-intensity, vg-competence-stages, vg-volume
+f: How do I get better at talking to people? || How do I sound more confident?
+pc: voice, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=-DckU3ibEY0&t=0
+
+## vg-r-not-always-the-strong-one | vg | deeper | Always the fixer in hard talks with your partner? Try sharing that you're hurting too, instead of a plan
+a: tough conversation with partner; always fixing; be vulnerable; show my feelings; relationship argument; strong one; men and emotions; support each other
+s: Vinh describes his default in tough conversations: jump to a step-by-step solution and be the one who leads the way out. One time, he chose instead to say that he was hurting too, and simply stayed with his partner in the hard feeling. To his surprise, she was the one who then found the way forward. He realised he doesn't always have to be the strong one with the answers, and that letting himself be vulnerable made them feel like a team. Sometimes sharing your feelings helps more than a fix.
+d: How to say it: say it simply and slowly, without a 'but' or a plan attached, then let the silence sit for a moment.
+e: Try saying: "I don't have the answer right now. Honestly, I'm hurting too." || Try saying: "Can we just sit with this for a bit before we fix anything?"
+u: In your next hard conversation, hold back the solution for the first few minutes and share how you feel instead.
+r: vg-vulnerability, vg-r-empty-tank-talk, vve-r-listening-silence
+f: How do I support someone who's struggling? || How do I build a deeper connection?
+pc: emotion, care, needs
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=vNmsul0IPbg&t=0

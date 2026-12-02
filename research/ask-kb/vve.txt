@@ -217,7 +217,7 @@ s: Have a short, hooky one-liner about your work, and end with a hook back to th
 u: Write one sentence that a ten-year-old would find interesting, then add "How about you?"
 r: vve-pq-exciting, vve-verbal-catch, ch-four-threads
 f: What is Hughes's Four Threads formula? || What is verbal catch?
-src: Conversation, Level 1 "How to Answer 'What Do You Do?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=245
+src: Conversation, Level 1 "How to Answer 'What Do You Do?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=245 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZLWWAZ3VDiM&t=63
 
 ## vve-signal-liking | vve | warmth | Signal that you like them
 a: i like you; liking gap; show interest; they dont like me
@@ -528,7 +528,7 @@ d: Vanessa sorts places into thrive, neutral and survive spots, and the room int
 u: At your next event, find the social zone instead of hovering by the door.
 r: vve-triple-threat, vve-friends
 f: What is the Triple Threat? || How do I join a group?
-src: Captivate ch. 1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=NJQ2nhtCHRc
+src: Captivate ch. 1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=NJQ2nhtCHRc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Xx2uEBF4Tyo&t=61
 
 ## vve-triple-threat | vve | body | The Triple Threat
 g: Triple Threat; Launch Stance
@@ -717,7 +717,7 @@ s: Show interest with your body: lean in a little, remove barriers between you (
 u: Clear the table between you and turn your whole body their way.
 r: vve-warmth-cues, vve-triple-threat
 f: What are warmth cues? || What is the Triple Threat?
-src: Cues ch. 3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=eOoCe3An4VE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9kdPmKnCrDk
+src: Cues ch. 3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=eOoCe3An4VE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9kdPmKnCrDk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6ct0zVSn2qo&t=183
 
 ## vve-warmth-cues | vve | body | Warmth cues
 g: warmth cues
@@ -726,7 +726,7 @@ s: Vanessa's warmth cues: a well-timed head tilt, a slow triple nod, a quick eye
 u: Pick one — the head tilt while listening is easiest — and practise it this week.
 r: vve-triple-nod, vve-head-tilt, vve-mirror
 f: What is the triple nod? || What does a head tilt do?
-src: Cues ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Q2cfh8X9v8s
+src: Cues ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Q2cfh8X9v8s || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6ct0zVSn2qo&t=243
 
 ## vve-triple-nod | vve | body | The slow triple nod
 g: triple nod; slow triple nod
@@ -754,7 +754,7 @@ s: Vanessa's competence cues: confident posture that takes up space, a focused l
 u: Use gestures that show the size, shape or number you're describing.
 r: vve-charisma, vg-power-sphere
 f: What is Vinh's Power Sphere? || How do I stop interruptions?
-src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=4
+src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6ct0zVSn2qo&t=62
 
 ## vve-interruptions | vve | tough | Stop interruptions nicely: Fish, Bookmark, Anchor Touch, Preview
 g: the Fish; the Bookmark; Anchor Touch; Preview technique
@@ -789,7 +789,7 @@ s: Vanessa's vocal power basics: speak at your natural low pitch, end statements
 u: Record yourself and check the last word of each sentence goes down.
 r: vg-melody, vg-pause, vve-vocal-variety
 f: How does Vinh use pauses? || What is vocal variety?
-src: Cues ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zp4n9Gxh7MY
+src: Cues ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zp4n9Gxh7MY || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DK_eZR8r3Gg&t=183
 
 ## vve-permission-warmth | vve | openers | Permission warmth (the vocal hug)
 g: permission warmth; vocal hug
@@ -894,7 +894,7 @@ d: You don't have to cut anyone off. Stop taking your best news there first, and
 u: When you hear a bigger story, try "That sounds rough. How are you doing now?" and let it go.
 r: vve-m-relationship-audit, vve-verbal-catch
 f: Who should I spend more time with? || I talk too much
-src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=IBhbD9PwxVk&t=61
 
 ## vve-m-impression-triggers | vve | confidence | Know who brings out your best first impression
 a: first impression; awkward around some people; nervous around certain people; triggers; best self; shut down; over talk; name drop
@@ -2152,7 +2152,7 @@ r: vve-m-nervous-laugh-rule, vve-m-five-minute-vocal-warmup, vg-r-bank-of-eviden
 f: How do I calm nerves before a presentation? || How do I feel more confident?
 pc: stress, emotion
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xEZJ8Jxfe-c&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xEZJ8Jxfe-c&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=v1qVPfQ6G4I&t=60
 
 ## vve-r-room-layout | vve | groups | Setting up a meeting or event? If you want people to talk, seat them so they can see each other
 a: how to arrange chairs; seating for a meeting; room setup for a workshop; nobody talks at my event; awkward event; table layout; host a gathering
@@ -2212,7 +2212,7 @@ r: vve-m-red-apple, vve-context-cues
 f: How do I introduce myself? || How do I network?
 pc: impressions, words, influence
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=R6I0D1proHw&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=R6I0D1proHw&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MlrfXXgz2iw&t=67 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=yi41U9ahyoE&t=64
 
 ## vve-r-attachment-patterns | vve | deeper | Keep repeating the same relationship pattern? Notice whether you cling or pull away, and build a steadier base
 a: attachment style; I keep dating the same type; clingy in relationships; I pull away when people get close; anxious in relationships; avoidant partner; insecure attachment
@@ -2488,7 +2488,7 @@ r: vve-social-game-plan, vve-warmth-cues, vve-r-conference-plan
 f: How do I start a conversation with a stranger? || How do I feel less nervous at parties?
 pc: impressions, body, needs
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=PMmnPpjtU7c&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=PMmnPpjtU7c&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=v1qVPfQ6G4I
 
 ## vve-r-friendly-three | vve | warmth | Dealing with a gate agent, receptionist or anyone in service? Smile, use their name and thank them
 a: gate agent; airport stress; receptionist; customer service; front desk; travel tips; be nice to staff; getting help from staff
@@ -2560,7 +2560,7 @@ r: vve-power-cues, vve-vocal-variety, vve-r-pitch-panel
 f: What do I do with my hands? || How do I give a great presentation?
 pc: body, clusters, impressions
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=66
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=66 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MlrfXXgz2iw&t=250
 
 ## vve-r-bounce-forward | vve | deeper | You or someone close went through something hard? Feel it, talk it through, then name what grew
 a: trauma; going through a hard time; after a setback; recover from failure; friend went through something awful; post traumatic growth; adversity; bounce back
@@ -2681,3 +2681,39 @@ f: How do I make a good first impression? || How do I read people from other cul
 pc: body, background, impressions
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y92_v4DuF1Y&t=245
+
+## vve-r-difficult-limits | vve | tough | Stuck with a difficult person you can't avoid? Don't try to fix them; understand them, then set limits
+a: difficult person; negative relative; show off; bossy person; toxic coworker; difficult family member; draining friend; set boundaries
+s: Vanessa sees four common patterns, and says we all slip into them on a bad day: Downers who complain; Better-thans who one-up and name-drop, often from low confidence; Passives who won't voice a view; and Tanks who get controlling or explosive. Her steps: notice the pattern; don't try to fix them, because telling a Tank to calm down or a Passive to speak up usually backfires; get curious about what drives them with open questions; and protect yourself with limits on time or topics, such as shorter visits, one-to-one coffees instead of parties, or no politics with the Tank.
+d: How to say it: ask a genuine, open question about what's going on for them, then keep the meeting the length you can manage.
+e: Try saying: "So what's been going on for you lately?" || Try saying: "I've only got half an hour, but I'd love to catch up over coffee."
+u: Pick one difficult person and decide one limit, on time or topic, before you next see them.
+r: vve-m-platinum-rule, vve-m-one-uppers, vve-m-subtle-drainers
+f: How do I handle a difficult person? || How do I set boundaries?
+pc: conflict, needs, personality
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Rx6Abkn--Zc&t=126
+
+## vve-r-clear-no | vve | body | Someone keeps hitting on you and isn't getting the hint? Make your 'no' clear with body and voice
+a: not interested; someone hitting on me; unwanted attention; how to say no to a date; turn someone down; get rid of someone at a bar; rejection
+s: Vanessa cites research suggesting many people who flirt don't realise the other person isn't interested, while the person being approached feels they've made it obvious. Her four ways to make a no unmistakable: turn your torso away, which adds distance and signals you're disengaged; shake your head as they ask, so they sense they've crossed a line; hold a drink or bag in front of you as a barrier; and say no with a firm, downward tone, not a questioning lift that sounds unsure. It works for any gender. And the flip side: if you're the one approaching, watch for these signs and back off.
+d: How to say it: short, calm and final, with your voice going down at the end. You don't owe a long explanation.
+e: Try saying: "No, thanks." || Try saying: "I'm not interested, but have a good night."
+u: If you're approaching someone, check their torso and feet: if they're turned away, wrap up politely.
+r: vve-m-just-hey, vve-r-signs-of-interest, vve-vocal-power
+f: How do I say no? || How do I tell if someone likes me?
+pc: body, voice, conflict
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6Q1NO3Qvcfs&t=60
+
+## vve-r-family-table-tension | vve | tough | Family gathering heading for an argument? Notice the early tension signs and change course kindly
+a: family argument; holiday dinner tension; politics at dinner; relatives fighting; thanksgiving; christmas with family; hosting family; keep the peace
+s: Vanessa's tips for a tense family meal. Look for possible signs that someone is bracing for a fight or holding back: hands on hips with a wide stance, pursed lips, or a jutting chin when a touchy subject comes up. Read them in context and in clusters, not as proof. When you see them, you have two kind options: change course, such as dessert, a refill or a lighter topic, or give the quiet one an opening with a gentle question. As host, help everyone relax by matching guests' pace and energy, keeping your arms loose, and actually sitting down to talk with a smile and eye contact instead of rushing about.
+d: How to say it: keep a light, warm tone. Either steer away cheerfully or open the door gently, without putting anyone on the spot.
+e: Try saying: "Who's ready for dessert?" || Try saying: "Aunt Helen, you've gone quiet. What are you thinking?"
+u: Before your next family meal, plan two easy topic changes and one open question for the quietest person.
+r: vve-r-dinner-party, vve-danger-cues, vve-mirror
+f: How do I handle a disagreement? || How do I read body language?
+pc: conflict, clusters, body
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=uxOJWwoCK6w&t=122
