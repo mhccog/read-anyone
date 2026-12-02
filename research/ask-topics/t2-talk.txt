@@ -10,7 +10,7 @@ src: Conversation, Level 1 · DOAC 2026 (Vanessa) https://www.youtube.com/watch?
 
 ## t-what-say | openers | What do I say? (I go blank)
 q: what do i say; what should i say; i go blank; mind goes blank; dont know what to say; nothing to say; freeze up; run out of things to say; stuck
-n: vve-context-cues, ch-fork, vg-ford, vg-tell-me-more, vve-tell-me-more, vve-prepare-topics, vg-r-colleague-openers
+n: vve-context-cues, ch-fork, vg-ford, vg-tell-me-more, vve-tell-me-more, vve-prepare-topics, vg-r-colleague-openers, vg-r-back-pocket-questions
 b: When your mind goes blank, you don't need something clever — you need something easy. Three fallbacks. Look around: the place, the event, the food — Vanessa's context cues. Pick a FORK topic, Chase's shortcut: Family, Occupation, Recreation, Knowledge (Vinh uses FORD, with Dreams instead). Or go back to what they last said and ask for more; Vinh points out that "tell me more" buys you thinking time and makes them feel heard. And before events, arrive with two questions and one short story ready, so you're never starting from zero.
 say: "Wait, go back — tell me more about that."
 tip: Pause for a breath before you speak. A calm pause reads as thoughtful, not stuck.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.

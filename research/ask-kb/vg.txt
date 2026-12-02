@@ -548,7 +548,7 @@ d: It's one of several frameworks he uses, alongside 3-2-1, to turn thinking int
 u: Answer the next "Why did you...?" at work with one sentence each for Point, Action, Result and Ask.
 r: vg-m-clean-thinking, vg-321
 f: How do I stop rambling?
-src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=vfu2zKpQjfE&t=780
+src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=vfu2zKpQjfE&t=780 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=dXCAyqM2zWY&t=90
 
 ## vg-m-small-slips | vg | confidence | Small slip, keep going; big slip, name it
 a: made a mistake presenting; tripped over words; forgot what to say; stumble on stage; embarrassed in a meeting
@@ -1464,3 +1464,15 @@ f: I keep getting interrupted || How do I deal with a difficult person?
 pc: conflict, needs, rapport
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=zatYSmr_Z6U&t=0
+
+## vg-r-back-pocket-questions | vg | smalltalk | Go blank with strangers? Keep five questions in your back pocket
+a: don't know what to ask strangers; run out of questions; small talk with strangers; questions to ask someone new; how are you going reply; after how are you
+s: Vinh says not knowing what to ask is mostly a preparation problem, so he keeps a short list ready. Have a planned answer to 'How are you?' that shares one good thing from your day. Then pick from questions that suit your comfort level: a local recommendation, something interesting from their last few weeks, what they're looking forward to this year, the best advice they've had lately, or what they do in their free time, which tells you more than their job.
+d: How to say it: start easy, then go one step further if they seem open. If a question feels weird to you, try it before judging it, or swap in one that fits you.
+e: Try saying: "Quick question: have you found any good restaurants round here?" || Try saying: "What's something interesting that's happened to you in the last few weeks?" || Try saying: "What do you get up to in your free time?"
+u: Write down your five back-pocket questions and use one with someone new this week.
+r: vve-prepare-topics, vg-ford, vve-how-are-you
+f: What are good questions to ask? || How do I start a conversation?
+pc: rapport, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0

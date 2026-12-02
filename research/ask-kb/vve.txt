@@ -834,7 +834,7 @@ s: Colours, props, backgrounds and photos also send warmth or competence signals
 u: Check your profile photo shows your hands or a real smile.
 r: vve-charisma, vg-video
 f: What does Vinh say about video calls? || What is charisma?
-src: Cues ch. 10
+src: Cues ch. 10 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=YPSo6DXOzs4
 
 ## vve-curious-critical | vve | tough | Curious before critical
 a: curious before critical; frustrated with someone; annoyed; judge someone
@@ -1864,7 +1864,7 @@ r: vve-danger-cues, vve-decoder, vve-m-face-at-rest
 f: Why do people think I'm unfriendly? || What are warmth cues?
 pc: face, posture, impressions
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=X0l_fk6ongk&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=X0l_fk6ongk&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=YPSo6DXOzs4&t=30
 
 ## vve-r-be-approachable | vve | openers | Nobody comes up to talk to you? Make yourself easy to approach
 a: nobody approaches me; never approached at parties; look approachable; networking event alone; dating no one talks to me; seem unapproachable
@@ -1889,3 +1889,27 @@ f: How do I speak in front of a group? || How do I sound more confident?
 pc: eyes, voice, impressions
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oFBZPieX8Q4&t=0
+
+## vve-r-couple-questions | vve | deeper | Stuck talking logistics with your partner? Bring one new question to date night
+a: same conversations with my partner; only talk about logistics; couple conversation starters; deeper talk with my husband; date night questions; partner and I never really talk
+s: Vanessa calls it the couple trap: talking only about dinner, pick-ups and bins. Her fix is to bring a few questions you don't normally ask, one per date night or a handful on a long drive. She suggests mixing light ones (what music do you play when you're alone?) with deeper ones (how did your family show love growing up? what do you worry about most?) and checking in on the relationship itself (are we spending enough time together?).
+d: How to say it: choose the ones that make you a little nervous, and listen without fixing. Questions about the relationship work best with a genuine 'How can I do better?'
+e: Try saying: "Growing up, how did your family show love?" || Try saying: "Is there anything you find hard to talk to me about? Is it how I've reacted before?"
+u: At your next meal together, ask one question you've never asked them.
+r: vve-m-date-levels, vve-m-friend-questions, vve-m-year-end-questions
+f: How do I talk better with my partner or family? || How do I go deeper?
+pc: rapport, emotion
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DSoLJvGmHfY&t=0
+
+## vve-r-text-starters | vve | openers | Texts going stale, or haven't messaged a friend in ages? Better text openers
+a: what to text; boring texts; text conversation starters; reconnect with an old friend by text; haven't spoken in ages; what's up texts; texting a coworker
+s: Vanessa swaps 'what's up?' for questions that are easy and fun to answer: an opinion on something in the news, weekend plans on a Friday, or the best part of their day so far. For a colleague, ask about something you saw them working on. For an old friend, name the gap honestly, mention a shared memory or a place that reminded you of them, and suggest catching up. And the simplest one: invite them to something.
+d: How to say it: pick the ones that sound like you. Deeper questions land better with a light lead-in such as 'I know this is a deep one, but…'.
+e: Try saying: "What's been the best part of your day so far?" || Try saying: "Hey, it's been forever. I walked past our old café and thought of you. What's new? Let's catch up soon."
+u: Text one person you haven't spoken to in a while, mention a shared memory and suggest a time to catch up.
+r: vve-thinking-of-you, vg-m-voice-notes, vve-pebbling
+f: How do I text better? || How do I keep in touch or reconnect with people?
+pc: words, rapport
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Wnyb7AK9rOU&t=0
