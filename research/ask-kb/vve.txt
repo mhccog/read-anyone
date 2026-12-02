@@ -34,7 +34,7 @@ s: Vanessa's swap for "What do you do?" It lets people talk about work or anythi
 u: Ask it lightly, then follow whatever lights them up, even if it isn't work.
 r: vve-power-questions, vve-treasure, vve-logline
 f: How do I answer "What do you do?" myself? || What is the treasure hunt?
-src: Conversation, Level 1 power question 1 || Read Anyone handbook §5.1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6K9LhzyLUfY
+src: Conversation, Level 1 power question 1 || Read Anyone handbook §5.1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6K9LhzyLUfY || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9jZVbchb1Mc
 
 ## vve-pq-plans | vve | openers | "Have any fun plans coming up?"
 a: fun plans; weekend plans; future question
@@ -200,7 +200,7 @@ s: When you run dry, use what's around you: the setting, the host, the event. "H
 u: Scan the room for one shared thing before you start.
 r: vve-treasure, all-awkward-silence
 f: What do I do in an awkward silence? || What is Hughes's FORK?
-src: Conversation, Level 1 "Never Run Out of Things to Say" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM
+src: Conversation, Level 1 "Never Run Out of Things to Say" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74
 
 ## vve-how-are-you | vve | smalltalk | Answering "How are you?"
 a: how are you; answer how are you; good thanks
@@ -528,7 +528,7 @@ d: Vanessa sorts places into thrive, neutral and survive spots, and the room int
 u: At your next event, find the social zone instead of hovering by the door.
 r: vve-triple-threat, vve-friends
 f: What is the Triple Threat? || How do I join a group?
-src: Captivate ch. 1
+src: Captivate ch. 1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=NJQ2nhtCHRc
 
 ## vve-triple-threat | vve | body | The Triple Threat
 g: Triple Threat; Launch Stance
@@ -538,7 +538,7 @@ d: The "60–70% eye contact" figure she uses is best treated as a rule of thumb
 u: Before you walk in, check: hands out of pockets, shoulders down, chin up.
 r: vve-charisma-cues, vg-posture-doorway
 f: What is Vinh's doorway reset? || What are charisma cues?
-src: Captivate ch. 2 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=GWQRFMlvAVc
+src: Captivate ch. 2 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=GWQRFMlvAVc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=itZYCpVmusg
 
 ## vve-sparkers | vve | openers | Conversation sparkers and hot buttons
 g: conversation sparkers; sparkers; hot buttons
@@ -557,7 +557,7 @@ d: She calls it a fun way to gamify names and suggests teaching it to friends so
 u: Say the name back once, clearly, in the first sentence.
 r: ch-names-stories, ch-use-names
 f: What if I forget a name? || What does Hughes say about names?
-src: Captivate ch. 3 (pp. 68–69) || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xPi6TD1BzWs
+src: Captivate ch. 3 (pp. 68–69) || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xPi6TD1BzWs || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ID70kw6FCCw
 
 ## vve-highlighter | vve | groups | The Highlighter (raving introductions)
 g: Highlighter
@@ -610,7 +610,7 @@ s: Vanessa uses the Big Five traits to adapt how you talk: openness, conscientio
 u: Notice, adapt a little, and stay open to being wrong.
 r: all-six-needs, vve-archetypes
 f: Are the six needs labels? || What is the Appreciation Matrix?
-src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lmxzS2akpGI
+src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lmxzS2akpGI || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fqOUYshvs3k
 
 ## vve-appreciation | vve | warmth | The Appreciation Matrix
 g: Appreciation Matrix; appreciation languages
@@ -655,7 +655,7 @@ s: Asking someone for advice tends to make them like you more, and admitting a s
 u: Ask for genuine advice on something you actually want help with.
 r: vve-anti-perfect, ch-insecurities
 f: Should I share my insecurities? || What is "teach me"?
-src: Captivate ch. 12
+src: Captivate ch. 12 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=5FFRiPUsVJw
 
 ## vve-anti-perfect | vve | warmth | Show a small imperfection
 a: imperfect; be human; perfect; flaws early
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -1119,7 +1119,7 @@ d: For the handshake: thumb up, hand vertical, never flipped on top. Keep your h
 u: At your next greeting, decide first, hug or handshake, and make your body say it.
 r: vve-power-cues, vve-warmth-cues
 f: How do I make a good first impression? || What should my body be doing?
-src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ESm3ixmocl4
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ESm3ixmocl4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ID70kw6FCCw
 
 ## vve-m-space-touch | vve | body | Space, eye contact and touch: the top pet peeves
 a: standing too close; close talker; too much eye contact; personal space; touchy person; nonverbal pet peeves
@@ -1164,7 +1164,7 @@ d: Don't rush to level three. Hint at it once level two is going well, perhaps b
 u: On your next date, swap one basic question for "What excites you most in your life right now?"
 r: vve-archetypes, vve-go-deeper
 f: What do I say on a date? || How do I go deeper and have meaningful conversations?
-src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE
+src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo
 
 ## vve-m-year-end-questions | vve | deeper | Year-end questions to ask each other
 a: new year questions; new year's eve conversation; reflect on the year; year in review; dinner party questions
@@ -2320,4 +2320,88 @@ r: vve-m-mentor-offer, vve-r-email-tips, vg-r-senior-respect
 f: How do I ask for help? || How do I network?
 pc: influence, words, impressions
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=QlucPBZBpQc&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=QlucPBZBpQc&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=5FFRiPUsVJw
+
+## vve-r-time-alone | vve | confidence | Dread being on your own? Save a treat for solo time, start small, and leave your phone behind
+a: afraid of being alone; hate being by myself; lonely when partner is away; can't enjoy my own company; eat alone; go out alone; friend won't let me leave
+s: Vanessa noticed a friend kept suggesting more plans: shopping, nails, errands. When she gently asked what was going on, the friend admitted her husband was away and she hated being alone. About a third of people in a poll Vanessa ran said they fear being alone. She treats being alone as a skill. Keep a reward just for solo time, like a show you only watch on a date with yourself. Build up slowly: a coffee on your own, then an ice cream, then a dinner. On solo outings, skip work, scrolling and TV and take a notebook instead. Vanessa says the idea for her book came to her on a solo hike.
+d: How to say it: if a friend keeps stretching out your time together, ask kindly what's up instead of making another excuse.
+e: Try saying: "You've suggested a few plans. Is everything OK?" || Try saying, to yourself: "Tonight is my date with me."
+u: Book one mini date with yourself this week, without your phone.
+r: vve-r-carrot-or-stick, vve-m-friendship-courtship
+f: How do I feel more confident? || How do I support a friend?
+pc: emotion, needs, care, stress
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MBGzggJOs4k&t=0
+
+## vve-r-signs-of-interest | vve | body | Wondering if someone likes you? Watch whether they move closer, reach out, and hold your gaze, then simply ask
+a: how to tell if someone is attracted to me; do they like me; signs of a crush; are they interested; is she flirting; does he like me
+s: Vanessa's three things to watch for when you wonder whether someone is drawn to you. Closeness: we move towards what we like, so notice whether they lean in, step closer or keep coming into your personal space. Touch: a hand on your arm or shoulder, or a hug, is a sign they want to feel closer. Eye contact: are they looking at you as you talk and listen, or at their phone and around the room? Each one shows warmth or liking, not proof of romance. Look for several together and over time, and remember some people are just naturally warm. If you're unsure, the kind way to find out is to ask, with no pressure.
+d: How to say it: if the signs line up, make a light, easy-to-decline invitation, so either answer is comfortable for both of you.
+e: Try saying: "I've really enjoyed talking with you. Would you like to grab a coffee sometime?"
+u: Next time you're unsure, count leans, touches and mutual gaze, then make one small, low-pressure invitation.
+r: vve-signal-liking, vve-r-first-date-seconds, vve-charisma-cues
+f: How do I read people? || How do I ask someone out?
+pc: body, eyes, clusters, rapport
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=o6qrxBm0ql8&t=0
+
+## vve-r-dinner-party | vve | groups | Hosting a dinner party? Make the first five minutes easy, plan one shared high, and seat talkers mid-table
+a: host a dinner party; holiday party tips; seating plan; guests don't mix; one guest dominates dinner; plan a party; drop-in party
+s: Vanessa says guests remember three parts of a party: the first five minutes, the high or low point, and the last five minutes. For the start, take away the small worries. Make it obvious where coats and shoes go and clear a path to drinks before any name tags or games. For the high, plan a shared moment, like a toast, a game or opening gifts. A loose drop-in-anytime party often has no anchor, so give the evening a simple running order people can plan around. To prevent lows, especially for introverts who don't know anyone, leave easy side activities and board games out. At the table, put the chattiest people in the middle, and seat a fair-minded 'conversation cop' who makes sure everyone gets a turn beside anyone who tends to take over. If you split up couples, warn everyone first so it feels like a game.
+d: How to say it: greet people with clear, warm directions in the first minute, then hand them a drink and one person to talk to.
+e: Try saying: "Coats in the bedroom, drinks this way. Come meet Sam." || Try saying: "I've mixed up the seating tonight, so you might be surprised who you're next to."
+u: For your next gathering, plan the first five minutes and one shared moment.
+r: vve-m-host-easy, vve-r-room-layout, vve-m-meeting-icebreakers
+f: How do I get people talking in a group? || How do I make guests feel welcome?
+pc: rapport, care, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=e-upoHc2-HY&t=0
+
+## vve-r-kind-approach | vve | practice | Scared of approaching strangers? Bring a friend and start with a small kindness, like a flower or compliment
+a: afraid to talk to strangers; fear of approaching people; social fear; build courage to talk to people; practise approaching; shy with strangers
+s: Vanessa teams up with Michelle Poler, who runs a project facing one fear after another, to tackle Michelle's fear of approaching strangers. The steps: name the fear, treating it as a sign to challenge it gently rather than avoid it. Bring a friend. Then build up slowly. Start with the easiest possible approach: hand out a few flowers in a park, because people are glad to get a gift. Next, give a sincere compliment or ask people to pass kindness on to someone they care about. When you approach with something kind to give, the conversation starts on a warm note, and each good reaction makes the next one easier.
+d: How to say it: keep it short and genuine, smile, and let them go on their way. The aim is a warm moment, not a long chat.
+e: Try saying: "Hi! We're handing out flowers to brighten people's day. Would you like one?" || Try saying: "I just wanted to say I love your jacket. Have a great day."
+u: This week, give one stranger a sincere compliment, with a friend there if that helps.
+r: vg-r-bank-of-evidence, vve-compliments, vg-r-kind-guess
+f: How do I start a conversation with a stranger? || How do I build confidence?
+pc: stress, rapport, care
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=l8ByY5-Po50&t=0
+
+## vve-r-first-date-avoid | vve | deeper | Not sure what to avoid on a first date? Skip exes, politics, parents' opinions and dating-app numbers
+a: what not to say on a first date; first date mistakes; topics to avoid on a date; talking about my ex; dating app date; first date conversation
+s: Vanessa's first-date buzzkills. Leave your parents' opinions at home. Save politics for later, because it tends to make the conversation prickly before you've had a chance to connect. On an app date, don't compare numbers: how many dates they've been on or how long they've been on the app. Steer clear of stories about your ex. And when in doubt, do the 'billboard check': if you wouldn't be happy to see the topic on a billboard next to your face, it's probably too much for a first date. You can still go deep, just not too personal too soon.
+d: How to say it: if a buzzkill topic comes up, steer gently towards something you both enjoy, like travel or a passion project.
+e: Try saying: "Let's save that for date two. What kind of trips do you love?" || Try saying: "Are you working on any personal projects at the moment?"
+u: Before your next date, pick two good questions and one topic you'll steer away from.
+r: vve-r-first-date-seconds, vve-m-date-levels
+f: What should I talk about on a first date? || How do I make a good first impression?
+pc: impressions, words, rapport
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=obUokOGB494&t=0
+
+## vve-r-connection-hour | vve | groups | Networking keeps slipping? List who to get closer to and who to meet, then book a weekly connection hour
+a: networking tips; never get round to networking; keep in touch with contacts; let's do lunch never happens; build relationships at work; find a job through people
+s: Vanessa's plan for networking that doesn't feel slimy, whether you want friends, dates or a job. Make two lists. The first is people you already know and want to get closer to: the colleague who could become a friend, or the friend of a friend. The second is people you'd like to meet, by name or by type, such as the sales director at a company you're interested in. Then turn the lists into action with a 'connection hour': one fixed slot each week, like a Tuesday coffee or the last hour on Friday, when you meet someone or reach out to a few people. When it's in the diary, it actually happens.
+d: How to say it: keep the reach-out simple and specific, with a real reason and an easy time.
+e: Try saying: "I've enjoyed our chats at the office parties. Fancy a coffee next Tuesday?" || Try saying: "I'd love to hear how you got into sales. Do you have twenty minutes this month?"
+u: Write your two lists and block one connection hour in your diary this week.
+r: vve-r-network-online, vve-social-game-plan, vve-r-ask-for-advice
+f: How do I network? || How do I keep in touch with people?
+pc: rapport, influence, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=a58o8igtYYM&t=0
+
+## vve-r-dating-profile | vve | practice | Writing a dating profile? Make it 70% you, 30% who you hope to meet, and show you want something real
+a: dating profile tips; online dating bio; what to write on dating app; no matches; dating app profile; describe myself on a dating site
+s: Vanessa's lab reviewed research on online dating. Profiles of the most successful daters spent roughly seven sentences in ten on themselves and three on the kind of person they're hoping to meet, so readers can picture themselves in it. People also look for signs that someone is emotionally available, that they want something real, and in studies this often mattered more than looks. Showing what you genuinely love, and being open about wanting a deeper connection, helps. Warm words like 'love' tended to do better. A good photo matters, but it isn't the whole story.
+d: How to say it: be specific and honest about what lights you up, and say what you're looking for in plain words.
+e: Try saying, in a profile: "I love early hikes and long Sunday lunches. I'd love to meet someone who's up for both."
+u: Count the sentences in your profile, and rewrite it so about three in ten describe who you hope to meet.
+r: vve-r-first-date-avoid, vve-r-first-date-seconds
+f: How do I make a good first impression? || How do I find a partner?
+pc: impressions, words, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=T97sQLfcM3k&t=0

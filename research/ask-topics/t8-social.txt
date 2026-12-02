@@ -20,7 +20,7 @@ src:
 
 ## t-join-group | social | How do I join a group conversation?
 q: join a group; join a conversation; group conversation; group of people; break into a group; walk up to a group; circle of people
-n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy, vg-m-join-with-question, vg-m-natural-breaks, vg-r-bring-in-the-quiet-one
+n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy, vg-m-join-with-question, vg-m-natural-breaks, vg-r-bring-in-the-quiet-one, vve-r-dinner-party
 b: Approach a group that's open, listen first, then add to what's already being said. Vinh's way in: hover near the group, catch someone's eye, wait for a natural gap, then add to the topic they're already on rather than changing it. Vanessa suggests a short, warm opener that connects to the setting. Once you're in, ask someone a question so the group naturally opens up.
 say: "Mind if I join you? This sounded too good to miss."
 tip: Approach from the side, smile at whoever's speaking, and keep your first line short and light.
@@ -30,7 +30,7 @@ src:
 
 ## t-networking | social | How do I network without feeling fake?
 q: networking; network; networking event; conference; meet people professionally; mixer; business event; schmooze; professional contacts
-n: vve-social-game-plan, vve-pq-exciting, vve-connector, vve-prepare-topics, ch-people-are-reasons, vve-exit, all-sincerity, vve-m-mentor-offer, vg-m-longer-intro, vve-m-red-apple, vve-r-be-approachable, vg-r-prepared-question, vve-r-network-online, vve-r-conference-plan, vve-r-intro-invites-how, vve-r-bridge-circles, vve-r-ask-for-advice
+n: vve-social-game-plan, vve-pq-exciting, vve-connector, vve-prepare-topics, ch-people-are-reasons, vve-exit, all-sincerity, vve-m-mentor-offer, vg-m-longer-intro, vve-m-red-apple, vve-r-be-approachable, vg-r-prepared-question, vve-r-network-online, vve-r-conference-plan, vve-r-intro-invites-how, vve-r-bridge-circles, vve-r-ask-for-advice, vve-r-connection-hour
 b: Treat it as meeting interesting people, not collecting contacts. Vanessa's Social Game Plan: go to events where you thrive, skip the ones you dread, plan where you'll stand, and bring a friend if you can. Prepare a couple of questions that skip "What do you do?" — her favourite is "Working on anything exciting these days?" The quickest way to feel less fake is to be useful: introduce people who should meet. Chase's reminder is that people are the point, not the business card. And end conversations on purpose so you're not stuck.
 say: "Working on anything exciting at the moment?"
 tip: Keep one hand free, smile before you approach, and follow up within a day with something specific.
@@ -60,7 +60,7 @@ src: Boothby et al. 2018 · Liu et al. 2023
 
 ## t-keep-touch | social | How do I keep in touch or reconnect with people?
 q: keep in touch; reconnect; reach out; rekindle; lost touch; old friend; follow up with someone; stay in touch; catch up
-n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude, vve-m-social-muscle, vve-m-specific-resolution, vve-r-text-starters, vve-r-network-online
+n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude, vve-m-social-muscle, vve-m-specific-resolution, vve-r-text-starters, vve-r-network-online, vve-r-connection-hour
 b: Reach out first with something specific. Vanessa's "thinking of you" message works because it shows you remembered — mention something they told you last time. Research by Liu and colleagues found people underestimate how much others appreciate being reached out to. Chase's go-first principle applies here too: suggest a concrete time rather than "we should catch up". If it's been a while, you can simply say you miss them. Small, regular contact matters more than big gestures.
 say: "I saw this and thought of you — how did the new job turn out?"
 tip: Send it warmly and briefly, with a question they can answer easily.
@@ -80,7 +80,7 @@ src:
 
 ## t-date | social | What do I say on a date?
 q: date; first date; dating; romantic; flirting; flirt; crush; date conversation; second date; how to flirt; talk to girls; talk to guys; talk to women; talk to men; someone i fancy; attractive
-n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity, vve-m-date-levels, vve-m-just-hey, vve-r-couple-questions, vve-r-first-date-seconds, vve-r-attachment-patterns
+n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity, vve-m-date-levels, vve-m-just-hey, vve-r-couple-questions, vve-r-first-date-seconds, vve-r-attachment-patterns, vve-r-signs-of-interest, vve-r-first-date-avoid, vve-r-dating-profile
 b: Be curious, show you're enjoying it, and go a little deeper as you go. Vanessa says your signals of liking are weaker than you think, so turn your warmth up: smile, lean in, react. Skip interview-style questions; start light, then move to goals and what matters to them, at their pace — her Conversation Blueprint. Vinh's High, Low, Buffalo is a playful way in: a high, a low and something random, and you go first. Meet their passions with curiosity, even the odd ones. If you'd like to see them again, say so — warmth plus directness is attractive.
 say: "I've really enjoyed this. What's something you're looking forward to right now?"
 tip: Lean in slightly, keep your voice warm and unhurried, and let the pauses breathe.
@@ -90,7 +90,7 @@ src:
 
 ## t-meetings | work | How do I come across well in work meetings?
 q: work meetings; meetings; meeting; speak up in meetings; contribute in meetings; team meeting; standup; workplace; colleagues; at work
-n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next, vg-m-honest-dont-know, vg-m-ask-for-the-floor, vg-m-stand-to-pause, vg-m-expert-shift-gears, vg-r-talk-and-walk, vve-r-video-call-stamina, vve-r-better-meetings, vve-r-room-layout, vve-r-where-to-sit, vve-r-start-stop-continue
+n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next, vg-m-honest-dont-know, vg-m-ask-for-the-floor, vg-m-stand-to-pause, vg-m-expert-shift-gears, vg-r-talk-and-walk, vve-r-video-call-stamina, vve-r-better-meetings, vve-r-room-layout, vve-r-where-to-sit, vve-r-start-stop-continue, vve-r-dinner-party
 b: Speak early, keep it short, and land your point. Vinh's Spark, Point, Link keeps you tight: a quick hook, one clear point, then link it to what the meeting needs. Speaking in the first few minutes makes it easier to contribute later. Vanessa's competence cues help: sit up, hands visible, explanatory gestures. Chase says drop the hedges and say it once. When you share a win, Vinh suggests crediting the people who helped. And Vanessa's trick for opening your own meeting: "What's something good?" lifts the room.
 say: "Building on Sam's point — I think the key is the deadline. Can we decide by Friday?"
 tip: Lean in slightly, keep a steady pace, and let your pitch drop at the end of your point.

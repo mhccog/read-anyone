@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -60,7 +60,7 @@ s: Most people use only about 20% of their pitch range. Vinh's siren technique: 
 u: Try the siren for one minute, then read the same passage normally and hear the difference.
 r: vve-vocal-power, vg-instrument
 f: What does Vanessa say about uptalk? || How do I find my volume?
-src: Before We Forget How to Connect ch. 5
+src: Before We Forget How to Connect ch. 5 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Zbv7tZEINbo
 
 ## vg-volume | vg | voice | Volume: calibrate and match
 g: volume zones
@@ -273,7 +273,7 @@ s: Vinh calls listening the bigger half of connection. At the end of a conversat
 u: After your next conversation, answer that question in one line.
 r: vg-traps, vg-reflection, ch-heard-seen
 f: What are the five listening traps? || How do I reflect what I heard?
-src: Before We Forget How to Connect ch. 24
+src: Before We Forget How to Connect ch. 24 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=tiiZ8qgYpoM
 
 ## vg-traps | vg | listening | Name your trap: five passive listening traps
 g: listening traps
@@ -350,7 +350,7 @@ s: Share a win by crediting the people who helped and what you learned along the
 u: "We got it — and honestly, Sam's idea made the difference."
 r: vve-at-ease
 f: How do I be at ease, not impressive? || What is generosity of energy?
-src: On Purpose with Jay Shetty
+src: On Purpose with Jay Shetty || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BFsIUkJWqlU
 
 ## vg-hard-to-interrupt | vg | voice | Be hard to interrupt
 a: people interrupt me; get interrupted; talked over
@@ -477,7 +477,7 @@ s: If you rehearse sitting down, reading flatly from a script, that is how you'l
 u: Rehearse your opening line standing up, at full energy, ten times.
 r: vg-practical-magic, vg-m-clean-thinking
 f: How do I practise? || How do I speak with more presence?
-src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_n23PZRevIk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=WrFQC8j7SNk
 
 ## vg-m-vocal-image | vg | voice | Your vocal image is earned
 a: vocal image; first impression voice; sound competent; image; how i come across
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -957,7 +957,7 @@ s: Vinh's favourite drill for linking mind and mouth: open a random word generat
 u: Do one random word today and talk about it for 60 seconds out loud.
 r: vg-practice, vg-m-voice-notes
 f: What do I do when I'm put on the spot? || How do I practise these skills?
-src: Vinh Giang (YouTube), Aug 2025 https://www.youtube.com/watch?v=aUBPWT-D5_U&t=47
+src: Vinh Giang (YouTube), Aug 2025 https://www.youtube.com/watch?v=aUBPWT-D5_U&t=47 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_9drNPSlAsw
 
 ## vg-m-try-on-styles | vg | practice | Try on other people's styles like outfits
 a: how to improve communication fast; learn from great speakers; find my style; who to learn from; copy a speaker
@@ -1066,7 +1066,7 @@ d: It's a rough lens, not a label for a person. Most people mix styles and shift
 u: Before your next important chat, ask yourself what would make it easy for them: a headline, a fun idea, reassurance or the details? Shape your first two sentences to fit.
 r: vg-match-mirror-lead, vg-m-meet-their-level
 f: How do I adapt to different people? || How do I talk to my boss or someone important?
-src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ikbcrpowlIs&t=757
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ikbcrpowlIs&t=757 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=X5BMs2WRErM
 
 ## vg-m-social-ladder | vg | confidence | Climb social confidence one small rung at a time
 a: social anxiety; scared to talk to people; avoid social situations; shy; nervous about speaking up at work; start small
@@ -1151,7 +1151,7 @@ s: Vinh opens by asking whether the person wants feedback and saying it comes fr
 u: Before your next piece of feedback, write one specific 'I noticed…' sentence and one thing that worked.
 r: vg-m-feedback-sandwich, vg-situation-not-person
 f: How do I give feedback?
-src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=f0Zgfg4hce8&t=463
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=f0Zgfg4hce8&t=463 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=2sO4Ia0RCnY
 
 ## vg-m-say-it-again | vg | ideas | If it matters, say it again in a different way
 a: people forget what I say; teach someone; explain something important; train my team; they didn't listen
@@ -1276,7 +1276,7 @@ s: Vinh says increasing volume alone makes you sound fierce, even when you're on
 u: Say a sentence loudly in a flat voice, then again with more melody and a smile, and compare the two recordings.
 r: vg-volume, vg-melody
 f: How do I sound more confident? || My voice is monotone
-src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=uBVk4lHIC6w&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=lRmeuno-kvc
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=uBVk4lHIC6w&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=lRmeuno-kvc || Vinh Giang (YouTube) https://www.youtube.com/watch?v=O60Ox3Jww3w
 
 ## vg-m-natural-breaks | vg | groups | Join a senior conversation at a natural break
 a: join a conversation with seniors; don't want to interrupt; break into a group of colleagues; networking with senior colleagues; look rude
@@ -1499,7 +1499,7 @@ r: vg-m-breath-then-speak, vg-m-tongue-twisters, vg-instrument
 f: How do I slow down when I talk? || How do I stop mumbling?
 pc: voice, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=PuaZVQiVrdU
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=PuaZVQiVrdU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=wdaUeBQMKPI
 
 ## vg-r-prepared-question | vg | openers | Got a few minutes with someone you admire? Do your homework and bring one sharp question
 a: meeting someone successful; 15 minutes with an expert; what to ask a mentor; coffee with someone senior; don't waste their time; informational interview questions
@@ -1679,7 +1679,7 @@ r: vg-instrument, vg-r-three-words, vg-m-quiet-voice-soft-palate
 f: How do I change the way I sound? || How do I speak up more?
 pc: voice, background, personality
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Xf-t-racEw4
 
 ## vg-r-compliment-deflectors | vg | warmth | Complimenting someone who always brushes it off? Describe what you saw, then ask a question
 a: they can't take a compliment; friend deflects compliments; brushes off praise; awkward giving praise; colleague says it was nothing; compliment without making them uncomfortable
@@ -1776,3 +1776,39 @@ f: How do I start a conversation with a stranger? || What do I say when I meet s
 pc: impressions, rapport, words
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=70Yrp89XEzY&t=0
+
+## vg-r-bad-news | vg | tough | Have to deliver bad news? Sit down, warn them it's hard, slow your voice, and tell them they're not alone
+a: deliver bad news; tell someone something terrible; break hard news; give a diagnosis; tell family bad news; layoffs; tell a friend something they won't want to hear
+s: Vinh compares two ways a doctor might deliver a cancer diagnosis. One is rushed, flat and blunt, like just another Tuesday. The other starts by asking the person to sit down and saying that what's coming will be hard to hear. Then it gives the news plainly, adds any real hope, and makes a clear promise of support: I'm here, we'll go through this together, you can reach me anytime. The difference is mostly in how it's said: a slower, softer voice, a caring face and an open body. He has seen relatives get hard news delivered coldly, and it hurt. The words matter, but the delivery decides whether people feel cared for.
+d: How to say it: switch gears before you start. Lower your energy, slow down, sit at their level, and leave silence for them to react.
+e: Try saying: "Do you have a moment to sit down with me? What I'm about to share is going to be hard to hear." || Try saying: "I know this is scary. You're not alone, and I'll be with you every step."
+u: Before your next difficult conversation, plan your opening line and the support you can genuinely offer.
+r: vg-tonality, vve-r-toxic-positivity, vg-r-heartfelt-apology
+f: How do I support someone who's upset? || How do I have a difficult conversation?
+pc: care, voice, emotion, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Ci_nVZOIj_0&t=0
+
+## vg-r-context-before-speaking | vg | tough | Tempted to say exactly what you're thinking? Check you have the full story first
+a: should I always say what I think; brutally honest; speak my mind; I said something I regret; jump to conclusions; call someone out; be transparent
+s: Vinh doesn't think being transparent means saying every thought out loud. We all make snap judgements. He gives the example of seeing someone being harsh to another person and instantly thinking 'What a jerk'. Storm over and call them out, and you might learn that the other person had just stolen from their shop. Without the full context, speaking your first thought can hurt people and leave you with words you can't take back. So pause, get curious about what's really going on, and then decide what to say.
+d: How to say it: swap the verdict for a question. Ask what's happening before you say what you think of it.
+e: Try saying: "Hey, is everything OK here? What's going on?" || Try saying, to yourself: "What don't I know yet?"
+u: Next time you feel a sharp judgement, ask one question before you share it.
+r: vg-situation-not-person, vg-r-walls-down, vg-pause
+f: How do I handle disagreement? || How do I stop saying things I regret?
+pc: conflict, baseline, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=VzB5F5sn3_0&t=0
+
+## vg-r-challenge-network | vg | ideas | Surrounded by people who always agree? Keep a few trusted people who'll question your thinking
+a: everyone agrees with me; echo chamber; blind spots; honest feedback from friends; yes men; leader gets no pushback; someone to challenge me
+s: Vinh borrows the idea of a 'challenge network' from Adam Grant's book Think Again. As your influence grows, people tend to stop pushing back, and it's easy to end up surrounded only by supporters. A challenge network is a handful of people you trust, and who feel safe to you, who'll ask 'Have you thought about it this way?' and help you see your blind spots. For Vinh, that includes a close colleague and his wife. Driving without checking your blind spot ends in a crash sooner or later, and so does thinking without anyone to question you.
+d: How to say it: tell those people outright that you want their pushback, and thank them when they give it, so they keep doing it.
+e: Try saying: "I want you to poke holes in this. What am I not seeing?" || Try saying: "Thanks for pushing back. That's exactly why I asked you."
+u: Name two people for your challenge network, and ask one of them to question a plan this week.
+r: vve-r-bridge-circles, vg-m-arena-feedback
+f: How do I get honest feedback? || How do I handle disagreement?
+pc: influence, conflict, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=1mtniSaH2Ns&t=0
