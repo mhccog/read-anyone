@@ -70,7 +70,7 @@ src: Before We Forget How to Connect ch. 19, 27–28 · Conversation, Level 1
 
 ## t-upset | tough | Someone is upset — what do I say?
 q: upset; someone is upset; crying; sad friend; emotional; they are stressed; comfort someone; what to say to someone upset; console
-n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news
+n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news, vve-r-bounce-forward
 b: Lead with presence, not solutions. Vinh says ask yourself "what might they be feeling or needing?", then name it gently as a question. Vanessa's research-backed point is to acknowledge the feeling rather than smooth it over — never "calm down" or "it's not that bad". Ask before fixing: do they want ideas, or just someone to listen? And watch Vinh's listening traps — advice, one-upping, or "that happened to me too" can all wait. Three follow-up questions before anything about you is a good guide.
 say: "That sounds really hard. Do you want ideas, or do you just want me to listen?"
 tip: Drop your volume, slow your pace, and sit with the silence after you ask. Don't rush to fill it.
@@ -90,7 +90,7 @@ src: Conversation, Level 2 · Before We Forget How to Connect ch. 4
 
 ## t-support | tough | How do I support someone going through something hard?
 q: support someone; grief; grieving; hard time; struggling friend; bad news; diagnosis; lost their job; break up; hardship; going through a lot
-n: all-six-needs, vve-fears, vve-believe, vg-undercurrent, vg-traps, vve-r-dream-builder, vve-r-toxic-positivity, vve-r-time-alone, vg-r-bad-news
+n: all-six-needs, vve-fears, vve-believe, vg-undercurrent, vg-traps, vve-r-dream-builder, vve-r-toxic-positivity, vve-r-time-alone, vg-r-bad-news, vve-r-bounce-forward
 b: Acknowledge the weight before anything else. Chase's "hardship" need is a listening prompt here: people going through something often quietly wonder whether anyone sees how hard it's been. So say that you see it, then pause. Vanessa says make it safe to share fears without being judged, and later, if they're facing a scary step, four words help: "I believe in you." Vinh's listening traps matter most now — skip the advice, the comparisons and the silver linings unless they ask. Practical help, offered specifically, beats "let me know if you need anything".
 say: "That's a lot to carry. I'm here — can I bring dinner round on Thursday?"
 tip: Speak slowly and softly, keep the same warm tone through the hard part, and let silence be okay.

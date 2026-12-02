@@ -1,6 +1,6 @@
 ## t-disagree | tough | How do I disagree without a fight?
 q: disagree; disagreement; argue; argument; conflict; push back; different opinion; debate; challenge someone; tell them they are wrong
-n: all-disagree, ch-resonate, vg-situation-not-person, vg-yes-and, ch-golden-bridge, vve-high-stakes, vg-m-avoid-overcorrect, vve-m-charged-talks, vg-m-welcome-disagreement, vg-r-walls-down, vg-r-context-before-speaking, vg-r-challenge-network
+n: all-disagree, ch-resonate, vg-situation-not-person, vg-yes-and, ch-golden-bridge, vve-high-stakes, vg-m-avoid-overcorrect, vve-m-charged-talks, vg-m-welcome-disagreement, vg-r-walls-down, vg-r-context-before-speaking, vg-r-challenge-network, vve-r-growth-not-destiny
 b: Show you understand their view first, then add yours. Chase calls it getting into their river before you steer the boat: say back the best version of their point so they feel heard. Then use Vinh's "Yes, and…" instead of "yes, but…", and aim at the situation, not the person — "this plan", not "you". Vanessa's high-stakes approach is to name the goal you share, which turns it from a fight into a problem to solve together. Finish with Chase's golden bridge: give them a way to change their mind without losing face.
 say: "I can see why you'd go that way — and I'm worried about one thing. We both want this to land, so can I share it?"
 tip: Keep your voice low and steady, slow down on "and", and keep your hands open.
@@ -50,7 +50,7 @@ src:
 
 ## t-ask-for | tough | How do I ask for what I want?
 q: ask for what i want; be assertive; assertive; assertiveness; ask for a raise; ask for help; stand up for myself; request; speak up for myself; negotiate; get a raise; raise; pay rise; salary; promotion
-n: vve-assertive, vve-own-it, ch-plain-speech, ch-composure, vve-vocal-power, vve-franklin, vg-m-pro, vve-r-ask-for-advice
+n: vve-assertive, vve-own-it, ch-plain-speech, ch-composure, vve-vocal-power, vve-franklin, vg-m-pro, vve-r-ask-for-advice, vve-r-armrest
 b: Get clear, give a real reason, then ask plainly and stop. Vanessa's assertive approach starts with curiosity — ask what, who and why so you understand the situation — then claim it: "I need X. Can you do Y?" She also notes the word "because", with a genuine reason, makes requests feel fair. Chase's plain-speech rule: drop "just", "maybe" and "sorry to bother you", say it once, then let the silence work. And asking for advice or help often makes people like you more, not less.
 say: "I'd like to talk about my pay, because I've taken on the team lead role. Can we review it this month?"
 tip: Drop your pitch at the end, keep eye contact, and wait through the silence that follows.
@@ -80,7 +80,7 @@ src:
 
 ## t-difficult | tough | How do I deal with a difficult or annoying person?
 q: difficult person; annoying person; deal with difficult people; toxic person; hard to get along with; irritating; frustrating colleague; pet peeve
-n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns, vg-r-heartfelt-apology, vg-r-get-attention, vg-r-walls-down, vg-r-intense-talker, vve-r-good-gossip, vg-r-bad-news, vve-r-boss-bad-mood
+n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns, vg-r-heartfelt-apology, vg-r-get-attention, vg-r-walls-down, vg-r-intense-talker, vve-r-good-gossip, vg-r-bad-news, vve-r-boss-bad-mood, vve-r-armrest
 b: Get curious about what's driving them, then set limits where needed. Chase's view is that behaviour has reasons — people carry things and wear masks, so they aren't broken; something is driving them. His six needs make good listening prompts: are they after recognition, control, or acknowledgement of how hard it's been? Treat that as a guess, never a label. Vanessa's check: what explanation would you give if you'd done the same thing? If they're worried, name the fear and solve it together. And accept that not everyone will click with you.
 say: "I want this to work for both of us. What matters most to you here?"
 tip: Use a calm, slower voice and a neutral face, and let them finish before you respond.

@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -60,7 +60,7 @@ s: Most people use only about 20% of their pitch range. Vinh's siren technique: 
 u: Try the siren for one minute, then read the same passage normally and hear the difference.
 r: vve-vocal-power, vg-instrument
 f: What does Vanessa say about uptalk? || How do I find my volume?
-src: Before We Forget How to Connect ch. 5 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Zbv7tZEINbo
+src: Before We Forget How to Connect ch. 5 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Zbv7tZEINbo || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU&t=30
 
 ## vg-volume | vg | voice | Volume: calibrate and match
 g: volume zones
@@ -70,7 +70,7 @@ d: With a quiet person, match their volume first so they relax. For a greeting, 
 u: Ask a friend: "Where does my voice sit on a 1–10 scale?"
 r: vg-generosity-energy, vg-match-mirror-lead
 f: What is generosity of energy? || What is Match, Mirror and Lead?
-src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ISo4_285iMg
+src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ISo4_285iMg || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BX-3rH8e5no
 
 ## vg-pause | vg | voice | The pause: replace the filler
 g: pause; filler words; power pause
@@ -229,7 +229,7 @@ s: Vinh's story formula. Spark: start at a peak moment of emotion, action or ins
 u: Ask "So what?" until you find your point, then ask "Why does this matter to them?" for the link.
 r: vg-link, vg-storytelling, vg-boring
 f: What is the Link? || What is relinking?
-src: Before We Forget How to Connect ch. 20
+src: Before We Forget How to Connect ch. 20 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GEt6bmH4GwU
 
 ## vg-link | vg | story | The Link: make the story relevant
 a: link; make it relevant; why should they care
@@ -237,7 +237,7 @@ s: The Link ties your story to this particular listener's life, so it isn't just
 u: End with one sentence that starts "And I think that's true for you too, because…".
 r: vg-spark-point-link, vg-relinking
 f: What is relinking? || What is Spark–Point–Link?
-src: Before We Forget How to Connect ch. 21
+src: Before We Forget How to Connect ch. 21 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GEt6bmH4GwU
 
 ## vg-relinking | vg | story | Relinking and the second arrow
 g: second arrow; relinking; two arrows
@@ -367,7 +367,7 @@ s: Vinh's rapport method. Match and mirror their vocal foundations and body lang
 u: Start near their pace and volume, then lead a notch at a time. Obvious copying backfires.
 r: vve-mirror, vg-calm-pace, vg-what-they-want
 f: What does Vanessa say about mirroring? || What do people want from a conversation?
-src: Vinh's blog https://vinhgiang.com/blog/how-to-build-rapport-with-absolutely-anyone
+src: Vinh's blog https://vinhgiang.com/blog/how-to-build-rapport-with-absolutely-anyone || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BX-3rH8e5no&t=30
 
 ## vg-what-they-want | vg | ideas | What they want from this chat
 a: what do people want; conversation goal; information connection harmony fun; read the room
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -899,7 +899,7 @@ d: Sharing what you did is information your team needs, not showing off.
 u: At your next check-in, name one result and the specific part you played in it.
 r: vg-m-apology-prefix
 f: How do I come across well in work meetings? || How do I talk about myself without bragging?
-src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=ha5qaiwNHTc&t=896
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=ha5qaiwNHTc&t=896 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pbbe1xVbs5I&t=30
 
 ## vg-m-two-beats | vg | listening | Wait two extra beats
 a: conversations stay shallow; people give short answers; how to get people to open up; i jump in too fast; listening better
@@ -1394,7 +1394,7 @@ r: vg-m-energy-to-the-last-word, vve-m-social-battery
 f: Why do I feel drained around people? || How do I seem more confident?
 pc: impressions, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=IFiuAJSAv_w&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=IFiuAJSAv_w&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=UR5U6ksoTOY
 
 ## vg-r-toast-ladder | vg | confidence | Scared of speaking in front of people? Start with a toast at dinner
 a: fear of public speaking; nervous presenting; desensitise; practise speaking in front of people; scared of speeches; nervous in meetings
@@ -1848,3 +1848,39 @@ f: How do I calm nerves before a presentation? || How do I feel more confident?
 pc: stress, emotion, personality
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=_HlWnH4BGxQ&t=0
+
+## vg-r-spotlight | vg | confidence | Scared everyone is judging you when you speak? Remember most people are busy thinking about themselves
+a: worried people are judging me; fear of judgement; everyone is watching me; scared to speak up; self conscious; what will people think
+s: Vinh's point is that almost everyone is stuck in their own head, assuming others are thinking about them, when mostly they aren't. The judgement you brace for is far smaller than you picture, and in a room of people who came to learn or connect, most of them want you to do well. Notice the story you are telling yourself about what they think, and ask whether there's any evidence for it. Then shift your attention outward, onto the person or the point you're making, because focus on them leaves less room for worry about you.
+d: How to say it: speak to one friendly face first, then widen out. Let your attention rest on them, not on yourself.
+e: Try saying (to yourself): "They're not thinking about me nearly as much as I think." || Try saying: "I'd love to share something I've been trying."
+u: Next time you hesitate to speak, ask: what evidence do I have that anyone is judging me right now?
+r: vg-r-neutral-ears, vg-m-excitement-label, vg-r-bank-of-evidence
+f: How do I stop worrying what people think? || How do I feel confident speaking?
+pc: impressions, emotion, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7a71pwnx6I&t=0
+
+## vg-r-serve-the-audience | vg | confidence | Still fretting about how you look and sound as you walk on? Make it about serving them
+a: presentation nerves; worried how I sound; self conscious on stage; about to present; stage fright; give a talk; focus on audience
+s: Vinh's rule is that the work on yourself happens before the talk: rehearsal, story, voice. Once you step up, stop checking how you look and sound, because that inward focus is what makes a presentation stiff. Switch your attention to the people in front of you and the value you came to give them. Ask what they need to leave with, and treat the talk as a way to help them get it. Thinking 'I'm here to serve' tends to calm nerves and warm up your delivery at the same time.
+d: How to say it: before you begin, pick one person and silently decide what you want them to walk away with. Speak to that.
+e: Try saying (to yourself): "This isn't about me. What do they need from me today?" || Try saying: "By the end of this, I want you to be able to…"
+u: Write one line at the top of your notes: what the audience should walk away with.
+r: vg-r-spotlight, vg-m-excitement-label, vg-r-make-it-land
+f: How do I stop being nervous before a presentation? || How do I give a great presentation?
+pc: stress, influence, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=aDxdqbeVqz8&t=0
+
+## vg-r-consistency-beats-intensity | vg | practice | Feel stuck being the way you are? Change a tiny bit, then again: consistency beats intensity
+a: can't change; stuck the way I am; improve my communication; self improvement; motivation; build a habit; give up on goals; get better slowly
+s: Vinh says he once believed he would always be the way he was, and calls that a poisonous mindset. What changed it was seeing growth as many small steps rather than one leap: become a tiny bit more patient or more practised, settle into that new version of yourself, then nudge again. He failed a big running goal by chasing intensity, and learned that consistency wins. A bold first push is fine for getting started and fired up, but after that, steady small actions are what last. The same goes for any communication skill you're building.
+d: How to say it: when you talk about your own growth, describe the small next step, not the giant leap. It sounds honest and keeps you going.
+e: Try saying (to yourself): "I don't need to fix this today. Just one notch better this week." || Try saying: "I'm working on pausing more. Tell me if you notice it."
+u: Pick one speaking habit and one tiny daily action for it, like one recorded minute a day for two weeks.
+r: vg-competence-stages, vg-r-bank-of-evidence
+f: How do I get better at talking to people? || How do I feel more confident?
+pc: personality, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ZXYuWN72Pw8&t=31

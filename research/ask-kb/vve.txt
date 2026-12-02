@@ -217,7 +217,7 @@ s: Have a short, hooky one-liner about your work, and end with a hook back to th
 u: Write one sentence that a ten-year-old would find interesting, then add "How about you?"
 r: vve-pq-exciting, vve-verbal-catch, ch-four-threads
 f: What is Hughes's Four Threads formula? || What is verbal catch?
-src: Conversation, Level 1 "How to Answer 'What Do You Do?'"
+src: Conversation, Level 1 "How to Answer 'What Do You Do?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=245
 
 ## vve-signal-liking | vve | warmth | Signal that you like them
 a: i like you; liking gap; show interest; they dont like me
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=63
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -754,7 +754,7 @@ s: Vanessa's competence cues: confident posture that takes up space, a focused l
 u: Use gestures that show the size, shape or number you're describing.
 r: vve-charisma, vg-power-sphere
 f: What is Vinh's Power Sphere? || How do I stop interruptions?
-src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk
+src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=4
 
 ## vve-interruptions | vve | tough | Stop interruptions nicely: Fish, Bookmark, Anchor Touch, Preview
 g: the Fish; the Bookmark; Anchor Touch; Preview technique
@@ -816,7 +816,7 @@ s: Vary your voice so people stay with you. For important talks, Vanessa suggest
 u: Mark three words to stress and one place to pause in your next talk.
 r: vg-melody, vg-rate, vve-vocal-power
 f: What is Vinh's siren technique? || How does Vinh think about rate?
-src: Cues ch. 8
+src: Cues ch. 8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=184
 
 ## vve-verbal-chameleon | vve | voice | Warm vs competent words (verbal chameleon)
 g: verbal chameleon; warm words; competent words
@@ -885,7 +885,7 @@ d: Ambivalent ties often run on habit, or on someone you're not sure is truly ha
 u: Tonight, write three names in each column, then plan one call to a heck-yes person.
 r: vve-friends, vve-m-one-uppers
 f: How do I make friends as an adult? || What if a friend always one-ups me?
-src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Zu_EBPpGnk8&t=182 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=jzgrI4BX2Rc
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Zu_EBPpGnk8&t=182 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=jzgrI4BX2Rc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DPYmwiK4vhw&t=244
 
 ## vve-m-one-uppers | vve | tough | One-uppers and one-downers
 a: one upper; one upping; friend competes; not happy for me; frenemy; their bad news is always worse; share good news
@@ -1002,7 +1002,7 @@ d: Notice who you hesitate to tell good news to. That hesitation is information.
 u: Think of who you'd tell good news to first, and who you'd avoid. Spend more time with the first.
 r: vve-m-one-uppers, vve-m-relationship-audit
 f: Some of my friendships drain me. What do I do?
-src: The Unplanned Podcast, Mar 2025 https://www.youtube.com/watch?v=a-BhvjQ5r38&t=961 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=AxANkzkTiT4
+src: The Unplanned Podcast, Mar 2025 https://www.youtube.com/watch?v=a-BhvjQ5r38&t=961 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=AxANkzkTiT4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DPYmwiK4vhw
 
 ## vve-m-face-at-rest | vve | body | Check what your face does at rest
 a: resting face; people think I'm angry; people think I'm sad; look bored when listening; neutral face; look unapproachable
@@ -1773,7 +1773,7 @@ d: Adjust to your space and setup; the aim is to be seen clearly and feel natura
 u: Before your next video call, open your camera for ten seconds, step back until your hands show, then wave and look at the dot when it connects.
 r: vg-video, vg-m-camera-distance, vve-m-mute-listening
 f: How do I come across well on video calls?
-src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=qPBpBfTCkjY
+src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=qPBpBfTCkjY || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S713K1pw3yw&t=121
 
 ## vve-m-work-with-boss-traits | vve | tough | Working with a boss: adapt to how they like to work
 a: work better with my boss; boss is different from me; communicate with my manager; send my boss information; boss gets sidetracked; manager is anxious
@@ -2489,3 +2489,87 @@ f: How do I start a conversation with a stranger? || How do I feel less nervous 
 pc: impressions, body, needs
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=PMmnPpjtU7c&t=0
+
+## vve-r-friendly-three | vve | warmth | Dealing with a gate agent, receptionist or anyone in service? Smile, use their name and thank them
+a: gate agent; airport stress; receptionist; customer service; front desk; travel tips; be nice to staff; getting help from staff
+s: Vanessa watches travellers walk up to busy staff, drop their bags and ignore the person in front of them. Her alternative is the friendly three: smile, use their name if it's on a badge, and thank them, ideally for something specific about their hard day. People who deal with frustrated faces all day tend to mirror whatever expression arrives, so a warm opening sets a better tone for both of you. It isn't about extracting perks; it simply makes a stressful exchange more human, and goodwill often follows.
+d: How to say it: catch their eye and smile before you speak, then say their name and the thanks in the same warm breath.
+e: Try saying: "Morning, Helen. Thanks for dealing with this crazy travel day." || Try saying: "I know today's been hectic. I really appreciate your help."
+u: Next time you're served anywhere, try all three: smile, name, thanks.
+r: vve-r-kind-approach, vve-warmth-cues
+f: How do I make a good first impression? || How do I thank someone?
+pc: rapport, face, care
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OGXg4O_S2I8&t=60
+
+## vve-r-armrest | vve | tough | Someone hogging the armrest or your space? Try a light tap and eye contact, then ask for a turn
+a: armrest; seat neighbour; someone in my space; manspreading; plane seat; crowded train; ask someone to move; claim my space
+s: Vanessa's advice for a cramped seat is to avoid a silent shoving match, which usually just gets you pushed back. Start with a light, friendly tap on the arm or knee and look at them, a wordless 'may I'. Most people move without any fuss. If they don't, don't escalate: just ask plainly and pleasantly for a turn. The tone stays friendly throughout, so you get your space without turning a long journey into a standoff.
+d: How to say it: keep a relaxed face and a light, almost playful tone, as if it's an obvious, shared problem.
+e: Try saying: "Mind if I have a turn on the armrest?" || Try saying: "Sorry, could I squeeze my leg in there?"
+u: Next time your space is crowded, try the light tap and a look before you say anything.
+r: vve-r-kind-approach, vve-r-friendly-three
+f: How do I ask for what I want? || How do I handle a difficult person?
+pc: body, eyes, conflict
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OGXg4O_S2I8&t=244
+
+## vve-r-partner-in-joy | vve | ideas | Feeling flat about life? Plan a specific thing to look forward to with a 'partner in joy'
+a: feel unhappy; nothing to look forward to; bored with life; want to be happier; feeling flat; plan fun with friends; dread mornings
+s: In Vanessa's happiness research, the happiest people could name specific things they were excited about, while less happy people gave vague answers like 'relaxing this weekend'. So turn a vague wish into a happiness experiment: finish 'I think doing ___ might be fun' or 'I've always wanted to try ___', then pin it to a day, time and place. Many of the happiest people also had a partner in joy, a friend, partner or relative they try these things with. Much of the lift comes from the anticipation, so having something small booked every week matters more than one big trip.
+d: How to say it: invite them with genuine excitement and a concrete date, not a 'we should sometime'.
+e: Try saying: "I've always wanted to try that Zumba class. Want to come with me Thursday at six?" || Try saying: "Let's put it in the calendar now so it actually happens."
+u: This week, book one small new thing with one person, with a day and time.
+r: vve-m-specific-resolution, vve-m-happy-not-impressive
+f: How do I make friends? || How do I keep in touch with people?
+pc: emotion, rapport, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=cTJTpzst-ks&t=243
+
+## vve-r-gratitude-totem | vve | ideas | Gratitude journals never stick? Pick an everyday object as a gratitude totem that reminds you
+a: gratitude; gratitude journal; be more grateful; positive habit; feel happier; daily reminder; appreciate people
+s: Vanessa found that gratitude reliably lifts mood, but journals and affirmations are easy to forget. Her fix is a gratitude totem: something you meet every day, like a red light on your commute, your morning coffee or a doorway. Every time you see it, think of one thing or one person you're grateful for. Tying the habit to something you already encounter means it happens without willpower, and it often prompts you to thank someone directly.
+d: How to say it: when your totem reminds you of a person, tell them in one plain sentence what you appreciated.
+e: Try saying: "I was just thinking how much your help last week meant to me."
+u: Choose your totem today and use it for a week.
+r: vve-r-partner-in-joy
+f: How do I thank someone? || How do I feel more confident?
+pc: emotion, care
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=cTJTpzst-ks&t=426
+
+## vve-r-growth-not-destiny | vve | deeper | Little annoyances making you doubt a relationship? Separate core values from quirks you can grow past
+a: soulmate; is this the one; red flags; relationship doubts; partner annoys me; deal breaker; compromise; relationship advice; friendship falling out
+s: Vanessa draws on research by Raymond Knee showing two mindsets about relationships. Destiny believers spend their energy assessing whether this is 'the one', so the first bump feels like a sign it's wrong. Growth believers spend it building the relationship, which tends to lead to steadier, longer connections. The shift she suggests is to sort issues into two piles: fundamental values you shouldn't compromise on, and habits or differences you can grow past together. A quirk that once felt cute and now grates is normal, not a red flag. That applies to friendships too.
+d: How to say it: raise a small irritation as a shared thing to work on, in a light, curious tone, not as a verdict on the relationship.
+e: Try saying: "This little thing has started to bug me. Can we figure out a way that works for both of us?" || Try saying (to yourself): "Is this about our values, or just a habit we can work on?"
+u: Write down your three non-negotiable values, then notice which current annoyances are not on that list.
+r: vve-r-attachment-patterns, vve-r-kind-approach
+f: How do I handle a disagreement? || How do I build a deeper connection?
+pc: needs, conflict, care
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xtVHdOPLDTE&t=122
+
+## vve-r-explain-with-hands | vve | presence | Explaining something or giving your pitch? Let your hands show numbers, size, feeling and comparison
+a: hand gestures; what to do with my hands; talk with hands; explain clearly; elevator pitch; presenting; be memorable; pointing
+s: Vanessa says visible, purposeful hands make you easier to follow and more memorable, because gestures underline your words. A few simple ones: show the number whenever you say one; show size, spreading wide for big growth or pinching small for a minor problem; touch near your heart when something matters to you; hold two things in separate hands to compare them, then bring them together to show they've joined; use you, me, we gestures to bring people onto the same page. Avoid jabbing a finger, which reads as aggressive; an open hand works better. Above all, gestures should match your words, not flap randomly.
+d: How to say it: keep your hands visible and let each gesture land on the word it illustrates. Practise one gesture at a time until it feels natural.
+e: Try saying (holding up three fingers): "I help three kinds of people." || Try saying (hand on chest): "This really matters to me."
+u: Pick two gestures, numbers and size, and use them in your next explanation.
+r: vve-power-cues, vve-vocal-variety, vve-r-pitch-panel
+f: What do I do with my hands? || How do I give a great presentation?
+pc: body, clusters, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=66
+
+## vve-r-bounce-forward | vve | deeper | You or someone close went through something hard? Feel it, talk it through, then name what grew
+a: trauma; going through a hard time; after a setback; recover from failure; friend went through something awful; post traumatic growth; adversity; bounce back
+s: Vanessa shares research on post-traumatic growth by Richard Tedeschi and Lawrence Calhoun: many people who go through serious adversity later report some growth, such as closer relationships, more inner strength or a clearer sense of what matters. It doesn't mean the hard thing wasn't painful, or that anyone should simply bounce back. Three things help: don't minimise what happened, and give yourself time to feel it, much like grief; talk it through with someone safe, because bottling it up tends to make things worse; and later, look at which of your strengths got you through. If it's a friend, your role is mostly the second step: be the safe person to tell.
+d: How to say it: with a friend, offer a listening ear rather than a silver lining. Leave the 'growth' reflection for much later, and let them get there themselves.
+e: Try saying: "That sounds really hard. I'm here if you want to talk about it." || Try saying (later on): "What do you think helped you get through it?"
+u: If something hard is weighing on you, choose one safe person and tell them a little of it this week. If it feels overwhelming, a professional can help.
+r: vve-r-toxic-positivity, vve-r-kind-approach
+f: How do I support someone who's struggling? || How do I build a deeper connection?
+pc: emotion, stress, care
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=u2tkEk6MgWA&t=126
