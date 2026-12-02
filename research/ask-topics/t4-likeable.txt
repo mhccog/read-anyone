@@ -20,7 +20,7 @@ src: Cues ch. 1–2 · Fiske et al. 2007 · Before We Forget How to Connect ch. 
 
 ## t-first-impression | likeability | How do I make a good first impression?
 q: first impression; first impressions; good impression; walking in; enter a room; meet new people; impress; when i arrive
-n: vve-triple-threat, vg-posture-doorway, vve-priming, vve-permission-warmth, all-warmth-first, all-assume-liked, vve-m-warm-word, vve-m-face-at-rest, vve-m-greeting-signals, vve-m-happy-not-impressive, vve-m-ask-host-intro, vve-m-repair-first-impression, vve-m-short-visit-trust, vve-m-video-first-impression
+n: vve-triple-threat, vg-posture-doorway, vve-priming, vve-permission-warmth, all-warmth-first, all-assume-liked, vve-m-warm-word, vve-m-face-at-rest, vve-m-greeting-signals, vve-m-happy-not-impressive, vve-m-ask-host-intro, vve-m-repair-first-impression, vve-m-short-visit-trust, vve-m-video-first-impression, vve-r-superior-cues
 b: First impressions happen in seconds, mostly through your body and voice. Vinh's habit is a doorway reset: every time you walk through a door, drop your shoulders, lift your chest and ground yourself. Vanessa's Triple Threat covers the first moments: hands visible, her Launch Stance (shoulders down and back, chin up) and good eye contact. Then open with warmth in your voice — "So good to meet you!" rather than a flat "Nice to meet you" — because people judge warmth before competence. Walk in assuming they'll like you; they usually do.
 say: "Hi — so good to meet you. How do you know everyone here?"
 tip: Breathe out at the door, keep your hands where they can be seen, and smile before your first word.
@@ -50,7 +50,7 @@ src:
 
 ## t-humour | likeability | How do I be funnier?
 q: funny; funnier; humour; humor; jokes; be witty; make people laugh; banter; playful; sense of humour
-n: vg-humour, vve-humour, vg-yes-and, vve-anti-perfect
+n: vg-humour, vve-humour, vg-yes-and, vve-anti-perfect, vg-r-play-cues
 b: You don't need jokes — you need honest little moments, told with timing. Vinh says the easiest humour comes from small, true, self-aware stories, with a pause before the punchline. Vanessa agrees: the gentlest way to be funny is to be your own butt, and shared laughs become glue when you call back an inside joke later. Borrow Vinh's improv habit too — "Yes, and…" builds on what someone says, where "yes, but…" kills the fun. Keep it warm; teasing only works when everyone's in on it.
 say: "Okay, so I confidently walked into the wrong meeting today — and stayed ten minutes."
 tip: Pause for a beat just before the funny bit, and let your face give away that you're enjoying it.

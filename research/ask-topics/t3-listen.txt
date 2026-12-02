@@ -10,7 +10,7 @@ src: Before We Forget How to Connect ch. 24–26, 29
 
 ## t-heard | listening | How do I make someone feel heard?
 q: feel heard; make them feel heard; feel understood; validate; validation; empathy; empathise; show i understand; be supportive
-n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next
+n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener
 b: People feel heard when you show them what you heard, not when you say "I understand". Chase calls making people feel heard and seen the most important people skill there is. Vinh's method: notice a strong word, reflect it back, pause, then gently name the feeling as a question. Labelling a feeling, research suggests, can actually take the edge off it. Chase's verbal mirror — repeating their last few words — does the same thing. Hold off on advice; fixing too early tells them you've stopped listening.
 say: "That sounds exhausting. Did it feel like nobody noticed?"
 tip: Lower your volume, slow down, and let your face show a little of the feeling — then wait.
@@ -20,7 +20,7 @@ src: DOAC 2026 (Chase) https://www.youtube.com/watch?v=9uSXOr-AdAU · Before We 
 
 ## t-talk-too-much | listening | I talk too much
 q: talk too much; i talk too much; monologue; ramble on; dominate conversations; over share; oversharing; dont let others talk; one upping; make it about me
-n: vve-verbal-catch, vg-traps, vg-three-followups, vg-boring, all-follow-ups, vg-m-count-three
+n: vve-verbal-catch, vg-traps, vg-three-followups, vg-boring, all-follow-ups, vg-m-count-three, vg-r-overtalker
 b: Treat conversation like a game of catch. Vanessa's fix is simple: after your bit, toss it back with "How about you?" A good rule of thumb is to check in once you've talked for a minute or so. Vinh adds that the hidden culprit is often one-upping — hearing their story and reaching for a bigger one. When someone shares something with feeling, ask three follow-ups before you say anything about yourself. And when you do tell a story, cut the detours; know your point before you start.
 say: "Anyway — that's enough about me. What about you?"
 tip: Say it with a smile and a slight drop in pace, then genuinely turn your body towards them.
@@ -30,7 +30,7 @@ src: Conversation, Level 2 · Before We Forget How to Connect ch. 25
 
 ## t-body-listen | body | How do I show I'm listening with my body?
 q: triple nod; nodding; nod; head tilt; tilt; show interest body language; look interested; listening face; eyebrow raise; lean in
-n: vve-triple-nod, vve-head-tilt, vve-warmth-cues, ch-display, vve-charisma-cues, vg-expression, vve-mirror
+n: vve-triple-nod, vve-head-tilt, vve-warmth-cues, ch-display, vve-charisma-cues, vg-expression, vve-mirror, vve-r-encouraging-listener
 b: Your face and body can say "keep going" without a word. Vanessa's slow triple nod — three slow nods while they talk — encourages people to say more; fast nods look like "hurry up". Tilt your head slightly when they reach the important part, and turn your whole body towards them with nothing blocking you. Chase says let your face show their story as it happens: brows up at the surprise, a wince at the hard bit. Vinh warns that a blank face reads as "doesn't care", even when you do.
 say: "Mm-hm… and then what happened?"
 tip: Nod slowly — about one nod a second — and keep your face moving with their story.

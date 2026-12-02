@@ -20,7 +20,7 @@ src:
 
 ## t-interrupted | tough | I keep getting interrupted
 q: interrupted; interrupt; interrupting; talked over; cut off; cant get a word in; people talk over me; hold the floor
-n: vg-hard-to-interrupt, vve-interruptions, ch-interruptions, vve-anchor-touch, vg-m-interrupted-kindly, vg-m-get-a-word-in, vg-m-ask-for-the-floor, vg-m-stand-to-pause
+n: vg-hard-to-interrupt, vve-interruptions, ch-interruptions, vve-anchor-touch, vg-m-interrupted-kindly, vg-m-get-a-word-in, vg-m-ask-for-the-floor, vg-m-stand-to-pause, vg-r-overtalker
 b: Make yourself harder to interrupt, then hold your place calmly. Vinh's take: finish your sentences, keep your volume steady, and keep your body still — people interrupt less when you're clearly mid-thought. Vanessa's toolkit helps: preview up front ("I've got three points"), and if someone cuts in, raise a hand slightly, palm out, to bookmark your place. Chase's line is calm and simple: use their name and finish your thought. If you're about to make a longer point, ask for a few minutes up front and promise to hear their input after.
 say: "One sec, James — let me finish this thought, then I'd love your take."
 tip: Keep your pace steady and raise a palm slightly. Speeding up only invites more interruptions.
@@ -30,7 +30,7 @@ src:
 
 ## t-feedback | tough | How do I give feedback?
 q: give feedback; feedback; criticism; criticise; tell someone they did badly; performance conversation; constructive criticism; correct someone
-n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay
+n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay, vve-r-review-questions
 b: Lead with belief, be specific, and aim at the work. Vanessa's approach: start by saying you believe in them, describe exactly what happened, then ask how you can help it not happen again. Research on "wise feedback" found notes framed around high standards and belief in the person were taken up far more. Vinh says keep it about the situation — "this report", not "you". Chase's plain-speech habit matters here: no hedging or burying the point; say it once, kindly and clearly. Expecting the best from people tends to bring it out.
 say: "I'm telling you this because I know you can hit a high bar — the intro needs to be shorter. How can I help?"
 tip: Keep your voice warm and level, say the main point once, then pause for their reply.
@@ -80,7 +80,7 @@ src:
 
 ## t-difficult | tough | How do I deal with a difficult or annoying person?
 q: difficult person; annoying person; deal with difficult people; toxic person; hard to get along with; irritating; frustrating colleague; pet peeve
-n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze
+n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns
 b: Get curious about what's driving them, then set limits where needed. Chase's view is that behaviour has reasons — people carry things and wear masks, so they aren't broken; something is driving them. His six needs make good listening prompts: are they after recognition, control, or acknowledgement of how hard it's been? Treat that as a guess, never a label. Vanessa's check: what explanation would you give if you'd done the same thing? If they're worried, name the fear and solve it together. And accept that not everyone will click with you.
 say: "I want this to work for both of us. What matters most to you here?"
 tip: Use a calm, slower voice and a neutral face, and let them finish before you respond.

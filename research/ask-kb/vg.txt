@@ -143,7 +143,7 @@ s: You can't just delete a habit; you replace it with a better one. Vinh suggest
 u: Pick one habit and one replacement this week — not five.
 r: vg-competence-stages, vg-practical-magic, vg-low-status
 f: Why does it feel fake? || What are low-status habits?
-src: Before We Forget How to Connect ch. 14
+src: Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=-fEdQJUgjzQ
 
 ## vg-competence-stages | vg | practice | Four stages of competence
 g: four stages of competence
@@ -1135,7 +1135,7 @@ s: Vinh says that when you claim a quality like being a risk taker, the intervie
 u: Pick the quality the role needs most and write a four-sentence story that shows it, ending with why it makes you a good fit.
 r: vve-m-trait-stories, vg-story-bank
 f: How do I do well in a job interview? || How do I talk about myself without bragging?
-src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=0siE31sqz0Q&t=91
 
 ## vg-m-list-answer | vg | practice | Buy thinking time by answering in a list
 a: put on the spot; blank when asked a question; need time to think; can't organise my answer; ramble
@@ -1276,7 +1276,7 @@ s: Vinh says increasing volume alone makes you sound fierce, even when you're on
 u: Say a sentence loudly in a flat voice, then again with more melody and a smile, and compare the two recordings.
 r: vg-volume, vg-melody
 f: How do I sound more confident? || My voice is monotone
-src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=uBVk4lHIC6w&t=0
+src: Vinh Giang (YouTube), Oct 2024 https://www.youtube.com/watch?v=uBVk4lHIC6w&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=lRmeuno-kvc
 
 ## vg-m-natural-breaks | vg | groups | Join a senior conversation at a natural break
 a: join a conversation with seniors; don't want to interrupt; break into a group of colleagues; networking with senior colleagues; look rude
@@ -1430,3 +1430,37 @@ f: How do I sound more confident? || How do I improve my voice?
 pc: voice, stress
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=v1qD_sRIDv0&t=0
+
+## vg-r-talk-and-walk | vg | ideas | Good at your job but invisible? Build the skill and the voice
+a: work speaks for itself; overlooked at work; people take credit for my work; good talker but no substance; technical person communication; invisible at work
+s: Vinh describes two traps he fell into. The showman can talk well but hasn't done the work, and people eventually notice. The technician does excellent work but never talks about it, so they become invisible and others take the credit. His answer is to be both. Being fairly good at your craft and fairly good at communicating usually beats being brilliant at only one.
+d: Neither half replaces the other: skill without words goes unseen, and words without skill don't last.
+u: This week, tell one person clearly what you finished and why it mattered.
+r: vg-m-headline-first, vg-m-longer-intro
+f: How do I speak up in meetings? || How do I seem more confident?
+pc: impressions, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bHKXFCycKZw&t=0
+
+## vg-r-when-not-to-tell-a-story | vg | story | When not to tell a story: read the room first
+a: should I tell a story; too many stories; insensitive stories; when to tell a story; read the room; story at the wrong time
+s: Vinh does a quick check before telling a story. Is it relevant to these people, and could it hurt someone here? His example is friends telling story after story about their children in front of someone struggling to have a baby. Is it right for their culture? Is there time? In a six-minute slot he'd skip the story; with fifteen minutes or more he'd spend a minute or two on one. And is the mood relaxed or tense? If people are tense, he gets straight to the point.
+d: Look at body language for the mood: people leaning back and laughing is a good time for a story; tight, upright and quiet usually isn't.
+u: Before your next story, ask yourself: is this relevant to them, and could it hurt anyone here?
+r: vg-storytelling, vve-m-maybe-a-point, vg-link
+f: How do I tell a good story? || How do I read people and body language?
+pc: emotion, posture, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=vtuhcT7RA4Y&t=0
+
+## vg-r-overtalker | vg | tough | A friend who talks over you and brushes you off? Acknowledge, ask for space, then thank them
+a: friend talks too much; dismissive friend; never lets me speak; conversation hog; talks over me; doesn't listen to me
+s: Vinh's three steps. First, acknowledge them: people often talk a lot because they don't feel heard, so name what you hear and how they seem to feel. Second, set a clear boundary: say you understand their point and would like to share yours, then do. Third, when they give you room, thank them for it, so the good behaviour gets noticed.
+d: How to say it: kindly and plainly. Vinh adds that if nobody has ever told them, it may be that nobody cared enough to; saying it with care can help the friendship.
+e: Try saying: "I can hear how much this bothers you." || Try saying: "I see where you're coming from. I'd like to share my view too." || Try saying: "Thanks for giving me space to say that. It means a lot."
+u: Next time a friend runs over you, try step two once, kindly.
+r: vve-interruptions, vg-m-get-a-word-in, vve-r-hurtful-patterns
+f: I keep getting interrupted || How do I deal with a difficult person?
+pc: conflict, needs, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=zatYSmr_Z6U&t=0

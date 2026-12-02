@@ -1101,7 +1101,7 @@ d: She openly admits the photo she used for the story was AI-generated. The stor
 u: Tell one person this week how their work connects to the bigger goal.
 r: vve-pygmalion, vve-appreciation
 f: How do I thank someone properly? || How do I come across well in work meetings?
-src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=un55rH7aYXc&t=14
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=un55rH7aYXc&t=14 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9rsdoCWeIUE
 
 ## vve-m-just-hey | vve | openers | The simplest opener: "Hey"
 a: approach someone I like; pickup line; talk to someone attractive; approach at the gym; flirting opener; dating opener
@@ -1137,7 +1137,7 @@ d: The speaker's eye goes to whoever looks most engaged on the grid, so they'll 
 u: In your next video call, give the speaker one clear eyebrow raise when they make a good point.
 r: vve-triple-nod, vve-head-tilt, vg-video
 f: How do I come across well on video calls? || How do I show I'm listening with my body?
-src: Vanessa Van Edwards (YouTube), May 2025 https://www.youtube.com/watch?v=Gf6p_TemxME&t=36
+src: Vanessa Van Edwards (YouTube), May 2025 https://www.youtube.com/watch?v=Gf6p_TemxME&t=36 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=qPBpBfTCkjY&t=50
 
 ## vve-m-interested-wins | vve | warmth | Be interested to be interesting
 a: impress people; be interesting; feel boring; trying too hard; make a good impression; clever person in the room
@@ -1773,7 +1773,7 @@ d: Adjust to your space and setup; the aim is to be seen clearly and feel natura
 u: Before your next video call, open your camera for ten seconds, step back until your hands show, then wave and look at the dot when it connects.
 r: vg-video, vg-m-camera-distance, vve-m-mute-listening
 f: How do I come across well on video calls?
-src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60
+src: Vanessa Van Edwards (YouTube), Dec 2020 https://www.youtube.com/watch?v=lMet-LWMp-0&t=60 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=qPBpBfTCkjY
 
 ## vve-m-work-with-boss-traits | vve | tough | Working with a boss: adapt to how they like to work
 a: work better with my boss; boss is different from me; communicate with my manager; send my boss information; boss gets sidetracked; manager is anxious
@@ -1809,7 +1809,7 @@ d: Keep it optional and light. Let people pass on a question without any fuss.
 u: Before your next meeting, pick one question or game from this list and tell the group the format in advance.
 r: vve-m-first-question-good, vve-friends
 f: How do I make friends? || How do I start a conversation?
-src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61
+src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9IqbMERRIME
 
 ## vve-m-phone-hello-mood | vve | voice | On the phone, your mood is in your hello
 a: sound good on the phone; phone interview; call a client; sound friendly on calls; nervous at the start of a call; answer the phone well
@@ -1845,7 +1845,7 @@ st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BCgRudlYOtA&t=0
 
 ## vve-r-encouraging-listener | vve | listening | Show someone you're really listening: an open face, raised brows and small sounds
-a: look interested; listening face; people say I look bored; resting face while listening; encourage someone to open up; show I care while they talk
+a: look like I am listening; look like I'm listening; show I'm listening; look interested; listening face; people say I look bored; resting face while listening; encourage someone to open up; show I care while they talk
 s: Vanessa points out that many of us listen with a 'down face': still, tired-looking features that discourage the speaker. An 'up face' does the opposite: brows lifted, eyes open, mouth relaxed upward. A quick eyebrow raise says 'tell me more' without words. Small sounds like 'mm', 'oh' and 'wow' let people hear that you're with them. When someone opens up, give them steady eye contact so they know they have your full attention.
 d: How to say it: keep it real. These cues work because they show interest you actually feel; if you're not interested, ask a better question instead of faking the face.
 u: In your next conversation, notice your face while you listen and lift your brows when something interests you.
@@ -1854,3 +1854,38 @@ f: How do I look friendlier? || How do I be a better listener?
 pc: face, eyes, voice
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc&t=40
+
+## vve-r-superior-cues | vve | body | Four habits that make you look superior without meaning to
+a: look arrogant; come across condescending; people think I'm judging them; smirk; look down on people; snobby body language; seem superior
+s: Vanessa flags four cues that read as looking down on someone. A one-sided smirk, which is widely read as scorn. Tilting your head back so you look down your nose. Lowering your head to peer over your glasses, which feels like being scrutinised by a teacher. And patting someone on the head, which feels belittling even when it's meant kindly.
+d: How to say it: these often happen by accident, so check yourself on video or in your photos. If someone does them to you, it isn't proof of contempt; it's a reason to notice how the rest of the talk feels.
+u: Look at your profile picture and recent video calls for a one-sided smirk or a tilted-back head.
+r: vve-danger-cues, vve-decoder, vve-m-face-at-rest
+f: Why do people think I'm unfriendly? || What are warmth cues?
+pc: face, posture, impressions
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=X0l_fk6ongk&t=0
+
+## vve-r-be-approachable | vve | openers | Nobody comes up to talk to you? Make yourself easy to approach
+a: nobody approaches me; never approached at parties; look approachable; networking event alone; dating no one talks to me; seem unapproachable
+s: Vanessa's approachability habits work at parties, networking events and on dates. Keep your torso open and turned to the room, with nothing clutched in front of your chest. Point your feet outwards a little rather than tightly together. Don't stand at the entrance, by the food or by the toilets; stand where people walk away from the bar with a drink, ready to mingle. Wear something people can ask about. Greet new people with the warmth you'd give an old friend, and smile when you genuinely feel it.
+d: How to say it: skip the stock questions and ask about something good in their week, the way you would with a friend.
+e: Try saying: "So good to meet you. What's been the highlight of your week so far?"
+u: At your next event, stand near where people leave the bar, arms uncrossed, and wear one thing people might ask about.
+r: vve-charisma-cues, vve-m-greeting-signals, vve-break-script
+f: How do I start a conversation? || How do I look friendlier?
+pc: posture, appearance, impressions
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ggibBdWkGro&t=0
+
+## vve-r-first-line-and-slides | vve | confidence | Presenting? Don't waste your first line, and look at people, not slides
+a: presentation mistakes; start a presentation; nervous at the start of a talk; apologise before presenting; talking to my slides; presenting in a meeting
+s: Vanessa sees two common presenting mistakes. The first is throwing away your opening: apologising, saying you're nervous or not a good speaker, or starting with 'Can everyone hear me?' That primes the room to feel anxious too. Open with your big idea or a clear introduction instead. The second is talking to your slides. Glance at them, gesture to them, but give most of your eye contact to the people.
+d: How to say it: say your name and your main idea as statements, with your voice going down at the end, not up as if asking.
+e: Try saying: "Good morning. I'm Sam, and today I want to show you how we can halve our waiting times."
+u: Write the first sentence of your next presentation, and cut any apology from it.
+r: vve-m-name-statement, vg-m-ask-for-the-floor, vve-m-five-minute-vocal-warmup
+f: How do I speak in front of a group? || How do I sound more confident?
+pc: eyes, voice, impressions
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oFBZPieX8Q4&t=0
