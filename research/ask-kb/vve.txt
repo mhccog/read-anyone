@@ -34,7 +34,7 @@ s: Vanessa's swap for "What do you do?" It lets people talk about work or anythi
 u: Ask it lightly, then follow whatever lights them up, even if it isn't work.
 r: vve-power-questions, vve-treasure, vve-logline
 f: How do I answer "What do you do?" myself? || What is the treasure hunt?
-src: Conversation, Level 1 power question 1 || Read Anyone handbook §5.1
+src: Conversation, Level 1 power question 1 || Read Anyone handbook §5.1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6K9LhzyLUfY
 
 ## vve-pq-plans | vve | openers | "Have any fun plans coming up?"
 a: fun plans; weekend plans; future question
@@ -200,7 +200,7 @@ s: When you run dry, use what's around you: the setting, the host, the event. "H
 u: Scan the room for one shared thing before you start.
 r: vve-treasure, all-awkward-silence
 f: What do I do in an awkward silence? || What is Hughes's FORK?
-src: Conversation, Level 1 "Never Run Out of Things to Say"
+src: Conversation, Level 1 "Never Run Out of Things to Say" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM
 
 ## vve-how-are-you | vve | smalltalk | Answering "How are you?"
 a: how are you; answer how are you; good thanks
@@ -538,7 +538,7 @@ d: The "60–70% eye contact" figure she uses is best treated as a rule of thumb
 u: Before you walk in, check: hands out of pockets, shoulders down, chin up.
 r: vve-charisma-cues, vg-posture-doorway
 f: What is Vinh's doorway reset? || What are charisma cues?
-src: Captivate ch. 2
+src: Captivate ch. 2 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=GWQRFMlvAVc
 
 ## vve-sparkers | vve | openers | Conversation sparkers and hot buttons
 g: conversation sparkers; sparkers; hot buttons
@@ -557,7 +557,7 @@ d: She calls it a fun way to gamify names and suggests teaching it to friends so
 u: Say the name back once, clearly, in the first sentence.
 r: ch-names-stories, ch-use-names
 f: What if I forget a name? || What does Hughes say about names?
-src: Captivate ch. 3 (pp. 68–69)
+src: Captivate ch. 3 (pp. 68–69) || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xPi6TD1BzWs
 
 ## vve-highlighter | vve | groups | The Highlighter (raving introductions)
 g: Highlighter
@@ -584,7 +584,7 @@ s: Look for three things in common in the first three minutes, ask "why?" in dif
 u: When you hit a "me too", ask "What got you into it?"
 r: vve-same-here, vve-teach-me, vg-threads
 f: What if we have nothing in common? || What are Vinh's conversational threads?
-src: Captivate ch. 5
+src: Captivate ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE
 
 ## vve-teach-me | vve | smalltalk | "Teach me?"
 a: teach me; nothing in common; no common ground; dont know anything about it
@@ -789,7 +789,7 @@ s: Vanessa's vocal power basics: speak at your natural low pitch, end statements
 u: Record yourself and check the last word of each sentence goes down.
 r: vg-melody, vg-pause, vve-vocal-variety
 f: How does Vinh use pauses? || What is vocal variety?
-src: Cues ch. 7
+src: Cues ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zp4n9Gxh7MY
 
 ## vve-permission-warmth | vve | openers | Permission warmth (the vocal hug)
 g: permission warmth; vocal hug
@@ -1630,7 +1630,7 @@ s: Vanessa says the brain needs something to stand out, and networking is crowde
 u: Choose one small, friendly detail to add to how you introduce yourself or follow up, and try it once this month.
 r: vg-m-longer-intro, vve-logline
 f: How do I network without feeling fake? || How do I be more interesting?
-src: Vanessa Van Edwards (YouTube), Jun 2026 https://www.youtube.com/watch?v=wox3SkWTRYc&t=4
+src: Vanessa Van Edwards (YouTube), Jun 2026 https://www.youtube.com/watch?v=wox3SkWTRYc&t=4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM
 
 ## vve-m-intent-not-trick | vve | warmth | The line between charisma and manipulation is your intention
 a: is it manipulative to change my body language; fake it till you make it; am I being fake; authenticity worry; practising charisma cues
@@ -1755,7 +1755,7 @@ d: This takes a bit of privacy. A short version in the bathroom or the car is en
 u: Before your next meeting where you'll speak, do belly breaths, a few hums and some tongue trills in private.
 r: vg-m-breath-support, vg-m-breath-then-speak
 f: How do I sound more confident? || How do I speak in front of a group?
-src: Vanessa Van Edwards (YouTube), Jan 2019 https://www.youtube.com/watch?v=7eDcHZZn7hU&t=133
+src: Vanessa Van Edwards (YouTube), Jan 2019 https://www.youtube.com/watch?v=7eDcHZZn7hU&t=133 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zp4n9Gxh7MY
 
 ## vve-m-seven-steps-stage-fright | vve | confidence | Stage fright: pick one aim, a far-off focal point and a process cue
 a: stage fright; nervous before presenting; performance anxiety; interview nerves; shaky before a big meeting; calm before an audition
@@ -1791,7 +1791,7 @@ d: Move to serve the message. Pacing around because you're nervous distracts, so
 u: In your next rehearsal, mark three spots on the floor for the start, middle and end of your talk, and walk between them.
 r: vg-presence, vve-m-five-minute-vocal-warmup
 f: How do I speak in front of a group?
-src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32
+src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DnejL720AVk
 
 ## vve-m-prepare-dreaded-question | vve | confidence | Get ready for the question you dread, in advance
 a: question I hate answering; awkward question at parties; social anxiety; what do I say when asked about; dread small talk questions; introvert prep
@@ -2092,7 +2092,7 @@ r: vve-m-meeting-icebreakers, vve-m-team-questions, vve-interruptions
 f: How do I warm up a meeting? || How do I stop interruptions nicely?
 pc: influence, rapport
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=d7rE7r20-g4&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=d7rE7r20-g4&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=5n4josMijng
 
 ## vve-r-one-word-story | vve | practice | Freeze because you want the perfect thing to say? Practise the one-word story game
 a: afraid of saying the wrong thing; overthink what to say; perfectionism in conversation; improv game; fear of mistakes; loosen up socially; team warm-up game
@@ -2105,3 +2105,123 @@ f: How do I stop overthinking in conversations? || How do I warm up a meeting?
 pc: stress, words
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=XqK2t3qHGrw&t=0
+
+## vve-r-practise-observing | vve | practice | Want to read people better? Practise watching one cue at a time, and never read guilt from one sign
+a: get better at reading people; practise body language; how to read faces; spot a liar; read micro expressions; people watching; is there a sign of guilt
+s: Dr David Matsumoto, an emotion and nonverbal researcher and a guest on Vanessa's show, says reading people is mostly a watching skill, and most of us look without really observing. His advice is to practise on ordinary moments: people at a station, or the news. Pick one thing to track at a time, such as nods, genuine smiles or one facial expression, and simply notice when it shows up. Both he and Vanessa warn that there's no single sign of guilt or lying. People feel and show different emotions when they've done wrong, so one cue on its own tells you very little. Look at several channels together and the context.
+d: How to say it: treat a cue as a reason to get curious, not a verdict. If something seems off, ask an open question rather than accusing.
+e: Try saying, to yourself: "Today I'm only watching for real smiles." || Try saying: "You went quiet there. What's on your mind?"
+u: Spend ten minutes this week watching one cue, like genuine smiles, in a meeting or on the news.
+r: vve-decoder, vve-m-ingroup-reading, vve-r-read-the-eyes
+f: How can I tell if someone is lying? || How do I read people?
+pc: baseline, clusters, face, deception, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=VG4VOF6XpBQ&t=0
+
+## vve-r-first-date-seconds | vve | warmth | Nervous about the first minute of a date? Keep the greeting simple, lean in, and give them a chance
+a: first date nerves; blind date tips; what to say when you meet a date; body language on a date; show I'm interested; first impression on a date
+s: Vanessa's lab coded dozens of blind dates. The greetings that went best were plain ones like 'Hey, how are you?', and the more unusual the opener, the worse the date tended to go. So don't overwhelm someone in the first few seconds. Interest showed up in the body: leaning in early, tilting the head and warm, open reactions, and a real smile when you're glad to be there. Gut guesses about how a date would go were barely better than chance, and a good start didn't guarantee a good ending. So a shaky first minute isn't the whole story. Give them a chance.
+d: How to say it: say a simple hello warmly, then let your body do the work. Lean toward them while they talk.
+e: Try saying: "Hey, how are you? It's really nice to meet you." || Try saying: "I'm glad we finally did this."
+u: On your next first meeting, keep the hello simple and notice when you lean in.
+r: vve-m-date-levels, vve-charisma-cues
+f: What should I say on a first date? || How do I make a good first impression?
+pc: impressions, body, rapport
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=x874qn33m-U&t=0
+
+## vve-r-conference-plan | vve | groups | Going to a conference? Offer rather than ask, connect before you go, and plan around your energy
+a: conference tips; networking at an event; trade show; industry conference; get the most out of a conference; meet people at a conference; I hate networking events
+s: Vanessa's conference plan starts before you arrive. Check your badge is spelled right, and add a conversation starter if you can. Tailor a short intro to the people who'll be there. A week ahead, reach out to a few speakers or attendees you'd like to meet, and chat to people on the way there. At the event, go in thinking about what you can offer, not what you want to get. Open with something you're both looking at or doing, like the coffee queue or the session you just left. These openings come with a natural exit: wish them well for their talk or safe travels. And know your limits: if late nights drain you, skip some and show up fresh in the morning.
+d: How to say it: open with the shared moment, not your job title. Ask what brought them here, and listen for a way you could help.
+e: Try saying: "Was that your first session today? What did you make of it?" || Try saying: "What brought you to this one?" || Try saying: "Great to meet you. Safe travels home."
+u: Before your next event, message one person you'd like to meet and plan one thing you could offer.
+r: vve-context-cues, vve-m-red-apple, vve-r-network-online
+f: How do I network? || How do I start a conversation with a stranger?
+pc: impressions, rapport, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM&t=0
+
+## vve-r-warm-up-ritual | vve | confidence | Big meeting, pitch or interview coming up? Build a short warm-up ritual to get excited, not anxious
+a: psych myself up; pre-meeting routine; get in the zone; nervous before an interview; warm up before a pitch; before a big presentation; pump myself up
+s: Athletes warm up before every game, and Vanessa thinks we should warm up before big meetings too. The aim is to feel excited and energised without tipping into anxiety. Her ideas: keep a picture or reminder of the feeling you want, like pride. Cut out what sets your nerves off, for example by getting ready somewhere quieter, wearing headphones, or bringing a friend to chat to. A glance at a friendly rival can give you an extra push. And spend a few minutes remembering a time you felt powerful and did well. In one study, people who wrote about a time they felt powerful before a mock interview were calmer and were rated better.
+d: How to say it: run the same short ritual each time, so your body learns that it means go time.
+e: Try saying, to yourself: "Remember the day that went really well. I'm walking in like that."
+u: Before your next big conversation, take three minutes to write about a time you felt powerful.
+r: vve-m-nervous-laugh-rule, vve-m-five-minute-vocal-warmup, vg-r-bank-of-evidence
+f: How do I calm nerves before a presentation? || How do I feel more confident?
+pc: stress, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xEZJ8Jxfe-c&t=0
+
+## vve-r-room-layout | vve | groups | Setting up a meeting or event? If you want people to talk, seat them so they can see each other
+a: how to arrange chairs; seating for a meeting; room setup for a workshop; nobody talks at my event; awkward event; table layout; host a gathering
+s: Vanessa says room layout shapes behaviour more than we admit. Rows facing the front, like a theatre or classroom, keep everyone focused on one speaker, but people barely talk to each other. When people face each other, around a hollow square, a boardroom table or round tables, conversation flows, though there's no single focal point. Her favourite for teaching is cabaret: round tables with one side left open, so everyone can see the front and still turn to each other for group work. For mingling, standing cocktail tables keep people moving. So decide first whether you want people listening or talking, then set the room to match.
+d: How to say it: if a meeting feels flat, change the chairs before you change the agenda. Bring people round one table so they face each other.
+e: Try saying: "Let's pull the chairs into a circle for this bit." || Try saying: "Turn to the person next to you and share one idea."
+u: For your next meeting or get-together, set the seats so most people can see each other's faces.
+r: vve-r-better-meetings, vve-m-short-visit-trust
+f: How do I run a better meeting? || How do I get people talking in a group?
+pc: body, rapport, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wLkYOVY2dEY&t=0
+
+## vve-r-where-to-sit | vve | body | Meeting or interview? Pick an upright chair, sit close or at a corner, and keep nothing in front of you
+a: where to sit in a meeting; which chair to choose; interview seating; sit across or beside; office layout for visitors; body language when sitting
+s: Vanessa says where you sit is a cue most people forget to plan. Skip the low sofa, because you sink back, it's hard to take notes, and you end up lower than everyone else. An upright chair helps you sit up and pay attention. A swivel chair with armrests is her favourite: you naturally open up, and you can turn to face whoever is speaking. Sitting closer tends to make people feel more connected, and sitting at a corner or on the same side works well for looking at something together. If people come to your office, give everyone chairs of the same height, and clear away cushions or laptops people might hide behind.
+d: How to say it: turn your chair, and your whole body, towards whoever is speaking. It's a quiet sign of respect.
+e: Try saying: "Shall we sit on the same side so we can both see this?" || Try saying: "Grab any chair. They're all the same."
+u: At your next meeting, choose your seat on purpose and turn to face each speaker.
+r: vve-r-room-layout, vve-charisma-cues, vve-r-better-meetings
+f: What body language should I use in an interview? || How do I come across as confident?
+pc: body, posture, rapport, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=qPs7O5MxfQY&t=0
+
+## vve-r-stop-hiding | vve | deeper | Hiding part of yourself so people will like you? Check who feels safe, then open up to them slowly
+a: afraid people won't like the real me; hiding who I am; can't be myself; nobody really knows me; scared to open up; be authentic with friends; fear of rejection
+s: Vanessa shares the 'relational paradox', an idea from the psychiatrist Jean Baker Miller. We want close relationships, so we hide the parts of ourselves we fear won't be accepted. But then people can't really know us, and even when they like us, we worry they don't like the real us. Her way out starts by asking which people make you hide. Ask yourself: do I trust them with my feelings? Do they respect me? Can I disagree safely? Do I feel I belong and come away with more energy? With people who pass, open up slowly. Spend one-on-one time together, tell them you'd like to be closer, and share something new you've been learning about yourself. If they respond with interest, you can share more.
+d: How to say it: start small and private. Telling someone you want to be closer is a compliment, and it makes them more open too.
+e: Try saying: "I'd really like us to be closer. Can I share something I've been thinking about?" || Try saying: "I've been learning a lot about myself lately."
+u: Pick one person who feels safe and share one small thing you'd normally keep back.
+r: vg-vulnerability, vve-m-say-it-is-uncomfortable
+f: How do I get closer to someone? || How do I make real friends?
+pc: needs, care, rapport, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=iH3jGNP7yH0&t=0
+
+## vve-r-vocal-fry | vve | voice | Voice going creaky at the end of sentences? Take more breath, use shorter sentences, and lift your pitch a little
+a: vocal fry; creaky voice; raspy voice; my voice crackles; sound anxious when I talk; voice trails off; run out of breath when speaking
+s: Vanessa explains that vocal fry, the creaky, sizzling sound at the edge of the voice, happens when not enough breath reaches your vocal cords. It sounds like anxiety, because nerves make us breathe shallowly and tense up, so listeners can take you less seriously even when you feel fine. Her fixes: take a fuller breath before you speak. Support the ends of your sentences, since that's where people run out of air, by using shorter sentences or pausing to breathe. And move your pitch up from the bottom of your range towards the middle, where fry is less likely. If a colleague's voice keeps fading, a kind nudge is to ask them to speak up, which often makes them breathe in.
+d: How to say it: breathe in at the pause, not halfway through the last word. Keep your volume up to the very end of the sentence.
+e: Try saying, after a deep breath: "Hello, how are you?" || Try saying, to a colleague: "That's a great point. Could you say it a bit louder?"
+u: Record yourself reading a long paragraph, then reread it in shorter sentences with a breath at each pause.
+r: vve-vocal-power, vve-m-five-minute-vocal-warmup, vg-r-shaky-voice
+f: How do I sound more confident? || How do I improve my voice?
+pc: voice, stress, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s&t=0
+
+## vve-r-intro-invites-how | vve | openers | Asked 'What do you do?' Give a clear answer that makes them want to ask 'How do you do that?'
+a: how to answer what do you do; elevator pitch; introduce myself at networking; my job sounds boring; describe my work; pitch myself in an interview
+s: Vanessa prefers a value proposition to a standard elevator pitch. An elevator pitch tends to end the exchange, but a good answer is clear about what you do and who it helps, and adds a little hook of curiosity that invites a question. 'I coordinate corporate events' gets a nod. 'Meeting planners hire me to make them look like superstars' gets 'Really, how do you do that?' The best follow-ups are how and why questions, because they let you tell a fuller story and open a real conversation. It takes some courage and some trial and error to find your version.
+d: How to say it: say it plainly, then stop and let them ask. Have a short answer ready for 'How?'
+e: Try saying: "I help small teams stop drowning in email." || Try saying: "We're working on the three biggest problems in cybersecurity right now."
+u: Rewrite your 'What do you do?' answer so it invites a 'How?', and try it on one person this week.
+r: vve-m-red-apple, vve-context-cues
+f: How do I introduce myself? || How do I network?
+pc: impressions, words, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=R6I0D1proHw&t=0
+
+## vve-r-attachment-patterns | vve | deeper | Keep repeating the same relationship pattern? Notice whether you cling or pull away, and build a steadier base
+a: attachment style; I keep dating the same type; clingy in relationships; I pull away when people get close; anxious in relationships; avoidant partner; insecure attachment
+s: Vanessa outlines attachment theory: the ways we connect with partners, family and friends tend to repeat. Some people worry a lot and need reassurance, some keep their distance and pull away when things get hard, some swing between the two, and many feel fairly secure and find it easy to ask for comfort. Your style isn't fixed. The first step is honest awareness: under stress, do you smother or withdraw? Then treat the relationship as a secure base. Talk openly with your partner about your patterns, steer clear of on-off rollercoaster relationships, and keep believing you can both grow. Vanessa says she was once avoidant and became more secure with a steady partner.
+d: How to say it: talk about your own pattern, not theirs. Use it to explain what you need, not as a label to pin on someone.
+e: Try saying: "When I go quiet, it's usually me needing space, not me pulling away from you." || Try saying: "I get anxious when I don't hear from you. A quick text helps."
+u: Think about the last time you felt insecure with someone close. Did you pull away or hold on tighter?
+r: vve-r-couple-questions, vve-m-date-levels
+f: How do I get closer to someone? || How do I fix my relationship?
+pc: personality, needs, care, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hfYbbatvHzA&t=0

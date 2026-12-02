@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -70,7 +70,7 @@ d: With a quiet person, match their volume first so they relax. For a greeting, 
 u: Ask a friend: "Where does my voice sit on a 1–10 scale?"
 r: vg-generosity-energy, vg-match-mirror-lead
 f: What is generosity of energy? || What is Match, Mirror and Lead?
-src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I
+src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I
 
 ## vg-pause | vg | voice | The pause: replace the filler
 g: pause; filler words; power pause
@@ -81,7 +81,7 @@ u: Next time you're asked a question, pause for one breath before answering.
 e: "Here is what I think. / We should wait a week." (pause at the slash, where an "um" would have gone)
 r: vve-vocal-power, vg-rate, vg-presence
 f: What is Vinh's home base speed? || What does Vanessa say about vocal power?
-src: Before We Forget How to Connect ch. 7
+src: Before We Forget How to Connect ch. 7 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Nj0ocruWGwk
 
 ## vg-presence | vg | body | Presence: stillness
 g: stillness; presence
@@ -117,7 +117,7 @@ s: A blank face reads as "doesn't care". Vinh says let your face show what you f
 u: Watch a muted recording of yourself — does your face match your words?
 r: vg-tonality, vve-danger-cues
 f: How does your face change your tone? || What are danger-zone cues?
-src: Before We Forget How to Connect ch. 11
+src: Before We Forget How to Connect ch. 11 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA
 
 ## vg-movement | vg | body | Move with purpose
 g: three-zone story
@@ -126,7 +126,7 @@ s: Only move to mark a new point; otherwise stay still. Vinh's "three-zone story
 u: Stand still while you make a point, then move as you change topics.
 r: vg-presence, vg-power-sphere
 f: What is the Power Sphere? || How do I make eye contact in a group?
-src: Before We Forget How to Connect ch. 12
+src: Before We Forget How to Connect ch. 12 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_-ylQNXRFYA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CcEX18DUGqc
 
 ## vg-eye-contact | vg | body | Eye contact: triangle and one thought, one person
 g: triangle technique; one thought one person
@@ -265,7 +265,7 @@ s: Every answer offers threads — a detail, a flash of emotion, a shift in tone
 u: Pick the thread with the most feeling in it and ask about that.
 r: vg-vocal-radar, vve-thread-theory, ch-four-threads
 f: What is the vocal radar? || What is Hughes's Four Threads?
-src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0
+src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE
 
 ## vg-listening | vg | listening | Listening: the bigger half
 a: listening; be a better listener; how to listen; listen better; active listening
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -949,7 +949,7 @@ s: Vinh's look, feel and sound framework. Almost everyone says they want to feel
 u: Before your next nervous moment, fix two things you can control: stand tall and slow your first sentence.
 r: vg-m-be-engaged, vg-m-apology-prefix
 f: How do I sound more confident? || How do I stop being nervous?
-src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ebkSxOSaQ4o&t=209
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ebkSxOSaQ4o&t=209 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=HY-8UuTYWl8
 
 ## vg-m-random-word | vg | practice | The random word drill
 a: mind goes blank; can't think on my feet; speak on the spot; impromptu speaking; turn thoughts into words; practice exercise
@@ -1032,7 +1032,7 @@ d: That isn't a licence to ignore all criticism. Seek out sharp feedback from pe
 u: Name the two or three people whose feedback on your work you most trust, and ask one of them for it this week.
 r: vg-m-welcome-disagreement
 f: I overthink conversations afterwards || How do I deal with a difficult person?
-src: Vinh Giang (YouTube), Feb 2025 https://www.youtube.com/watch?v=t_ftefQQCWM&t=38 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RlyM-0eLJQQ
+src: Vinh Giang (YouTube), Feb 2025 https://www.youtube.com/watch?v=t_ftefQQCWM&t=38 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RlyM-0eLJQQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=XNVQb39deQE
 
 ## vg-m-welcome-disagreement | vg | tough | Thank people for disagreeing with you
 a: surrounded by yes people; echo chamber; people disagree with me; take criticism well; open minded; team pushback
@@ -1217,7 +1217,7 @@ s: Vinh says interrupters often aren't being rude; they want to feel useful by a
 u: Before your next point, say: 'Do you mind if I take five minutes to share this, and then I'd love your thoughts?'
 r: vg-hard-to-interrupt, vg-m-interrupted-kindly
 f: I keep getting interrupted || How do I come across well in work meetings?
-src: Vinh Giang (YouTube), Jan 2024 https://www.youtube.com/watch?v=9hk9-zWkheM&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_nZUL4bzlZE
+src: Vinh Giang (YouTube), Jan 2024 https://www.youtube.com/watch?v=9hk9-zWkheM&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_nZUL4bzlZE || Vinh Giang (YouTube) https://www.youtube.com/watch?v=23aRD22xFh8
 
 ## vg-m-stand-to-pause | vg | groups | In a meeting, stand up to make your point
 a: interrupted in meetings; hard to be heard on a team call; no presence in meetings; nobody listens when I speak; pausing gets me cut off
@@ -1326,7 +1326,7 @@ d: He isn't saying to be loud all the time, only to have the full range availabl
 u: Do ten big yawns and a few rounds of 'ah' to 'ng' in private today, then say one sentence at a slightly higher volume than usual.
 r: vg-m-voice-tune-up, vg-volume
 f: My voice is too quiet || How do I sound more confident?
-src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3p7Qx3lFKOQ
 
 ## vg-m-live-a-story-worth-telling | vg | story | Life feels boring and you've no stories? Do one new thing this week
 a: I have no stories to tell; my life is boring; nothing interesting to talk about; run out of things to say; stuck in a routine; stories for conversation
@@ -1475,7 +1475,7 @@ r: vve-prepare-topics, vg-ford, vve-how-are-you
 f: What are good questions to ask? || How do I start a conversation?
 pc: rapport, words
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7rQmzXj6tc
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7rQmzXj6tc || Vinh Giang (YouTube) https://www.youtube.com/watch?v=w3ywP5YmlF0
 
 ## vg-r-analogy-first | vg | story | Explaining something complex? Lead with a simple picture, add detail if asked
 a: explain complex ideas; too technical; jargon; people glaze over when I explain; simplify my explanation; explain my job; complicated topic
@@ -1571,7 +1571,7 @@ r: vg-m-vocal-image, vg-m-pragmatic-mentors, vg-instrument
 f: How do I come across as more confident? || How do I get better at communication?
 pc: impressions, body, voice
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=oN6FV-15JOU&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=oN6FV-15JOU&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=IE4ldI-Udso
 
 ## vg-r-rehearse-with-lights | vg | confidence | Still nervous on stage after all your prep? Rehearse under bright lights first
 a: nervous on stage; stage lights; disoriented when presenting; rehearse a keynote; big conference talk; can't concentrate on stage; public speaking practice
@@ -1607,7 +1607,7 @@ r: vg-r-three-words, vg-instrument, vg-m-vocal-image
 f: How do I change the way I sound? || Will people think I'm fake if I change?
 pc: personality, voice, impressions
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q
 
 ## vg-r-get-attention | vg | tough | Someone isn't paying attention when you need to talk? Say their name, pause, then thank them
 a: someone isn't listening to me; they're on their phone while I talk; get someone's attention; distracted colleague; need to raise something important; ignored when I speak
@@ -1643,7 +1643,7 @@ r: vg-m-headline-first, vg-low-status, vg-m-pragmatic-mentors
 f: How do I talk to my boss? || How do I sound more confident?
 pc: voice, impressions, rapport
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=npLIqF8t2Lo&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=npLIqF8t2Lo&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=H6OVe3wJ2P0
 
 ## vg-r-specific-compliments | vg | warmth | Want your compliments to land? Make them specific, add their name, mean it, and never follow with a favour
 a: give a good compliment; compliments feel generic; praise a colleague; compliment a teacher; sound sincere when complimenting; flattery
@@ -1680,3 +1680,63 @@ f: How do I change the way I sound? || How do I speak up more?
 pc: voice, background, personality
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0
+
+## vg-r-compliment-deflectors | vg | warmth | Complimenting someone who always brushes it off? Describe what you saw, then ask a question
+a: they can't take a compliment; friend deflects compliments; brushes off praise; awkward giving praise; colleague says it was nothing; compliment without making them uncomfortable
+s: Vinh has a friend who deflects every compliment with 'It's just my job' or 'I could have done better'. He makes it easier in two ways. First, end the compliment with an open-ended question about the thing itself. Once they start answering, they've accepted it, and the awkward moment passes. Second, make it observational: describe what you saw happen rather than giving a verdict like 'You're the best'. An observation is much harder to argue with.
+d: How to say it: say the observation plainly, then move straight to the question so they don't have to respond to the praise.
+e: Try saying: "I appreciate you staying late on those emails. What were the main issues clients raised?" || Try saying: "I saw people nodding and taking notes all through your talk."
+u: Give one observational compliment this week and follow it with a question.
+r: vg-r-specific-compliments, vve-compliments
+f: How do I give a good compliment? || How do I make people feel appreciated?
+pc: rapport, words, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=iH0PKQW1Its&t=0
+
+## vg-r-bank-of-evidence | vg | confidence | Want to feel braver? Do one scary thing on purpose and add it to your 'bank of evidence'
+a: build courage; I'm not a brave person; face my fears; build confidence slowly; scared of public speaking; comfort zone
+s: Even after years as a keynote speaker, Vinh was terrified of stand-up comedy. So he booked a five-minute set and did it. His fear dropped from ten out of ten to about six. More importantly, it went into his 'bank of evidence' that he's a courageous person. Each time you face something that scares you, you collect another bit of proof, and confidence grows from that proof rather than from waiting to feel ready.
+d: How to say it: pick something just past your comfort zone, not your biggest fear. Afterwards, say out loud what you did. That's how it goes in the bank.
+e: Try saying, to yourself afterwards: "I did that. That's evidence I can do hard things."
+u: Choose one small scary thing to do this week, and write it down once it's done.
+r: vg-m-look-sound-first, vg-m-excitement-label, vve-disliked
+f: How do I build confidence? || How do I calm nerves before a presentation?
+pc: stress, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=nuUBS7Rzbf8&t=0
+
+## vg-r-make-it-land | vg | voice | Got one thing you really want them to remember? Pause, stress the key word, say it short, then stop
+a: make my point land; say something important; give advice that sticks; sound more powerful; my message gets lost; wishy washy; hedging
+s: Vinh breaks down a father-to-son scene from The Pursuit of Happyness. Before the line, there's a pause that tells the listener something important is coming. The key word gets the stress, so the meaning lands. A familiar saying gets a small personal twist, so it doesn't slide past as a cliché. The point is said as a short, plain statement, not hedged with 'kind of' and 'maybe if you wanted to'. Then comes a long pause, with nothing tacked on afterwards, so the weight of it can sink in. A soft, warm voice paired with an intense face reads as fierce love rather than anger.
+d: How to say it: drop the hedges, slow down on the word that matters most, and let the silence afterwards do the work. Don't change the subject straight away.
+e: Try saying: "You can do this." (pause) || Try saying: "This matters to me. I need you to hear it."
+u: Before an important talk, pick the one sentence that matters and practise it with a pause before and after.
+r: vg-pause, vg-tonality, vg-r-legato
+f: How do I sound more confident? || How do I get people to listen?
+pc: voice, words, influence
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2qVTN54hRV0&t=0
+
+## vg-r-on-a-continuum | vg | confidence | Felt clumsy and rambly today? Everyone has off moments; aim to rise to it when it really counts
+a: I was so awkward today; bad at talking some days; I rambled; inconsistent communicator; good some days and bad others; why can't I always be articulate
+s: Vinh says even good communicators aren't great all the time. Communication sits on a continuum: some moments you're sharp, and others you're clunky and rambling, often because you're tired, low on energy or distracted. The goal isn't to be brilliant every second. It's to have the skills ready, and the energy, for the moments that matter, like a job interview or a conversation with someone you care about.
+d: How to say it: when you ramble, just say so and reset, rather than spiralling. Save your energy and focus for the high-stakes conversations.
+e: Try saying: "Let me say that more simply." || Try saying, to yourself: "Off moment, not off person."
+u: Notice which times of day you communicate best, and book your important conversations then.
+r: vg-r-bank-of-evidence, vg-r-jot-then-answer
+f: How do I stop rambling? || How do I feel more confident?
+pc: stress, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=fD0bKuV7Ea8&t=0
+
+## vg-r-show-dont-lecture | vg | story | Explaining something and losing them? Show it with an object or demo instead of only telling
+a: teach something memorably; boring explanation; people zone out when I explain; make a lesson memorable; teaching tips; explain a concept
+s: Vinh breaks down a science teacher whose class clip went viral. She has a strong accent, but she's easy to follow because she articulates clearly: an accent is rarely the problem, unclear articulation is. She uses lots of volume, an expressive face and big movements, so she's interesting to watch as well as to hear. Most of all, she demonstrates rather than lectures. When you only tell people, they hear it. When you show them, they hear it, see it and feel it, so they remember it.
+d: How to say it: before explaining, ask yourself what you could hold up, draw or act out. Let the demo carry the point, then sum it up in one line.
+e: Try saying: "Let me show you instead of telling you." || Try saying: "Watch what happens when I do this."
+u: Next time you explain something, use one object, sketch or quick demo.
+r: vg-m-numbers-context, vg-r-analogy-first, vg-expression
+f: How do I explain things clearly? || How do I keep people's attention?
+pc: voice, body, influence
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Tg8zndZynSs&t=0

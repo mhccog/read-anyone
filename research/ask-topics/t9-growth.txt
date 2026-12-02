@@ -80,7 +80,7 @@ src: Gable et al. 2004
 
 ## t-thanks | likeability | How do I thank someone properly?
 q: thank someone; thanks; gratitude; say thank you; show appreciation; thank you
-n: vve-appreciation, ch-gratitude, vve-highlighter, vve-compliments, vg-r-specific-compliments
+n: vve-appreciation, ch-gratitude, vve-highlighter, vve-compliments, vg-r-specific-compliments, vg-r-compliment-deflectors
 b: Make it specific, say what it meant, and thank them their way. Instead of "Thanks for your help", name what they did and the difference it made. Vanessa's Appreciation Matrix says people feel appreciated differently — through words, time, help or small gifts — so match theirs. Chase counts gratitude as one of his authority traits: people who show it come across as grounded and warm. And research by Kumar and Epley found people underestimate how much a thank-you note means to the person receiving it.
 say: "Thank you for staying late yesterday — it meant I could actually sleep before the pitch."
 tip: Make eye contact, keep it brief and sincere, and pause after so they can take it in.
