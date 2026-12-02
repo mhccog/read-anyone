@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -170,7 +170,7 @@ s: Give a little more life to your hello than feels necessary. Vinh calls it gen
 u: Add one notch of volume and a real smile to your next greeting.
 r: vve-permission-warmth, vg-volume
 f: What is permission warmth? || How do I calibrate my volume?
-src: Audible interview and On Purpose, via the Read Anyone inventory (G15)
+src: Audible interview and On Purpose, via the Read Anyone inventory (G15) || Vinh Giang (YouTube) https://www.youtube.com/watch?v=HjqOGIKjqOk
 
 ## vg-storytelling | vg | story | Storytelling: the human superpower
 g: Story Bank
@@ -265,7 +265,7 @@ s: Every answer offers threads — a detail, a flash of emotion, a shift in tone
 u: Pick the thread with the most feeling in it and ask about that.
 r: vg-vocal-radar, vve-thread-theory, ch-four-threads
 f: What is the vocal radar? || What is Hughes's Four Threads?
-src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok
+src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0
 
 ## vg-listening | vg | listening | Listening: the bigger half
 a: listening; be a better listener; how to listen; listen better; active listening
@@ -485,7 +485,7 @@ s: Most people polish how they look, but Vinh points out that clothes, shoes and
 u: Spend the time you'd give to an outfit on one recorded practice round.
 r: vg-instrument, vg-delivery
 f: What is the voice as an instrument? || Why does delivery matter so much?
-src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q
+src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA
 
 ## vg-m-pick-three | vg | practice | Record once, fix three things
 a: improve communication fast; where do i start; self awareness; record and review; feedback on myself
@@ -1251,7 +1251,7 @@ d: This helps with ordinary performance nerves. It isn't a treatment for anxiety
 u: Before your next big moment, say quietly 'This is what excitement feels like', and rehearse once more out loud.
 r: vg-m-adrenaline, vve-m-stop-replace-thought
 f: Nerves before a big moment || I get nervous meeting people
-src: Vinh Giang (YouTube), Apr 2024 https://www.youtube.com/watch?v=DL7oWjYxjwA&t=0
+src: Vinh Giang (YouTube), Apr 2024 https://www.youtube.com/watch?v=DL7oWjYxjwA&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=lGu27C0DtKM
 
 ## vg-m-negativity-not-yours | vg | tough | When someone is negative at you, it's mostly coming from them
 a: nasty comment; negative feedback online; someone is rude to me; take things personally; criticism crushes me; hurtful comment
@@ -1536,3 +1536,87 @@ f: How do I calm nerves before a presentation? || How do I sound more confident?
 pc: voice, stress
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Zus0ymdsKXQ&t=0
+
+## vg-r-jot-then-answer | vg | tough | Hard question and your thoughts won't line up? Ask for a moment, jot two or three points, then answer
+a: complex question; need time to think; organise my thoughts; answer a big question in a meeting; can I think about that; overwhelmed by a question; structure my answer on the spot
+s: Vinh's first move with a complex question is simply to pause. If a few seconds isn't enough, ask for a moment, say it's because you want to give a useful answer, and jot two or three points on paper. Then walk through them: first, second, the final thing. People read it as thoughtful, not weird. It also trains you: the jotting gets quicker with practice, until a one-to-three-second pause is all you need.
+d: How to say it: ask calmly and give the reason, so the pause sounds like care. Then use your notes as signposts: 'The first thing… the second thing… the final thing…'.
+e: Try saying: "Do you mind if I take a moment to organise my thoughts? I want to give you a useful answer." || Try saying: "Okay, three things came to mind. The first…"
+u: Next time a question stumps you in a meeting, ask for a moment and write down three words before answering.
+r: vg-m-pause-clarify, vg-m-pat, vve-m-pause-is-normal
+f: What do I do when I'm put on the spot? || What is PAT?
+pc: words, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=NzHsQ4EJy5U&t=0
+
+## vg-r-camera-friend | vg | presence | Stiff on camera? Talk to one friend through the lens, then copy what you do with real people
+a: stiff on camera; awkward recording videos; sound natural on video; talking to a camera feels weird; record myself; video for work; content creation nerves
+s: Vinh starts by admitting that talking to a lens is unnatural and few people do it well. Two fixes. First, a mindset shift: picture a specific person on the other side. When his students re-recorded a video as a message to their best friend, starting with their name, they relaxed straight away. Second, study yourself: record yourself with a real person, then on your own to camera, and spot exactly what changes, like your face, pace and gestures. Then train the camera version to match.
+d: How to say it: open with their name in your head, or even out loud, as if you've just hit record on a message for them.
+e: Try saying, to camera: "Hey Mary, I wanted to make you a quick video on…"
+u: Record one 60-second video addressed to a named friend, then compare it with a normal take.
+r: vg-m-camera-room, vg-m-camera-distance
+f: How do I look good on video calls? || How do I sound more natural?
+pc: impressions, voice, face
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=s60cO4dK6LQ&t=0
+
+## vg-r-three-words | vg | practice | Pick three words you want people to use about you, then study people who already show them
+a: how do I want to come across; what impression do I give; become more confident; seem more fun; role models for communication; personal brand words; self-improvement plan for social skills
+s: Vinh's exercise: imagine leaving a conversation with a group of strangers. What three words would you want them to use about you? His were confident, fun and playful, and smart. Start with that end in mind. For each word, find someone in your life or online who shows it and note what they actually do: posture and volume for confidence; melody, humour and smiling for playfulness; clear articulation, preparation and concise answers for smart. Then practise those behaviours one at a time until they feel like yours.
+d: How to say it: pick behaviours you can try in one conversation, not a whole new personality, and keep what feels true to you.
+e: Try saying, to a friend: "What three words would you use to describe how I come across?"
+u: Write your three words today, and one behaviour to try for each this week.
+r: vg-m-vocal-image, vg-m-pragmatic-mentors, vg-instrument
+f: How do I come across as more confident? || How do I get better at communication?
+pc: impressions, body, voice
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=oN6FV-15JOU&t=0
+
+## vg-r-rehearse-with-lights | vg | confidence | Still nervous on stage after all your prep? Rehearse under bright lights first
+a: nervous on stage; stage lights; disoriented when presenting; rehearse a keynote; big conference talk; can't concentrate on stage; public speaking practice
+s: Vinh took years to spot one overlooked cause of stage nerves: bright lights in your eyes make it hard to concentrate and can throw you, even when your mindset and breathing are sorted. His fix was to hire a local theatre for a few hours, turn the lights up full and run his whole talk. It still felt disorienting the first few times. A cheaper version: set up a couple of bright lamps at home, aim them at you and rehearse. On the day, the glare feels normal.
+d: How to say it: rehearse the opening lines under the lights several times, since the first minute is when the glare throws you most.
+e: Try saying, under the lights: your first three sentences, three times through.
+u: Before your next big talk, rehearse once with a bright lamp pointed at your face.
+r: vg-r-shaky-voice, vg-m-excitement-label, vg-m-memory-lapse
+f: How do I calm nerves before a presentation? || How do I practise a speech?
+pc: stress, body
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=9IBECw9urfU&t=0
+
+## vg-r-heartfelt-apology | vg | tough | Need to apologise properly? Say sorry, name what you did, show you get why it hurt, and how you'll change
+a: how to apologise; say sorry properly; my apology made it worse; sorry you feel that way; apologise to my partner; apologise to a colleague; make amends
+s: Vinh used to apologise badly: 'sorry if I offended you', 'sorry you feel that way', or a sorry with an excuse attached. Now he sees a good apology as a skill that can deepen a relationship. His five steps: say 'I'm sorry' as a full sentence, with no excuse. Say exactly what you're sorry for. Show you understand why it was wrong and what it cost them. Say what you'll do so it doesn't happen again. And, where it fits, offer to make it right.
+d: How to say it: keep your voice steady and plain, and don't rush to step four. Then stop and let them respond, even if they're not ready to forgive yet.
+e: Try saying: "I'm sorry. I've kept you late three times this fortnight, and I know that's taken time from your family." || Try saying: "From now on I'll spread the work out, and I'll make up for those hours."
+u: Think of one apology you've half-made, and write it out with all five steps.
+r: vg-r-eq-listening, vg-m-apology-prefix
+f: How do I repair things after an argument? || How do I take criticism well?
+pc: care, conflict, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=NbBXWhpa0Pw&t=0
+
+## vg-r-neutral-ears | vg | practice | Want to try a new way of speaking without feeling judged? Practise it with 'neutral ears' first
+a: change how I come across; people will think I'm fake; stuck in one style; too serious; try a new personality; friends will notice I'm different; practise new communication style
+s: Vinh says it's hard to try a different side of yourself where everyone already has a picture of you. You hold back, and one odd look sends you back to your old way. So go somewhere new: a class, a hobby group, anywhere people have no idea who you are. He calls them neutral ears. They simply accept whoever shows up, which gives you room to practise, say, a lighter, more playful voice until it feels like you.
+d: How to say it: pick one change to try, like more melody or more humour, and use it from your very first hello in the new place.
+e: Try saying, at a new class: "Hi, I'm new. Fair warning, I have no idea what I'm doing."
+u: Find one place this month where nobody knows you, and try one new habit there.
+r: vg-r-three-words, vg-instrument, vg-m-vocal-image
+f: How do I change the way I sound? || Will people think I'm fake if I change?
+pc: personality, voice, impressions
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0
+
+## vg-r-get-attention | vg | tough | Someone isn't paying attention when you need to talk? Say their name, pause, then thank them
+a: someone isn't listening to me; they're on their phone while I talk; get someone's attention; distracted colleague; need to raise something important; ignored when I speak
+s: Vinh's three steps for when you need someone's full attention: say their name. Then pause and don't start until they actually look up and give it. Then thank them for it, which acknowledges the attention you want before you start. Only then raise what you came to say.
+d: How to say it: say the name warmly, not sharply, and let the pause do the work. Don't talk over their distraction.
+e: Try saying: "Peter… [pause] Thanks, I appreciate that. There's something I've been wanting to talk to you about."
+u: Next time you need someone's full attention, say their name and wait for eye contact before going on.
+r: vg-m-pause-clarify, vve-name-game
+f: How do I start a difficult conversation? || How do I get people to listen to me?
+pc: words, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bBsJ4WUV4JA&t=0

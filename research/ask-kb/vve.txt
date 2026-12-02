@@ -208,7 +208,7 @@ s: Instead of "Good, you?", have a small story or a fun answer ready, then turn 
 u: Keep one light, true story from your week ready to share.
 r: vve-break-script, vve-ask-good
 f: What is "ask for good"? || How do I answer "What do you do?"
-src: Conversation, Level 1 "How to Answer 'How Are You?'"
+src: Conversation, Level 1 "How to Answer 'How Are You?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6pox_bDdgds
 
 ## vve-logline | vve | smalltalk | A logline for "What do you do?"
 g: logline
@@ -225,7 +225,7 @@ s: We like people who like us, and your signals are weaker than you think. Resea
 u: Say what you enjoyed — "I really enjoyed that" — when it's true.
 r: vve-attunement, all-liking-gap
 f: What is the liking gap? || How do I end a conversation?
-src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0
+src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dbx4vh7P_40
 
 ## vve-prepare-topics | vve | smalltalk | Prepare your topics
 a: be interesting; prepare for event; what to say at a party
@@ -610,7 +610,7 @@ s: Vanessa uses the Big Five traits to adapt how you talk: openness, conscientio
 u: Notice, adapt a little, and stay open to being wrong.
 r: all-six-needs, vve-archetypes
 f: Are the six needs labels? || What is the Appreciation Matrix?
-src: Captivate ch. 7
+src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8
 
 ## vve-appreciation | vve | warmth | The Appreciation Matrix
 g: Appreciation Matrix; appreciation languages
@@ -754,7 +754,7 @@ s: Vanessa's competence cues: confident posture that takes up space, a focused l
 u: Use gestures that show the size, shape or number you're describing.
 r: vve-charisma, vg-power-sphere
 f: What is Vinh's Power Sphere? || How do I stop interruptions?
-src: Cues ch. 5
+src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk
 
 ## vve-interruptions | vve | tough | Stop interruptions nicely: Fish, Bookmark, Anchor Touch, Preview
 g: the Fish; the Bookmark; Anchor Touch; Preview technique
@@ -1800,7 +1800,7 @@ d: The point is to have an easy, honest answer ready, not to dodge people. A tru
 u: Write down the question you dread most and say your short answer out loud twice.
 r: vve-m-say-it-is-uncomfortable, vg-m-pat
 f: I get nervous meeting people || How do I make small talk less boring?
-src: Vanessa Van Edwards (YouTube), Sep 2023 https://www.youtube.com/watch?v=5BsDLc1h488&t=0
+src: Vanessa Van Edwards (YouTube), Sep 2023 https://www.youtube.com/watch?v=5BsDLc1h488&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DkLZ63XM2P4
 
 ## vve-m-meeting-icebreakers | vve | groups | Warm up a meeting with a short, friendly icebreaker
 a: icebreaker for a meeting; team building; warm up a group; run an offsite; new team getting to know each other; awkward start to a workshop
@@ -1842,7 +1842,7 @@ r: vve-m-relationship-audit, vve-m-platinum-rule, vve-m-subtle-drainers
 f: How do I deal with a difficult person? || How do I say no?
 pc: conflict, influence
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BCgRudlYOtA&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BCgRudlYOtA&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=j2X1rHNxWYs
 
 ## vve-r-encouraging-listener | vve | listening | Show someone you're really listening: an open face, raised brows and small sounds
 a: look like I am listening; look like I'm listening; show I'm listening; look interested; listening face; people say I look bored; resting face while listening; encourage someone to open up; show I care while they talk
@@ -1853,7 +1853,7 @@ r: vve-warmth-cues, vve-m-face-at-rest, vve-triple-nod
 f: How do I look friendlier? || How do I be a better listener?
 pc: face, eyes, voice
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc&t=40
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc&t=40 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wx5eSW5mBBw
 
 ## vve-r-superior-cues | vve | body | Four habits that make you look superior without meaning to
 a: look arrogant; come across condescending; people think I'm judging them; smirk; look down on people; snobby body language; seem superior
@@ -1900,7 +1900,7 @@ r: vve-m-date-levels, vve-m-friend-questions, vve-m-year-end-questions
 f: How do I talk better with my partner or family? || How do I go deeper?
 pc: rapport, emotion
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DSoLJvGmHfY&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DSoLJvGmHfY&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=_YSp6PpeyZs
 
 ## vve-r-text-starters | vve | openers | Texts going stale, or haven't messaged a friend in ages? Better text openers
 a: what to text; boring texts; text conversation starters; reconnect with an old friend by text; haven't spoken in ages; what's up texts; texting a coworker
@@ -1973,3 +1973,75 @@ f: What are my core values? || How do I understand what drives someone?
 pc: personality, needs, influence
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ghiVsB0SiHw&t=0
+
+## vve-r-introvert-questions | vve | openers | Talking with an introvert? Start with context, swap 'fun' for 'interesting', and ask their advice
+a: talk to an introvert; questions for introverts; conversation starters for quiet people; my colleague is an introvert; I'm an introvert what do I ask; don't overwhelm a quiet person
+s: Vanessa's lab found 'What's your story?' alarming for introverts at first, even though they love sharing once they've warmed up. So give them time. Start with a context question about the here and now, like what brings them here or how they know the host, and get to the bigger story later. Skip 'Any big plans this weekend?', which can make a quiet weekend sound lame; ask whether they're doing or working on anything interesting, so they define it. And ask for their advice or opinion on one specific thing: a book, a show, a local restaurant.
+d: How to say it: keep the pace unhurried and leave room after you ask. These work for introverts asking questions too.
+e: Try saying: "How do you know the host?" || Try saying: "Working on anything interesting these days?" || Try saying: "What's your favourite place to eat around here?"
+u: Swap one 'fun' or 'big plans' question for 'interesting' this week.
+r: vve-can-i-guess, vve-m-numbers-questions, vg-m-instrument-not-type
+f: How do I talk to someone shy? || What are good conversation starters?
+pc: personality, rapport, words
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fmP5ZzBWrAk&t=0
+
+## vve-r-tell-me-about-you | vve | openers | Asked 'Tell me about you'? Use a light qualifier, a proud label, then a short story with hooks
+a: tell me about you; so tell me about yourself; what's your story; I hate talking about myself; freeze when asked about myself; ramble about my life; introduce myself at a party
+s: Vanessa used to freeze, then overshare, then go vague. Her fix has three steps. Open with a light qualifier that says you'll share the highlights, not your life story. Give a label you're proud of, professional or personal, because the brain sorts the big category first and then the details. Then tell a story under a minute, usually how you got here, with a couple of details you don't explain, so they have something to ask about. If it fits, end by turning the question back to them.
+d: How to say it: keep the qualifier warm and playful, and leave the hooks hanging rather than explaining everything.
+e: Try saying: "Oh, where to begin? I'll skip to the good parts." || Try saying: "I'm a nurse and a new dad, and how I got into nursing is a funny story…" || Try saying: "How about you?"
+u: Write your qualifier, your label and a three-sentence story with two hooks.
+r: vve-m-fun-fact-prompts, vve-m-trait-stories, vve-verbal-catch
+f: How do I answer 'What do you do?' || How do I talk about myself without bragging?
+pc: impressions, words, rapport
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=IplkmgEQ4FM&t=0
+
+## vve-r-interview-donts | vve | tough | Five things not to say in an interview, and what to say instead
+a: what not to say in an interview; interview mistakes; why did you leave your last job; should I criticise my old boss; ask about bonuses in an interview; questions to ask the interviewer
+s: From the many interviews she has run, Vanessa's five: never claim you have no weakness or give a fake one; give a real one. Don't say 'It's all on my resume'; retell it with warmth and personality. Don't open with bonus and raise schedules; ask how you'll know you're succeeding. Don't trash your old boss or company. She cites spontaneous trait transference: negative words about others tend to stick to the speaker, so keep it brief and neutral. And don't ask anything you could have found on their website.
+d: How to say it: when asked why you left, be honest but brief and neutral, then move on to what you're looking for next.
+e: Try saying: "I had three great years there and learned a lot about running a team." || Try saying: "How would I know I'm being successful in this role?" || Try saying: "It wasn't the right fit, and I'm looking for a team where I can…"
+u: Before your next interview, prepare one question that isn't answered anywhere on their website.
+r: vve-m-real-weakness, vve-r-failure-story, vg-m-story-as-evidence
+f: How do I answer 'What's your greatest weakness?' || How do I answer 'Tell me about yourself'?
+pc: impressions, words, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=rnmjjdTRp9I&t=0
+
+## vve-r-board-of-directors | vve | confidence | Want steady confidence? Gather three to five people as your personal board, and ask each other three questions
+a: support network; mastermind group; people who believe in me; build confidence; accountability group; ask for help; peer mentoring
+s: Vanessa argues confidence feeds itself: a small win makes you more effective, which brings feedback and more confidence. One way to keep that going is a personal board of directors: three to five people you respect who support you. They don't have to be in your field. Meet monthly or quarterly, maybe over lunch, and each answer the same three questions: What was my biggest success? What was my biggest challenge? How can I support you?
+d: How to say it: invite people warmly and make it two-way from the start. The third question is what keeps it from being one-sided.
+e: Try saying: "I'm starting a small group to swap wins and challenges once a month. Would you be up for it?" || Try saying: "What was your biggest win this month? And how can I support you?"
+u: Write down three people you respect and invite one of them to lunch this month.
+r: vve-m-relationship-audit, vg-m-pragmatic-mentors
+f: How do I build confidence? || How do I ask for help?
+pc: rapport, care, needs
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk&t=0
+
+## vve-r-video-call-stamina | vve | presence | Worn out by video calls? Use a fixed opening line, sit back from the camera, and switch to audio if it lags
+a: zoom fatigue; tired after video calls; back to back zoom calls; video call stamina; awkward start to video calls; lag on video calls; remote work exhaustion
+s: Vanessa explains why video calls drain you. They feel casual, but your brain treats them as real social contact. A face close to the lens feels like it's in your intimate space. A delay of about a second puts your face and words out of sync, which reads as less friendly. And you can only see part of someone, so reading them is harder work. Her fixes: sit back so they see your shoulders, switch to audio if the lag is bad, and start every call with the same automatic opener so the clunky first minute takes no energy.
+d: How to say it: say your opener the moment the video connects, warmly and on autopilot, then follow with a warm-up question better than 'How are you?'
+e: Try saying: "Hey there, nice to see you! I can see and hear you perfectly." || Try saying: "The video's lagging a bit. Shall we switch to audio so we don't talk over each other?"
+u: Pick your standard video-call opening line and use it on every call this week.
+r: vve-m-video-first-impression, vg-m-camera-distance
+f: How do I start a video call well? || How do I look good on video calls?
+pc: impressions, stress, body
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xAwNZLPF5do&t=0
+
+## vve-r-toxic-positivity | vve | warmth | Someone shares something hard? Swap 'It'll all work out' for 'That's tough, I'm here for you'
+a: toxic positivity; what to say when someone is stressed; don't know what to say when a friend is struggling; it'll be fine; look on the bright side; comfort a friend; supportive phrases
+s: Vanessa calls it toxic positivity: brushing past someone's real worry with 'It'll all work out', 'Don't be so negative' or 'Everything happens for a reason'. It usually comes from someone who wants to help but doesn't know what to say, and it dismisses the feeling. It can happen inside you too, when you hide that you're not okay. Her swaps: 'How can I help?', 'This is tough, can I do anything?', 'It must be hard, tell me about it', 'Do you want to talk about it?' Most of all: 'I'm here for you.' Be a bad-weather friend who stays through the storm.
+d: How to say it: slow down and lower your voice a little, and resist the urge to fix it. Sitting with them in the hard part is the help.
+e: Try saying: "That sounds really tough. Do you want to talk about it?" || Try saying: "What can I do to make this less stressful for you?" || Try saying: "I know things are hard right now. I'm here for you."
+u: Next time you feel the urge to say 'It'll be fine', ask 'Do you want to talk about it?' instead.
+r: vve-r-dream-builder, vve-r-encouraging-listener, vve-calm
+f: How do I support a friend? || How do I calm someone down?
+pc: emotion, care, needs
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BcURXP-q21M&t=0

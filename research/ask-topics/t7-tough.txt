@@ -80,7 +80,7 @@ src:
 
 ## t-difficult | tough | How do I deal with a difficult or annoying person?
 q: difficult person; annoying person; deal with difficult people; toxic person; hard to get along with; irritating; frustrating colleague; pet peeve
-n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns
+n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns, vg-r-heartfelt-apology, vg-r-get-attention
 b: Get curious about what's driving them, then set limits where needed. Chase's view is that behaviour has reasons — people carry things and wear masks, so they aren't broken; something is driving them. His six needs make good listening prompts: are they after recognition, control, or acknowledgement of how hard it's been? Treat that as a guess, never a label. Vanessa's check: what explanation would you give if you'd done the same thing? If they're worried, name the fear and solve it together. And accept that not everyone will click with you.
 say: "I want this to work for both of us. What matters most to you here?"
 tip: Use a calm, slower voice and a neutral face, and let them finish before you respond.
@@ -90,7 +90,7 @@ src:
 
 ## t-apologise | tough | How do I apologise well (and stop over-apologising)?
 q: apologise; apologize; apology; say sorry; sorry; over apologising; i say sorry too much; made a mistake; messed up; my fault
-n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin, vg-m-apology-prefix, vg-r-eq-listening
+n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin, vg-m-apology-prefix, vg-r-eq-listening, vg-r-heartfelt-apology
 b: Apologise once, properly, for real mistakes — and drop the reflex "sorry" everywhere else. Vinh lists over-apologising as a low-status habit that makes people take you less seriously; his swap is to start with a pause, not an apology, or to say "thank you" instead ("Thanks for waiting" rather than "Sorry I'm late"). Chase's composure point fits: grovelling is collapse. When you do need to apologise, name exactly what you did, how it affected them, and what you'll do now — then stop. Vanessa notes that owning a small flaw makes you easier to warm to, not weaker.
 say: "I got that wrong, and it cost you an evening. I've fixed it, and it won't happen again."
 tip: Say it slowly and plainly, with eye contact. One clear apology lands; three nervous ones don't.
