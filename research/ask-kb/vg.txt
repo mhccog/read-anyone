@@ -5,7 +5,7 @@ d: The book has four parts: vocal skills (tonality, rate, melody, volume, pause)
 u: Pick Giang on the Teacher chips when you want delivery-first lines.
 r: vg-delivery, vg-instrument, vg-practical-magic
 f: Why does delivery matter so much? || What is the voice as an instrument?
-src: Before We Forget How to Connect, contents || https://vinhgiang.com/before-we-forget-how-to-connect Vinh's book page || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CYrlUeqjBDs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iauOCCcke7Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=J9ksyoJauFQ
+src: Before We Forget How to Connect, contents || https://vinhgiang.com/before-we-forget-how-to-connect Vinh's book page || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CYrlUeqjBDs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iauOCCcke7Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=J9ksyoJauFQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=zzoPFGdF4BA
 
 ## vg-delivery | vg | ideas | Delivery is influence
 a: how you say it; delivery; ideas ignored; nobody listens to me; influence
@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -43,7 +43,7 @@ d: To calm someone who's upset, he says first match their pace, then gradually s
 u: Slow down on the one sentence you most want remembered.
 r: vg-calm-pace, vg-pause, vg-melody
 f: How do I calm an upset person with my voice? || How does Vinh use pauses?
-src: Before We Forget How to Connect ch. 4
+src: Before We Forget How to Connect ch. 4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BURvMrq3hmA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m6BJVkRe0Yo
 
 ## vg-calm-pace | vg | tough | Calm someone by matching, then slowing
 a: calm someone down; upset person; panicking; anxious friend; slow them down; soothe
@@ -334,7 +334,7 @@ s: When someone shows strong feeling, ask three follow-up questions before you s
 u: Count them on your fingers if you need to.
 r: all-follow-ups, vg-traps
 f: Why do follow-up questions work? || What is one-upping?
-src: On Purpose with Jay Shetty https://podcasts.happyscribe.com/on-purpose-with-jay-shetty/vinh-giang-how-to-communicate-so-people-actually-listen-to-you
+src: On Purpose with Jay Shetty https://podcasts.happyscribe.com/on-purpose-with-jay-shetty/vinh-giang-how-to-communicate-so-people-actually-listen-to-you || Vinh Giang (YouTube) https://www.youtube.com/watch?v=T-m05Zcx1g8
 
 ## vg-situation-not-person | vg | tough | Argue at the situation, not the person
 a: argument; arguing; fight with partner; conflict; disagreement; argue
@@ -756,7 +756,7 @@ d: The aim is to give your last word as much air as your first. A steady stream 
 u: Do three minutes of belly breathing and three of hissing before your next important call.
 r: vg-volume, vg-instrument
 f: My voice is too quiet || How do I sound more confident?
-src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=hIFCxzdSGfU&t=335
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=hIFCxzdSGfU&t=335 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Nrw6a_wOR2w
 
 ## vg-m-review-right-after | vg | practice | Think of it too late? Review right after
 a: think of the comeback too late; not quick witted; slow in conversations; replay conversations; be funnier in the moment
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -1032,7 +1032,7 @@ d: That isn't a licence to ignore all criticism. Seek out sharp feedback from pe
 u: Name the two or three people whose feedback on your work you most trust, and ask one of them for it this week.
 r: vg-m-welcome-disagreement
 f: I overthink conversations afterwards || How do I deal with a difficult person?
-src: Vinh Giang (YouTube), Feb 2025 https://www.youtube.com/watch?v=t_ftefQQCWM&t=38
+src: Vinh Giang (YouTube), Feb 2025 https://www.youtube.com/watch?v=t_ftefQQCWM&t=38 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=RlyM-0eLJQQ
 
 ## vg-m-welcome-disagreement | vg | tough | Thank people for disagreeing with you
 a: surrounded by yes people; echo chamber; people disagree with me; take criticism well; open minded; team pushback
@@ -1217,7 +1217,7 @@ s: Vinh says interrupters often aren't being rude; they want to feel useful by a
 u: Before your next point, say: 'Do you mind if I take five minutes to share this, and then I'd love your thoughts?'
 r: vg-hard-to-interrupt, vg-m-interrupted-kindly
 f: I keep getting interrupted || How do I come across well in work meetings?
-src: Vinh Giang (YouTube), Jan 2024 https://www.youtube.com/watch?v=9hk9-zWkheM&t=0
+src: Vinh Giang (YouTube), Jan 2024 https://www.youtube.com/watch?v=9hk9-zWkheM&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_nZUL4bzlZE
 
 ## vg-m-stand-to-pause | vg | groups | In a meeting, stand up to make your point
 a: interrupted in meetings; hard to be heard on a team call; no presence in meetings; nobody listens when I speak; pausing gets me cut off
@@ -1418,7 +1418,7 @@ r: vg-m-para, vg-m-think-feel-do, vg-m-list-answer
 f: How do I stop rambling? || How do I speak up in meetings?
 pc: words
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2zvvQj9ezWg&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2zvvQj9ezWg&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=bUIZAlyW1hk
 
 ## vg-r-hate-my-recorded-voice | vg | voice | Hate hearing your own voice on a recording? Listen more, not less
 a: hate the sound of my voice; cringe at my recording; my voice sounds weird; don't like hearing myself; voice on video; self-conscious about my voice
@@ -1499,7 +1499,7 @@ r: vg-m-breath-then-speak, vg-m-tongue-twisters, vg-instrument
 f: How do I slow down when I talk? || How do I stop mumbling?
 pc: voice, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=PuaZVQiVrdU
 
 ## vg-r-prepared-question | vg | openers | Got a few minutes with someone you admire? Do your homework and bring one sharp question
 a: meeting someone successful; 15 minutes with an expert; what to ask a mentor; coffee with someone senior; don't waste their time; informational interview questions
@@ -1583,7 +1583,7 @@ r: vg-r-shaky-voice, vg-m-excitement-label, vg-m-memory-lapse
 f: How do I calm nerves before a presentation? || How do I practise a speech?
 pc: stress, body
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=9IBECw9urfU&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=9IBECw9urfU&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MoVd_4-8858
 
 ## vg-r-heartfelt-apology | vg | tough | Need to apologise properly? Say sorry, name what you did, show you get why it hurt, and how you'll change
 a: how to apologise; say sorry properly; my apology made it worse; sorry you feel that way; apologise to my partner; apologise to a colleague; make amends
@@ -1620,3 +1620,63 @@ f: How do I start a difficult conversation? || How do I get people to listen to 
 pc: words, rapport
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bBsJ4WUV4JA&t=0
+
+## vg-r-walls-down | vg | tough | Conversation turning into a standoff? Drop the defence: acknowledge them, show empathy, then validate
+a: someone has shut down; walled off; we keep arguing about the same thing; I get defensive; friend is upset with me; argument about money; can't get through to them
+s: Vinh acts out how walls get built. A friend complains he always pays for dinner, Vinh gets defensive, and within seconds there's no empathy or connection left. The reset has three steps. Acknowledge what they said, even if your instinct is to argue. Show empathy and invite them to explain. Then validate what you now understand. In the re-run, the friend explains he's been saving for a house and feels nobody chips in, and the tension drains away.
+d: How to say it: slow down and lower your volume a little. The urge to correct the record is what builds the wall, so park it until they feel heard.
+e: Try saying: "Actually, you're right, we should talk about this." || Try saying: "Thanks for explaining. I didn't know you felt that way." || Try saying: "I can understand now why that's been bothering you."
+u: Next time you feel yourself getting defensive, say 'Tell me more' before you defend anything.
+r: vg-r-overtalker, vg-r-heartfelt-apology, vg-r-eq-listening
+f: How do I calm an argument down? || How do I apologise properly?
+pc: conflict, care, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=9e4f1GBjeEg&t=0
+
+## vg-r-senior-respect | vg | confidence | Talking to someone senior or older? Be prepared, end sentences low, cut fillers, and act on their advice
+a: talk to people above me; communicate with executives; older colleagues don't take me seriously; not arrogant not a pushover; impress a senior leader; earn respect from my boss
+s: Vinh's advice for coming across well to people with more status or experience, without arrogance or shrinking. Be prepared every time you talk to them. Watch your pitch at the ends of sentences: a rising ending sounds like a question, while a level or falling one sounds sure. Pause instead of rushing, and cut the ums and ahs, which drain credibility fast. Most of all, really listen, then apply what they told you and let them see it. Mentors want to spend time with people who act on their advice.
+d: How to say it: calm and well-mannered, with steady endings. Then follow up with what you did with their advice.
+e: Try saying, ending low: "Thanks for making time for me." || Try saying: "I tried what you suggested last week, and here's what happened."
+u: After your next chat with someone senior, act on one thing they said and tell them how it went.
+r: vg-m-headline-first, vg-low-status, vg-m-pragmatic-mentors
+f: How do I talk to my boss? || How do I sound more confident?
+pc: voice, impressions, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=npLIqF8t2Lo&t=0
+
+## vg-r-specific-compliments | vg | warmth | Want your compliments to land? Make them specific, add their name, mean it, and never follow with a favour
+a: give a good compliment; compliments feel generic; praise a colleague; compliment a teacher; sound sincere when complimenting; flattery
+s: Vinh says most compliments fall flat because they're generic, like 'You're a great teacher.' His four rules. Be specific: say what exactly you admire, which makes it believable and memorable. Personalise it with their name. Be sincere, since people can feel flattery, so only say what you actually admire. And don't ask for a favour straight after. A compliment should be a gift, not a transaction.
+d: How to say it: say their name first, then the specific thing, in a warm, unhurried tone. Then move on without waiting for anything back.
+e: Try saying: "James, I love the way you check in with every student individually. You're a great teacher."
+u: Give one specific, named compliment today, about something you actually noticed.
+r: vve-compliments, vve-m-compliment-both-ways
+f: How do I give memorable compliments? || How do I make people feel appreciated?
+pc: rapport, words, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=-yRltHwbSOQ&t=0
+
+## vg-r-prime-loved-ones | vg | practice | Changing how you talk and worried your family will find it strange? Tell them first, and why
+a: family reacts when I change; partner thinks I'm acting weird; friends notice I sound different; trying a new speaking style at home; people don't like it when I change; support from loved ones
+s: Vinh's vocal coach taught him that people experience your personality largely through how you use your voice. So when you change how you talk, the people closest to you can feel unsettled, as if the person they know is changing. His fix is to prime them first, with love. Tell them what you're working on and why: you want to give them more of you, more energy, and you'd love their encouragement while you try new things.
+d: How to say it: lead with why it's for them as well as you, and ask for encouragement rather than permission.
+e: Try saying: "I'm working on my voice. If I sound different for a while, that's why. I'd love your encouragement."
+u: Tell one person close to you about one communication habit you're working on this week.
+r: vg-r-neutral-ears, vg-instrument, vg-m-vocal-image
+f: Will people think I'm fake if I change? || How do I change the way I sound?
+pc: voice, personality, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=AOFgZ2uuFcI&t=0
+
+## vg-r-habits-serve-you | vg | practice | Annoyed by one of your speaking habits? Ask when it started and whether it still serves you
+a: why do I speak so quietly; bad communication habits; I hate how I talk; where did my habits come from; change an old habit; stop judging myself
+s: Vinh says there are no good or bad communication habits, only ones that serve you now and ones that don't. A student who hated speaking so quietly traced it back to school, where being quiet helped her avoid a bully. Back then it protected her. In her leadership role now, it holds her back. So don't judge the habit. Ask when you started doing it and what it did for you then, then decide whether it still helps. Make the ones that don't into your practice list.
+d: How to say it: be kind to your younger self. Thanking the habit for its job makes it easier to let go of.
+e: Try saying, to yourself: "That helped me back then. It isn't helping me now."
+u: Write down one speaking habit, when it started, and whether it serves you today.
+r: vg-instrument, vg-r-three-words, vg-m-quiet-voice-soft-palate
+f: How do I change the way I sound? || How do I speak up more?
+pc: voice, background, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0

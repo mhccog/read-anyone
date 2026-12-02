@@ -5,7 +5,7 @@ d: Her three books here are Captivate (2017, fourteen "hacks" for first impressi
 u: Pick Van Edwards on the Teacher chips when you want openers, warmth and practical cues.
 r: vve-blueprint, vve-charisma, vve-triple-threat
 f: What is the Conversation Blueprint? || What are the nine power questions?
-src: scienceofpeople.com https://www.scienceofpeople.com/ || Read Anyone handbook §3
+src: scienceofpeople.com https://www.scienceofpeople.com/ || Read Anyone handbook §3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=UCjSPR1MQiU
 
 ## vve-blueprint | vve | ideas | The Conversation Blueprint
 g: Conversation Blueprint; three levels
@@ -717,7 +717,7 @@ s: Show interest with your body: lean in a little, remove barriers between you (
 u: Clear the table between you and turn your whole body their way.
 r: vve-warmth-cues, vve-triple-threat
 f: What are warmth cues? || What is the Triple Threat?
-src: Cues ch. 3
+src: Cues ch. 3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=eOoCe3An4VE
 
 ## vve-warmth-cues | vve | body | Warmth cues
 g: warmth cues
@@ -858,7 +858,7 @@ s: Research cited by Vanessa shows people expect deep talk to be more awkward th
 u: Swap "What do you do?" for "What's something you're working on that you actually care about?"
 r: vve-blueprint, vve-power-questions
 f: What is the Conversation Blueprint? || What are the nine power questions?
-src: Conversation research guide https://www.scienceofpeople.com/conversation-guide/ || Kardas, Kumar & Epley 2022, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xoA-otbAB9Q
+src: Conversation research guide https://www.scienceofpeople.com/conversation-guide/ || Kardas, Kumar & Epley 2022, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xoA-otbAB9Q || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fUPP_lnK86E
 
 ## vve-m-like-to-do | vve | openers | Ask "What do you like to do?"
 a: what do you like to do; better than what do you do; job question; small talk swap; word swap; micro swap
@@ -885,7 +885,7 @@ d: Ambivalent ties often run on habit, or on someone you're not sure is truly ha
 u: Tonight, write three names in each column, then plan one call to a heck-yes person.
 r: vve-friends, vve-m-one-uppers
 f: How do I make friends as an adult? || What if a friend always one-ups me?
-src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Zu_EBPpGnk8&t=182
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Zu_EBPpGnk8&t=182 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=jzgrI4BX2Rc
 
 ## vve-m-one-uppers | vve | tough | One-uppers and one-downers
 a: one upper; one upping; friend competes; not happy for me; frenemy; their bad news is always worse; share good news
@@ -1119,7 +1119,7 @@ d: For the handshake: thumb up, hand vertical, never flipped on top. Keep your h
 u: At your next greeting, decide first, hug or handshake, and make your body say it.
 r: vve-power-cues, vve-warmth-cues
 f: How do I make a good first impression? || What should my body be doing?
-src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ESm3ixmocl4
 
 ## vve-m-space-touch | vve | body | Space, eye contact and touch: the top pet peeves
 a: standing too close; close talker; too much eye contact; personal space; touchy person; nonverbal pet peeves
@@ -1581,7 +1581,7 @@ d: If low self-worth is heavy or persistent, talking to a counsellor or therapis
 u: Write one thing you could do this week that you'd be proud of, and do it before you check your phone.
 r: vve-m-name-the-voice, vve-m-inner-critic-coach
 f: How do I come across more confident?
-src: Vanessa Van Edwards (YouTube, with Francine, author of Esteemable Acts), Aug 2021 https://www.youtube.com/watch?v=uZjXf_v_Z5s&t=92
+src: Vanessa Van Edwards (YouTube, with Francine, author of Esteemable Acts), Aug 2021 https://www.youtube.com/watch?v=uZjXf_v_Z5s&t=92 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=iDqik1-U3is
 
 ## vve-m-specific-resolution | vve | ideas | Turn a vague goal into a specific, exciting, trackable one
 a: new year's resolution; keep failing at goals; make goals stick; vague goals; more friends; stay motivated
@@ -1674,7 +1674,7 @@ d: Warm and short is the aim. If someone is owed an explanation, such as a close
 u: Next time you're asked for a favour, reply 'Let me check and get back to you' and decide before you answer.
 r: vve-say-no, vve-m-say-no-calendar
 f: How do I say no? || I feel guilty setting boundaries
-src: Vanessa Van Edwards (YouTube), May 2017 https://www.youtube.com/watch?v=G5MDEcHJ25w&t=71
+src: Vanessa Van Edwards (YouTube), May 2017 https://www.youtube.com/watch?v=G5MDEcHJ25w&t=71 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Qmh8BRuzLHM
 
 ## vve-m-numbers-questions | vve | openers | Easy to answer: ask a numbers question
 a: what do I say to someone nervous; small talk with an introvert; talk to someone shy; I go blank; icebreaker for quiet people; talk to a famous person
@@ -1912,7 +1912,7 @@ r: vve-thinking-of-you, vg-m-voice-notes, vve-pebbling
 f: How do I text better? || How do I keep in touch or reconnect with people?
 pc: words, rapport
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Wnyb7AK9rOU&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Wnyb7AK9rOU&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=3Bnq7eY2h0E
 
 ## vve-r-core-values | vve | deeper | Know your five core values, and ask the people close to you for theirs
 a: core values; what are my values; what drives me; values exercise; understand my partner; understand a friend; why do they care so much about fairness
@@ -2045,3 +2045,63 @@ f: How do I support a friend? || How do I calm someone down?
 pc: emotion, care, needs
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BcURXP-q21M&t=0
+
+## vve-r-network-online | vve | groups | Want to network without events? Start with your warm network, connect people, and go deep with a few
+a: network online; networking without events; build professional connections; linkedin networking; find a job through networking; hate networking events; grow my network
+s: Vanessa cites research suggesting people at networking events mostly talk to people they already know. So start online and warm. First, get clear on your goal. Then reach out to three to seven people you already know and admire, share your goal and ask for advice. Form a small group that meets regularly. Introduce people in your network who should know each other. Be patient, because real connections take months. Send the odd surprise by post. And when an online connection gets going, move it to a call or a coffee.
+d: How to say it: lead with what you're working toward and a specific, easy ask. Give before you ask, especially introductions.
+e: Try saying: "I'm looking to move into product design. Could I get 15 minutes of your advice?" || Try saying: "You two should meet. You're both working on the same problem."
+u: List three people you already know and admire, and message one of them today with your goal.
+r: vve-r-board-of-directors, vve-m-red-apple, vg-m-pragmatic-mentors
+f: How do I network at an event? || How do I keep in touch with people?
+pc: rapport, influence, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lbKRJuTsucw&t=0
+
+## vve-r-read-the-eyes | vve | body | Can't see someone's mouth, like behind a mask? Read the brows, eyelids and upper cheeks, then the body
+a: read faces with a mask; face covered; can't see their mouth; read someone's eyes; real smile or fake smile; reading emotions from the eyes; read people on low-quality video
+s: Vanessa says much of a facial expression happens above the mouth, so you can still read a lot. Fear widens the eyelids, with flat raised brows. Surprise arches the brows into upside-down U shapes and lengthens the face. Sadness pinches the inner brows together and droops the lids. Anger shows as two vertical lines between the brows. A real smile lifts the upper cheeks and crinkles the corners of the eyes; a polite one barely shows above the mouth. When the face gives you less, lean more on body language and voice.
+d: How to say it: if you see a flash of something, check gently rather than guessing out loud. A face is a prompt to ask, not a verdict.
+e: Try saying: "You looked a bit surprised just then. Did I say something unexpected?"
+u: In your next conversation, watch only the eyes and brows for a minute and notice what changes.
+r: vve-decoder, vve-r-encouraging-listener, vve-m-face-at-rest
+f: What are the seven microexpressions? || How do I spot a real smile?
+pc: face, eyes, emotion
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=TVkrmWkDIxA&t=0
+
+## vve-r-email-tips | vve | ideas | Want people to read and answer your emails? Big point first, keep it short, calm down, end with one ask
+a: write better emails; emails ignored; long emails; email etiquette at work; angry email; urgent emails; nobody replies to my emails
+s: Vanessa's seven email habits. Save 'urgent' for things that really are, or people stop believing it. Past three paragraphs, make it a call instead, because long emails make people feel guilty for a short reply, so they don't reply at all. Start a new thread when a chain has drifted off topic. Put the most important point or question at the very top, since most people skim. Keep the emotion in check: no stacks of exclamation marks, and never send while your heart is pounding. Add the address last so nothing goes early. And end with one clear call to action.
+d: How to say it: read your first line on its own. If that's all they read, would they know what you need?
+e: Try saying, at the top: "Quick question: can you approve the budget by Friday?" || Try saying, at the end: "Could you reply with a yes or no by Thursday?"
+u: Before you send your next email, move the main ask to the first line and add the address last.
+r: vve-m-subject-lines, vve-r-text-starters
+f: How do I write email subject lines people open? || What do I text someone?
+pc: words, stress
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=V_biYYgIDLk&t=0
+
+## vve-r-better-meetings | vve | groups | Running a meeting? Name it by its goal, set roles ahead, plan for the talker, and warm up first
+a: run better meetings; boring meetings; meetings go off track; one person dominates the meeting; meeting agenda; team meetings drag; host a meeting
+s: Vanessa's fixes for common meeting problems. Give every meeting a goal and an agenda, so people can prepare and you stay on track. Put the goal in the calendar title, like 'Brainstorm' or 'Decide', so it stands out and people arrive in the right mode. Make the small decisions before the meeting, such as who presents, who takes notes and who follows up, because every extra decision drains energy. Have a plan for the person who dominates: a leader who can step in and steer back. Start with a quick warm-up instead of a cold start. And don't run it when everyone is hungry.
+d: How to say it: when you steer someone back, be warm and brief, and give them a place for their point later.
+e: Try saying: "Great point. I'm going to step in so we stay on today's goal, and we'll come back to that at the end." || Try saying, in the invite: "Brainstorm: three ideas for the launch"
+u: Rename your next meeting invite with its goal, and assign notes and follow-up in advance.
+r: vve-m-meeting-icebreakers, vve-m-team-questions, vve-interruptions
+f: How do I warm up a meeting? || How do I stop interruptions nicely?
+pc: influence, rapport
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=d7rE7r20-g4&t=0
+
+## vve-r-one-word-story | vve | practice | Freeze because you want the perfect thing to say? Practise the one-word story game
+a: afraid of saying the wrong thing; overthink what to say; perfectionism in conversation; improv game; fear of mistakes; loosen up socially; team warm-up game
+s: Judi Holler, an improviser and guest on Vanessa's show, says the goal isn't to be fearless but to work with fear. Her warm-up, played live with Vanessa: a group tells a story one word at a time from a title someone suggests. The lessons are that one word is enough, that the point is the next thing rather than the best thing, and that you can't control the story, only how you show up for your turn. A slip-up isn't a mistake, just something to build on, so keep going.
+d: How to say it: say your word quickly and without apologising, even if it's plain. Momentum matters more than cleverness.
+e: Try saying, to start: "Our story is called 'The grandmother's cookie jar.' I'll go first: Once…"
+u: Play one round of the one-word story with friends or a team this week.
+r: vg-yes-and, vve-m-meeting-icebreakers, vg-r-neutral-ears
+f: How do I stop overthinking in conversations? || How do I warm up a meeting?
+pc: stress, words
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=XqK2t3qHGrw&t=0
