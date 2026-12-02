@@ -208,7 +208,7 @@ s: Instead of "Good, you?", have a small story or a fun answer ready, then turn 
 u: Keep one light, true story from your week ready to share.
 r: vve-break-script, vve-ask-good
 f: What is "ask for good"? || How do I answer "What do you do?"
-src: Conversation, Level 1 "How to Answer 'How Are You?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6pox_bDdgds
+src: Conversation, Level 1 "How to Answer 'How Are You?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6pox_bDdgds || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=fBR1HY-vK6k
 
 ## vve-logline | vve | smalltalk | A logline for "What do you do?"
 g: logline
@@ -225,7 +225,7 @@ s: We like people who like us, and your signals are weaker than you think. Resea
 u: Say what you enjoyed — "I really enjoyed that" — when it's true.
 r: vve-attunement, all-liking-gap
 f: What is the liking gap? || How do I end a conversation?
-src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dbx4vh7P_40
+src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dbx4vh7P_40 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Tah_2L9aIxE
 
 ## vve-prepare-topics | vve | smalltalk | Prepare your topics
 a: be interesting; prepare for event; what to say at a party
@@ -610,7 +610,7 @@ s: Vanessa uses the Big Five traits to adapt how you talk: openness, conscientio
 u: Notice, adapt a little, and stay open to being wrong.
 r: all-six-needs, vve-archetypes
 f: Are the six needs labels? || What is the Appreciation Matrix?
-src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8
+src: Captivate ch. 7 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H5zvwPPUSp8 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lmxzS2akpGI
 
 ## vve-appreciation | vve | warmth | The Appreciation Matrix
 g: Appreciation Matrix; appreciation languages
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -957,7 +957,7 @@ d: Her takeaway: we over-polish competence and undervalue warmth. Warmth works l
 u: Reread your bio or email sign-off and add one genuinely warm word that's true of you.
 r: vve-warmth-cues, vve-charisma
 f: What is charisma? || How do I make a good first impression?
-src: Vanessa Van Edwards (YouTube), Oct 2026 https://www.youtube.com/watch?v=XOiPENPP44o&t=64
+src: Vanessa Van Edwards (YouTube), Oct 2026 https://www.youtube.com/watch?v=XOiPENPP44o&t=64 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=067JFQcSvqs
 
 ## vve-m-social-reps | vve | practice | Social reps: go to the social gym
 a: out of practice; talking to people feels harder; awkward after working from home; lost my social skills; rusty
@@ -1948,7 +1948,7 @@ r: vve-m-subtle-drainers, vve-r-encouraging-listener
 f: How do I support a friend? || How do I give feedback kindly?
 pc: rapport, care, needs
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=JCInd9YWvl4&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=JCInd9YWvl4&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MgWMeGgpQqg
 
 ## vve-r-charm-cues | vve | warmth | Want to come across as more charming? Slow your smile, echo their words, go one level deeper
 a: be more charming; charm cues; charismatic celebrities; savor smile; slow smile; signature move; come across as likeable on camera
@@ -2056,7 +2056,7 @@ r: vve-r-board-of-directors, vve-m-red-apple, vg-m-pragmatic-mentors
 f: How do I network at an event? || How do I keep in touch with people?
 pc: rapport, influence, impressions
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lbKRJuTsucw&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=lbKRJuTsucw&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=067JFQcSvqs
 
 ## vve-r-read-the-eyes | vve | body | Can't see someone's mouth, like behind a mask? Read the brows, eyelids and upper cheeks, then the body
 a: read faces with a mask; face covered; can't see their mouth; read someone's eyes; real smile or fake smile; reading emotions from the eyes; read people on low-quality video
@@ -2080,7 +2080,7 @@ r: vve-m-subject-lines, vve-r-text-starters
 f: How do I write email subject lines people open? || What do I text someone?
 pc: words, stress
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=V_biYYgIDLk&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=V_biYYgIDLk&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WWT2yx5kpGw
 
 ## vve-r-better-meetings | vve | groups | Running a meeting? Name it by its goal, set roles ahead, plan for the talker, and warm up first
 a: run better meetings; boring meetings; meetings go off track; one person dominates the meeting; meeting agenda; team meetings drag; host a meeting
@@ -2188,7 +2188,7 @@ r: vg-vulnerability, vve-m-say-it-is-uncomfortable
 f: How do I get closer to someone? || How do I make real friends?
 pc: needs, care, rapport, emotion
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=iH3jGNP7yH0&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=iH3jGNP7yH0&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=2cD73JKzcuY
 
 ## vve-r-vocal-fry | vve | voice | Voice going creaky at the end of sentences? Take more breath, use shorter sentences, and lift your pitch a little
 a: vocal fry; creaky voice; raspy voice; my voice crackles; sound anxious when I talk; voice trails off; run out of breath when speaking
@@ -2200,7 +2200,7 @@ r: vve-vocal-power, vve-m-five-minute-vocal-warmup, vg-r-shaky-voice
 f: How do I sound more confident? || How do I improve my voice?
 pc: voice, stress, impressions
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=S0HCEEHvV7s&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=8A0HKiqG9ow
 
 ## vve-r-intro-invites-how | vve | openers | Asked 'What do you do?' Give a clear answer that makes them want to ask 'How do you do that?'
 a: how to answer what do you do; elevator pitch; introduce myself at networking; my job sounds boring; describe my work; pitch myself in an interview
@@ -2225,3 +2225,99 @@ f: How do I get closer to someone? || How do I fix my relationship?
 pc: personality, needs, care, emotion
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hfYbbatvHzA&t=0
+
+## vve-r-interview-questions | vve | deeper | Interviewing someone, or being interviewed? Use questions that show how a person thinks, changes and handles conflict
+a: good interview questions; what to ask a candidate; hiring someone; behavioural interview; prepare for interview questions; get to know a candidate; unusual interview questions
+s: Vanessa's favourite interview questions reveal how someone thinks, not just what's on their CV. What's something you used to believe but no longer do? This shows whether they can change their mind, and how seriously. Tell me about your best and worst days at work: best days show what drives them, and worst days show whether they take any ownership. Are you working on anything exciting outside work? If you didn't have to work, why would you come in? This gets at their underlying motivation. Describe your last real conflict at work and how you handled it, then follow up for specifics. And finish with: is there anything I didn't ask that I should have? Listen to how they answer, not just what they say. If you're the candidate, practise your own answers to these.
+d: How to say it: ask one question, then stay quiet and let them think. Follow up on specifics rather than rushing to the next question.
+e: Try asking: "What's something you used to believe that you don't any more?" || Try asking: "Is there anything I didn't ask that I should have?"
+u: Before your next interview, from either side, prepare an answer to 'What's something you used to believe but no longer do?'
+r: vve-r-interview-donts, vg-m-story-as-evidence, vve-r-core-values
+f: How do I prepare for an interview? || What are good questions to ask?
+pc: personality, needs, words, background
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=R2qD22iJ1mo&t=0
+
+## vve-r-friends-travelling | vve | groups | Travelling alone and want company? Go where people want to meet, join group activities, and wear a conversation starter
+a: make friends while travelling; solo travel lonely; meet people abroad; introvert travelling alone; hostel friends; new city no friends; digital nomad
+s: Matt Kepnes, a travel writer and a guest on Vanessa's show, says the easiest place to meet people is wherever others are also hoping to meet someone. Most people in a hostel are travelling alone and in the same boat as you. Choose places that run social events, like walking tours, group dinners or nights out, because that structure does the hard part for introverts. Local meetups and language exchanges work too, and locals practising English will often seek you out. Vanessa adds her trick of wearing an 'identifier', such as a funny shirt or a sports team, so people have an easy reason to start talking.
+d: How to say it: in a shared space, a simple invitation is enough. Most solo travellers are quietly hoping someone will ask.
+e: Try saying: "A few of us are heading to dinner. Want to join?" || Try saying: "Is that shirt from Melbourne? I've always wanted to go."
+u: On your next trip, sign up for one group activity in the first two days.
+r: vve-m-friendship-courtship, vve-context-cues, vve-m-red-apple
+f: How do I make friends as an adult? || How do I start a conversation with a stranger?
+pc: rapport, impressions, personality
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=tpueNVGqyU4&t=0
+
+## vve-r-bridge-circles | vve | groups | Everyone you know thinks alike? Step into another circle, ask a wider group, and link your groups up
+a: my network is all the same; get fresh ideas; meet people outside my team; social capital; networking at work; echo chamber; widen my circle
+s: David Burkus, a networking researcher and a guest on Vanessa's show, says a network isn't just a count of contacts. It's made of clusters. Close-knit groups are great for trust and advice, but if you only stay in one, everyone brings back the same ideas. The people with the most original ideas tend to move between several groups. His action steps: map your circles and notice where they don't connect, since introducing people across them helps everyone. When you have a problem, ask beyond your usual crowd, even with a quick poll. At work, change small routines, like using a different kitchen or lunch spot, or volunteering for a project outside your team, so you meet new people.
+d: How to say it: introductions across groups are a gift. Tell each person why you think they'll get on.
+e: Try saying: "You two should meet. You're both working on the same problem from different angles." || Try saying: "Can I get your take on this? I'm asking people outside my usual crowd."
+u: This week, have lunch somewhere new at work, or introduce two people from different circles.
+r: vve-r-network-online, vve-m-host-easy
+f: How do I network? || How do I make friends as an adult?
+pc: rapport, influence, background
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=bhRU05qtlIQ&t=0
+
+## vve-r-open-office | vve | presence | Introvert in an open-plan office? Use headphones as a clear signal, ask for quiet time, and take real breaks
+a: open plan office introvert; can't focus at work; noisy office; colleagues keep interrupting me; drained at work; need quiet time at work; hot desking
+s: Shelly O'Donovan, a workplace coach and a guest on Vanessa's show, shares ways for introverts to cope with an open office. Use good headphones and a few playlists for different kinds of work, and use them on purpose as a signal: on means focus time, off means you're open to a chat, so people learn to read it. Ask your manager upfront for some quiet time, for example certain hours or a day working elsewhere, and shift your hours if the office is calmer early or late. Remember that being seen matters in an open office, so stay visible at key moments. And don't eat at your desk: a real break away from everyone helps you recharge.
+d: How to say it: tell people what your signal means once, kindly, so it doesn't come across as shutting them out.
+e: Try saying: "If my headphones are on, I'm in focus mode. Tap me if it's urgent, or grab me after twelve." || Try saying: "Could I block out two quiet hours on Thursdays for deep work?"
+u: Agree one clear focus signal with your team this week, and take lunch away from your desk.
+r: vve-r-video-call-stamina, vve-m-work-with-boss-traits
+f: How do I deal with being an introvert at work? || How do I set boundaries?
+pc: personality, stress, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=V-F4cIbOQH8&t=0
+
+## vve-r-start-stop-continue | vve | groups | Want an easy team or family check-in? Sort what you do into start, stop and continue
+a: team building exercise; team check in; retrospective; what's working and what's not; family meeting; feedback without blame; improve how we work together
+s: Vanessa's favourite team exercise is 'start, stop, continue'. It works for a team, a partner or a family. Pick one topic, like your marketing or the household routine. Everyone writes each task they do on its own sticky note. Use the same colour for everyone if you'd rather keep it anonymous. Then place each note in a column: start (things to ramp up or begin), stop (things that aren't worth the effort) or continue (things that are working). Where you disagree, put the item between columns and agree a short trial with a date to review it. It gets more done and doubles as a check-in on how everyone is doing.
+d: How to say it: frame it as fixing the work, not judging people. Go first by putting one of your own tasks in the stop column.
+e: Try saying: "Let's do start, stop, continue on our weekly routine. No wrong answers." || Try saying: "We disagree on this one, so let's trial it for two months and check back."
+u: Run a ten-minute start, stop, continue with your team or household on one topic.
+r: vve-r-better-meetings, vve-m-meeting-icebreakers
+f: How do I run a better meeting? || How do I give feedback?
+pc: rapport, conflict, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=NKN6Ad78gfA&t=0
+
+## vve-r-good-gossip | vve | ideas | Worried you gossip too much? Talk about people to understand them better, never to undermine them
+a: is gossip bad; talking about people behind their back; colleagues gossiping; office gossip; ask a friend about someone; how to stop gossiping
+s: Drawing on the book Sapiens, Vanessa shares the 'gossip theory': language may have evolved less for logistics and more to help us keep track of each other and our relationships. Her takeaway is that motive is what matters. Mean gossip, talking behind someone's back to put them down or undermine them, damages trust, including trust in you. But talking with someone you trust about how to understand a person better, what makes them tick, or how to improve a relationship is a healthy, very human thing to do.
+d: How to say it: before you talk about someone, ask yourself whether you're trying to understand them or to score a point. If it's a point, let it go.
+e: Try saying: "Can I get your read on Sam? I want to work with him better." || Try saying, to steer away from mean gossip: "I don't know the full story. Have you asked her about it?"
+u: Next time someone gossips to you, turn it into a question about understanding that person.
+r: vve-m-subtle-drainers, vve-m-shared-goals
+f: How do I deal with difficult people? || How do I read people?
+pc: rapport, care, conflict
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=2XGFcfRenDA&t=0
+
+## vve-r-resonance-point | vve | voice | Want a fuller, easier-to-listen-to voice? Find your comfortable range and speak about a quarter of the way up
+a: make my voice sound better; voice sounds thin; nasal voice; find my natural pitch; deeper voice; speaking pitch; resonant voice
+s: Vanessa shares an exercise from the speaking coach Dr Nick Morgan for finding your 'maximum resonance point'. Use a free online keyboard. Find the lowest note you can comfortably sing and the highest, and count the white notes between them. For most people it's about 10 to 20. Divide that number by four, and count up that many notes from the bottom of your range. That area is where your voice tends to sound fullest, so aim to speak around it. Going far below sounds strained and odd, and going higher can sound thin or nasal. The point is comfort, not forcing a deep voice.
+d: How to say it: hum your note for a moment before a call, then start speaking at that level. If your voice feels strained, you've gone too low.
+e: Try saying, on your note: "Hello, thanks for having me."
+u: Spend five minutes with an online keyboard finding your range, then record a minute of speech near your note.
+r: vve-vocal-power, vve-r-vocal-fry, vg-m-voice-tune-up
+f: How do I improve my voice? || How do I sound more confident?
+pc: voice, impressions
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=F9wvu4ukcOM&t=0
+
+## vve-r-ask-for-advice | vve | tough | Want advice from someone busy? Skip 'Can I pick your brain?' and bring one specific, researched question
+a: ask for advice; can I pick your brain; ask someone to be my mentor; informational interview; email someone I admire; ask an expert for help; questions to ask in an interview
+s: Vanessa's list of questions that put busy people off. 'Can I pick your brain?' sounds like a request for free time with no purpose. Instead, name the specific question you want help with and suggest a short agenda. Don't ask anything a quick search would answer; if you did look and got stuck, say so. Don't ask a stranger 'Will you be my mentor?' Ask targeted questions, act on the advice, and follow up to show you took it seriously. Good mentors tend to offer once they see that. And before an interview or a date, don't ask what's already on their website or profile. Doing the homework shows you care.
+d: How to say it: lead with the one question, show you've done your homework, and keep the ask small and easy to say yes to.
+e: Try saying: "I've read your post on pricing, and I'm stuck on one thing. Could I ask you one question about it?" || Try saying, afterwards: "I tried what you suggested, and here's what happened."
+u: Rewrite one vague 'pick your brain' request as one specific question.
+r: vve-m-mentor-offer, vve-r-email-tips, vg-r-senior-respect
+f: How do I ask for help? || How do I network?
+pc: influence, words, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=QlucPBZBpQc&t=0

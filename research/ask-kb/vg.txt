@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -70,7 +70,7 @@ d: With a quiet person, match their volume first so they relax. For a greeting, 
 u: Ask a friend: "Where does my voice sit on a 1–10 scale?"
 r: vg-generosity-energy, vg-match-mirror-lead
 f: What is generosity of energy? || What is Match, Mirror and Lead?
-src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I
+src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ISo4_285iMg
 
 ## vg-pause | vg | voice | The pause: replace the filler
 g: pause; filler words; power pause
@@ -152,7 +152,7 @@ s: Learning goes from not knowing you're bad, to knowing you're bad, to clunky a
 u: When a new habit feels weird, tell yourself "unfamiliar, not fake".
 r: vg-practice, vg-instrument
 f: How should I practise? || What is Practical Magic?
-src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14
+src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=vXVVkft87E8
 
 ## vg-practical-magic | vg | practice | Practical Magic: Look Back, Stretch, Compare
 g: Practical Magic; The One Thing
@@ -256,7 +256,7 @@ d: His two-shelf exercise: try it with someone you barely know, and with someone
 u: Use it at the start of a team meeting or a dinner.
 r: vg-threads, ch-go-first, vve-ask-good
 f: What are conversational threads? || What does "go first" mean?
-src: Before We Forget How to Connect ch. 23 || On Purpose with Jay Shetty https://podcasts.happyscribe.com/on-purpose-with-jay-shetty/vinh-giang-how-to-communicate-so-people-actually-listen-to-you
+src: Before We Forget How to Connect ch. 23 || On Purpose with Jay Shetty https://podcasts.happyscribe.com/on-purpose-with-jay-shetty/vinh-giang-how-to-communicate-so-people-actually-listen-to-you || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m1yh5AeZ4XM
 
 ## vg-threads | vg | listening | Conversational threads
 g: conversational threads; threads
@@ -265,7 +265,7 @@ s: Every answer offers threads — a detail, a flash of emotion, a shift in tone
 u: Pick the thread with the most feeling in it and ask about that.
 r: vg-vocal-radar, vve-thread-theory, ch-four-threads
 f: What is the vocal radar? || What is Hughes's Four Threads?
-src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE
+src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Yo1VfYyAtC4
 
 ## vg-listening | vg | listening | Listening: the bigger half
 a: listening; be a better listener; how to listen; listen better; active listening
@@ -477,7 +477,7 @@ s: If you rehearse sitting down, reading flatly from a script, that is how you'l
 u: Rehearse your opening line standing up, at full energy, ten times.
 r: vg-practical-magic, vg-m-clean-thinking
 f: How do I practise? || How do I speak with more presence?
-src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU
 
 ## vg-m-vocal-image | vg | voice | Your vocal image is earned
 a: vocal image; first impression voice; sound competent; image; how i come across
@@ -485,7 +485,7 @@ s: Most people polish how they look, but Vinh points out that clothes, shoes and
 u: Spend the time you'd give to an outfit on one recorded practice round.
 r: vg-instrument, vg-delivery
 f: What is the voice as an instrument? || Why does delivery matter so much?
-src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA
+src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GF3UCIsP9as
 
 ## vg-m-pick-three | vg | practice | Record once, fix three things
 a: improve communication fast; where do i start; self awareness; record and review; feedback on myself
@@ -783,7 +783,7 @@ d: Answering instantly doesn't make you look smart. It can look as though you di
 u: Practise saying "Let me come back to you on that" so it feels natural when you need it.
 r: vg-m-pat, vg-321
 f: What do I do when I'm put on the spot? || How do I talk to my boss or someone important?
-src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=Bhn71mwOjsA&t=189
+src: Vinh Giang (YouTube), May 2026 https://www.youtube.com/watch?v=Bhn71mwOjsA&t=189 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=V3FD65zbjn8
 
 ## vg-m-acq | vg | confidence | Answer, context, question
 a: forget the question; ramble when answering; status update; answer clearly at work; project update
@@ -1015,7 +1015,7 @@ s: Vinh treats vocal exercises like tuning a guitar before you play it. His rout
 u: Before your next important call, do one minute each of sirens, lip trills and a slow yawn.
 r: vg-melody, vg-m-breath-support, vg-instrument
 f: My voice is too quiet || How do I sound more confident?
-src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=so9l8homNCE
+src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=so9l8homNCE || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3A_rI31vdBI
 
 ## vg-m-grammar-check | vg | voice | Ask a speech pathologist for your top ten errors
 a: english is my second language; grammar mistakes when speaking; accent; non-native speaker; sound credible in english; tenses and plurals
@@ -1175,7 +1175,7 @@ s: Vinh says there's something beautiful about being honest when you can't answe
 u: Practise one sentence you can say calmly: 'I don't have that yet. I'll find out and come back to you by Friday.'
 r: vg-m-ask-for-time, vg-m-new-topic-depth
 f: What do I do when I'm put on the spot? || How do I do well in work meetings?
-src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=-QDv1MHuTnM&t=265
+src: Vinh Giang (YouTube), Feb 2024 https://www.youtube.com/watch?v=-QDv1MHuTnM&t=265 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=V3FD65zbjn8
 
 ## vg-m-elaborate-replies | vg | smalltalk | Answer 'How was your weekend?' with a little more than 'Good'
 a: short answers in small talk; shy and quiet; one-word replies; conversation dies after I answer; hard to share about myself
@@ -1292,7 +1292,7 @@ s: Vinh describes a trap: people start a talk with good energy, then drift back 
 u: Record one minute and check whether the last word of each sentence has the same energy as the first.
 r: vg-melody, vg-m-count-three
 f: My voice is monotone || How do I sound more confident?
-src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=ivlWpYV9InA&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0&t=122
+src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=ivlWpYV9InA&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0&t=122 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=8A0HKiqG9ow
 
 ## vg-m-hands-while-listening | vg | body | Not sure what to do with your hands while listening? Relax them
 a: awkward hands; don't know what to do with my hands; standing and listening; feel stiff in conversation; hands in a group
@@ -1326,7 +1326,7 @@ d: He isn't saying to be loud all the time, only to have the full range availabl
 u: Do ten big yawns and a few rounds of 'ah' to 'ng' in private today, then say one sentence at a slightly higher volume than usual.
 r: vg-m-voice-tune-up, vg-volume
 f: My voice is too quiet || How do I sound more confident?
-src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3p7Qx3lFKOQ
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=qvf_DNSW5L4&t=250 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3p7Qx3lFKOQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ISo4_285iMg
 
 ## vg-m-live-a-story-worth-telling | vg | story | Life feels boring and you've no stories? Do one new thing this week
 a: I have no stories to tell; my life is boring; nothing interesting to talk about; run out of things to say; stuck in a routine; stories for conversation
@@ -1475,7 +1475,7 @@ r: vve-prepare-topics, vg-ford, vve-how-are-you
 f: What are good questions to ask? || How do I start a conversation?
 pc: rapport, words
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7rQmzXj6tc || Vinh Giang (YouTube) https://www.youtube.com/watch?v=w3ywP5YmlF0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7rQmzXj6tc || Vinh Giang (YouTube) https://www.youtube.com/watch?v=w3ywP5YmlF0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m1yh5AeZ4XM
 
 ## vg-r-analogy-first | vg | story | Explaining something complex? Lead with a simple picture, add detail if asked
 a: explain complex ideas; too technical; jargon; people glaze over when I explain; simplify my explanation; explain my job; complicated topic
@@ -1571,7 +1571,7 @@ r: vg-m-vocal-image, vg-m-pragmatic-mentors, vg-instrument
 f: How do I come across as more confident? || How do I get better at communication?
 pc: impressions, body, voice
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=oN6FV-15JOU&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=IE4ldI-Udso
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=oN6FV-15JOU&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=IE4ldI-Udso || Vinh Giang (YouTube) https://www.youtube.com/watch?v=wSthjWJ9KPM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=y0ST6nc6F5c
 
 ## vg-r-rehearse-with-lights | vg | confidence | Still nervous on stage after all your prep? Rehearse under bright lights first
 a: nervous on stage; stage lights; disoriented when presenting; rehearse a keynote; big conference talk; can't concentrate on stage; public speaking practice
@@ -1607,7 +1607,7 @@ r: vg-r-three-words, vg-instrument, vg-m-vocal-image
 f: How do I change the way I sound? || Will people think I'm fake if I change?
 pc: personality, voice, impressions
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=08ZG8x1ru9I
 
 ## vg-r-get-attention | vg | tough | Someone isn't paying attention when you need to talk? Say their name, pause, then thank them
 a: someone isn't listening to me; they're on their phone while I talk; get someone's attention; distracted colleague; need to raise something important; ignored when I speak
@@ -1679,7 +1679,7 @@ r: vg-instrument, vg-r-three-words, vg-m-quiet-voice-soft-palate
 f: How do I change the way I sound? || How do I speak up more?
 pc: voice, background, personality
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM
 
 ## vg-r-compliment-deflectors | vg | warmth | Complimenting someone who always brushes it off? Describe what you saw, then ask a question
 a: they can't take a compliment; friend deflects compliments; brushes off praise; awkward giving praise; colleague says it was nothing; compliment without making them uncomfortable
@@ -1740,3 +1740,39 @@ f: How do I explain things clearly? || How do I keep people's attention?
 pc: voice, body, influence
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Tg8zndZynSs&t=0
+
+## vg-r-intense-talker | vg | tough | Boss or colleague coming on too strong? Name what you see, then raise it calmly the next day
+a: intense boss; colleague is too full on; someone talks at me aggressively; manager gets heated; tell someone to tone it down; overbearing coworker
+s: Vinh's approach when someone is being very intense and doesn't seem to realise it. In the moment, gently reflect it back so they get a glimpse of how it's coming across, for example by naming that they seem frustrated. Someone with good emotional awareness will usually bring it down. If they don't, don't push it there and then, because emotions in the moment can make people irrational. Give it time and space, then bring it up later, privately and with curiosity. Ask whether something was behind it rather than accusing them. He adds a caution: how far you go depends on your role and how much authority you have.
+d: How to say it: keep your own voice calm and low. The next day, describe how it felt and ask a question, rather than delivering a verdict.
+e: Try saying: "I can see this is really frustrating you, James." || Try saying: "Yesterday at lunch it felt really full on. Was something going on? I just wanted to check in."
+u: If someone comes on strong this week, wait until you're both calm, then check in with one curious question.
+r: vve-m-work-with-boss-traits, vg-r-walls-down, vve-vips
+f: How do I deal with a difficult boss? || How do I handle an angry person?
+pc: conflict, emotion, stress, voice
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=9Y3k_v2XEEU&t=0
+
+## vg-r-accent-feedback | vg | practice | English your second language? Record yourself, get expert notes on sounds and grammar, then fix one thing at a time
+a: improve my accent; English is my second language; pronunciation; people don't understand me; grammar mistakes when speaking; non-native speaker confidence
+s: Vinh's advice for someone speaking English as a second language. Record about twenty minutes of yourself talking freely to camera about anything. Send it to a speech pathologist and ask which everyday words you mispronounce and which mouth movements would fix them. For Vinh, growing up in a Vietnamese family, it was the 'th' in 'three'. Send the same recording to an ESL teacher, who can mark up a transcript for grammar slips such as mixing up past and future tense. Clearer articulation also tends to make people see you as more capable. Then work on one item at a time so the notes don't overwhelm you.
+d: How to say it: your accent isn't the problem. Clarity is. Slow down slightly and give every sound its full shape.
+e: Try saying, slowly, as a drill: "Three thin things."
+u: Record ten minutes of yourself speaking freely and pick one sound to work on this week.
+r: vg-m-overarticulate, vg-r-show-dont-lecture
+f: How do I speak more clearly? || How do I sound more confident?
+pc: voice, background, impressions
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=hTmbH0W3EEQ&t=0
+
+## vg-r-kind-guess | vg | openers | Meeting someone new and stuck for words? Make a kind guess about them, framed as a question
+a: what to say when I meet someone; conversation starter with a stranger; first thing to say; break the ice; I don't know what to say to new people
+s: Vinh's opener for someone you've just met: notice how they come across, then make a positive, light guess about a trait, asked as a question. For example: 'You seem like someone who's really adventurous.' Every outcome is good. If you're wrong, they'll correct you and you'll learn something real about them. If they ask why you thought that, you can share the kind thing you noticed, like the stickers on their luggage, which shows you're paying attention. And if you're right, they feel seen. The one rule: keep it genuinely positive and based on something you actually noticed.
+d: How to say it: keep it warm and tentative, with a smile and a slight rise, so it's an invitation rather than a verdict. Be happy to be wrong.
+e: Try saying: "I've only known you thirty seconds, but you seem like someone who's really adventurous. Am I right?" || Try saying: "You strike me as the organised one in your friend group."
+u: With the next new person you meet, make one kind guess and ask whether you're right.
+r: vve-compliments, vg-r-compliment-deflectors, vg-threads
+f: How do I start a conversation with a stranger? || What do I say when I meet someone new?
+pc: impressions, rapport, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=70Yrp89XEzY&t=0

@@ -30,7 +30,7 @@ src:
 
 ## t-networking | social | How do I network without feeling fake?
 q: networking; network; networking event; conference; meet people professionally; mixer; business event; schmooze; professional contacts
-n: vve-social-game-plan, vve-pq-exciting, vve-connector, vve-prepare-topics, ch-people-are-reasons, vve-exit, all-sincerity, vve-m-mentor-offer, vg-m-longer-intro, vve-m-red-apple, vve-r-be-approachable, vg-r-prepared-question, vve-r-network-online, vve-r-conference-plan, vve-r-intro-invites-how
+n: vve-social-game-plan, vve-pq-exciting, vve-connector, vve-prepare-topics, ch-people-are-reasons, vve-exit, all-sincerity, vve-m-mentor-offer, vg-m-longer-intro, vve-m-red-apple, vve-r-be-approachable, vg-r-prepared-question, vve-r-network-online, vve-r-conference-plan, vve-r-intro-invites-how, vve-r-bridge-circles, vve-r-ask-for-advice
 b: Treat it as meeting interesting people, not collecting contacts. Vanessa's Social Game Plan: go to events where you thrive, skip the ones you dread, plan where you'll stand, and bring a friend if you can. Prepare a couple of questions that skip "What do you do?" — her favourite is "Working on anything exciting these days?" The quickest way to feel less fake is to be useful: introduce people who should meet. Chase's reminder is that people are the point, not the business card. And end conversations on purpose so you're not stuck.
 say: "Working on anything exciting at the moment?"
 tip: Keep one hand free, smile before you approach, and follow up within a day with something specific.
@@ -50,7 +50,7 @@ src:
 
 ## t-friends | social | How do I make friends?
 q: make friends; making friends; friendship; new friends; lonely; loneliness; no friends; adult friends; find my people
-n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend, vve-m-meeting-icebreakers, vve-r-board-of-directors, vve-r-stop-hiding
+n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend, vve-m-meeting-icebreakers, vve-r-board-of-directors, vve-r-stop-hiding, vve-r-friends-travelling, vve-r-bridge-circles
 b: Show up repeatedly, go first, and assume people like you more than you think. Vanessa's approach: schedule regular social time, build shared contexts — a class, a club, a regular spot — and try small, low-key invitations. The liking gap research says people usually liked you more than you guessed, so ask again. Chase's go-first principle helps: share something real, and they'll find it easier to share back; people like imperfect people. Vinh adds that real struggles connect more than polished highlights. And reaching out is appreciated more than we expect.
 say: "I really enjoyed chatting last time — want to grab a coffee next week?"
 tip: Keep the invite specific and light, with a smile, and don't over-explain it.
@@ -90,7 +90,7 @@ src:
 
 ## t-meetings | work | How do I come across well in work meetings?
 q: work meetings; meetings; meeting; speak up in meetings; contribute in meetings; team meeting; standup; workplace; colleagues; at work
-n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next, vg-m-honest-dont-know, vg-m-ask-for-the-floor, vg-m-stand-to-pause, vg-m-expert-shift-gears, vg-r-talk-and-walk, vve-r-video-call-stamina, vve-r-better-meetings, vve-r-room-layout, vve-r-where-to-sit
+n: vg-spark-point-link, vg-hard-to-interrupt, vve-power-cues, ch-plain-speech, vg-wins, vve-ask-good, vg-m-anchor-invite, vve-m-meeting-first, vg-m-acq, vg-m-speak-for-work, vve-m-expert-power, vve-m-abcd-delegate, vve-m-team-questions, vve-m-one-to-one, vve-m-summarise-next, vg-m-honest-dont-know, vg-m-ask-for-the-floor, vg-m-stand-to-pause, vg-m-expert-shift-gears, vg-r-talk-and-walk, vve-r-video-call-stamina, vve-r-better-meetings, vve-r-room-layout, vve-r-where-to-sit, vve-r-start-stop-continue
 b: Speak early, keep it short, and land your point. Vinh's Spark, Point, Link keeps you tight: a quick hook, one clear point, then link it to what the meeting needs. Speaking in the first few minutes makes it easier to contribute later. Vanessa's competence cues help: sit up, hands visible, explanatory gestures. Chase says drop the hedges and say it once. When you share a win, Vinh suggests crediting the people who helped. And Vanessa's trick for opening your own meeting: "What's something good?" lifts the room.
 say: "Building on Sam's point — I think the key is the deadline. Can we decide by Friday?"
 tip: Lean in slightly, keep a steady pace, and let your pitch drop at the end of your point.
@@ -100,7 +100,7 @@ src:
 
 ## t-interview | work | How do I do well in a job interview?
 q: job interview; interview; interviewing; hiring; recruiter; job application; tell me about yourself interview
-n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual
+n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual, vve-r-interview-questions
 b: Prepare stories, not just answers. Pick three or four from your work with real stakes, and shape them Vinh's way: start at the moment of tension, give one clear point, then link it to the job. Vanessa suggests a short, hooky logline for "Tell me about yourself" and her Triple Threat for the first seconds: hands visible, Launch Stance and good eye contact. Nervous? Chase's reframe is "I'm excited", not "calm down". End by asking a real question about the team or the work.
 say: "One example: we were three weeks behind, so I split the project into two releases — and we shipped on time."
 tip: Practise your top stories aloud, and pause after the result so it lands.
