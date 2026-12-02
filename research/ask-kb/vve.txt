@@ -2022,7 +2022,7 @@ pc: rapport, care, needs
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk&t=0
 
-## vve-r-video-call-stamina | vve | presence | Worn out by video calls? Use a fixed opening line, sit back from the camera, and switch to audio if it lags
+## vve-r-video-call-stamina | vve | presence | Worn out by video calls? Use a fixed opener, sit back, and switch to audio if it lags
 a: zoom fatigue; tired after video calls; back to back zoom calls; video call stamina; awkward start to video calls; lag on video calls; remote work exhaustion
 s: Vanessa explains why video calls drain you. They feel casual, but your brain treats them as real social contact. A face close to the lens feels like it's in your intimate space. A delay of about a second puts your face and words out of sync, which reads as less friendly. And you can only see part of someone, so reading them is harder work. Her fixes: sit back so they see your shoulders, switch to audio if the lag is bad, and start every call with the same automatic opener so the clunky first minute takes no energy.
 d: How to say it: say your opener the moment the video connects, warmly and on autopilot, then follow with a warm-up question better than 'How are you?'
