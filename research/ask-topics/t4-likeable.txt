@@ -1,6 +1,6 @@
 ## t-likeable | likeability | How do I be more likeable?
 q: likeable; likable; more likeable; people like me; be liked; liked more; why dont people like me; make people like me; win people over; attractive personality
-n: all-warmth-first, all-assume-liked, all-liking-gap, vve-signal-liking, ch-interesting, all-follow-ups, vve-highlighter
+n: all-warmth-first, all-assume-liked, all-liking-gap, vve-signal-liking, ch-interesting, all-follow-ups, vve-highlighter, vve-r-charm-cues
 b: Be warm first, be curious, and let people know you like them. Vanessa's research says people judge warmth before competence, and the "liking gap" means they already like you more than you think — so walk in assuming you're liked and you'll relax. Signal it back: a real smile, using their name, and saying what you enjoyed. Ask follow-up questions; studies show people who ask more of them are liked more. Chase's aim is to leave people feeling interesting. Vinh's angle is generosity: give a bit more energy than feels necessary.
 say: "I really enjoyed hearing about that — you explain it so well."
 tip: Mean it, smile with your eyes, and say it slightly slower than your normal pace so it lands.
@@ -10,7 +10,7 @@ src: Fiske et al. 2007 · Boothby et al. 2018 · Huang et al. 2017
 
 ## t-charisma | likeability | How do I become more charismatic?
 q: charisma; charismatic; magnetic; presence; aura; warmth and competence; warm and competent; how to be magnetic; stand out
-n: vve-charisma, vve-cue-cycle, vg-presence, vve-charisma-cues, vve-power-cues, all-voice-competence, ch-display
+n: vve-charisma, vve-cue-cycle, vg-presence, vve-charisma-cues, vve-power-cues, all-voice-competence, ch-display, vve-r-charm-cues
 b: Charisma is warmth plus competence, shown at the same time. Vanessa's research is that the most charismatic people balance the two — they seem both trustworthy and capable. Warmth cues: a real smile, a head tilt, nodding, open palms. Competence cues: steady eye contact, standing tall, a calm voice that drops at the end of statements. Vinh adds presence, which for him means stillness — no swaying or fiddling — plus a face that shows what you feel. Chase's point is that calm, unhurried movement reads as confidence on its own.
 say: "Tell me more — I want to understand how you did that."
 tip: Steady eye contact, a warm smile, and land your statements with a downward tone.

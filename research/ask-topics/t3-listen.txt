@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.
@@ -70,7 +70,7 @@ src: Before We Forget How to Connect ch. 19, 27–28 · Conversation, Level 1
 
 ## t-upset | tough | Someone is upset — what do I say?
 q: upset; someone is upset; crying; sad friend; emotional; they are stressed; comfort someone; what to say to someone upset; console
-n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace
+n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening
 b: Lead with presence, not solutions. Vinh says ask yourself "what might they be feeling or needing?", then name it gently as a question. Vanessa's research-backed point is to acknowledge the feeling rather than smooth it over — never "calm down" or "it's not that bad". Ask before fixing: do they want ideas, or just someone to listen? And watch Vinh's listening traps — advice, one-upping, or "that happened to me too" can all wait. Three follow-up questions before anything about you is a good guide.
 say: "That sounds really hard. Do you want ideas, or do you just want me to listen?"
 tip: Drop your volume, slow your pace, and sit with the silence after you ask. Don't rush to fill it.
@@ -90,7 +90,7 @@ src: Conversation, Level 2 · Before We Forget How to Connect ch. 4
 
 ## t-support | tough | How do I support someone going through something hard?
 q: support someone; grief; grieving; hard time; struggling friend; bad news; diagnosis; lost their job; break up; hardship; going through a lot
-n: all-six-needs, vve-fears, vve-believe, vg-undercurrent, vg-traps
+n: all-six-needs, vve-fears, vve-believe, vg-undercurrent, vg-traps, vve-r-dream-builder
 b: Acknowledge the weight before anything else. Chase's "hardship" need is a listening prompt here: people going through something often quietly wonder whether anyone sees how hard it's been. So say that you see it, then pause. Vanessa says make it safe to share fears without being judged, and later, if they're facing a scary step, four words help: "I believe in you." Vinh's listening traps matter most now — skip the advice, the comparisons and the silver linings unless they ask. Practical help, offered specifically, beats "let me know if you need anything".
 say: "That's a lot to carry. I'm here — can I bring dinner round on Thursday?"
 tip: Speak slowly and softly, keep the same warm tone through the hard part, and let silence be okay.

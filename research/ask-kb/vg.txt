@@ -5,7 +5,7 @@ d: The book has four parts: vocal skills (tonality, rate, melody, volume, pause)
 u: Pick Giang on the Teacher chips when you want delivery-first lines.
 r: vg-delivery, vg-instrument, vg-practical-magic
 f: Why does delivery matter so much? || What is the voice as an instrument?
-src: Before We Forget How to Connect, contents || https://vinhgiang.com/before-we-forget-how-to-connect Vinh's book page
+src: Before We Forget How to Connect, contents || https://vinhgiang.com/before-we-forget-how-to-connect Vinh's book page || Vinh Giang (YouTube) https://www.youtube.com/watch?v=CYrlUeqjBDs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iauOCCcke7Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=J9ksyoJauFQ
 
 ## vg-delivery | vg | ideas | Delivery is influence
 a: how you say it; delivery; ideas ignored; nobody listens to me; influence
@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -70,7 +70,7 @@ d: With a quiet person, match their volume first so they relax. For a greeting, 
 u: Ask a friend: "Where does my voice sit on a 1–10 scale?"
 r: vg-generosity-energy, vg-match-mirror-lead
 f: What is generosity of energy? || What is Match, Mirror and Lead?
-src: Before We Forget How to Connect ch. 6
+src: Before We Forget How to Connect ch. 6 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Pom6rLun57I
 
 ## vg-pause | vg | voice | The pause: replace the filler
 g: pause; filler words; power pause
@@ -973,7 +973,7 @@ s: Most people can only speak fast by mumbling, says Vinh. His drill is three to
 u: Pick one tongue twister and say it slowly five times, then a little faster each time.
 r: vg-rate, vg-m-overarticulate
 f: I talk too fast or ramble || How do I speak more clearly?
-src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=cAn2Wq9p_XE&t=395
+src: Vinh Giang (YouTube), Jul 2025 https://www.youtube.com/watch?v=cAn2Wq9p_XE&t=395 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=TV3NQ49vwtQ
 
 ## vg-m-playful-questions | vg | openers | Lighter, more curious questions
 a: boring small talk; how are you; yes or no answers; be more playful; conversation dies; questions for colleagues
@@ -1101,7 +1101,7 @@ d: Use the gentler steps first. With a boss or in a tense setting, 'Can I add on
 u: Practise your own 'just quickly' sentence out loud once so it comes out steady when you need it.
 r: vg-m-interrupted-kindly, vg-hard-to-interrupt
 f: I keep getting interrupted || How do I get away from someone who won't stop talking?
-src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=_NY-Mw97UsU&t=394
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=_NY-Mw97UsU&t=394 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=mvfUI912_N0
 
 ## vg-m-too-close | vg | body | Someone standing too close? Hold a drink and step back
 a: someone stands too close; invades my personal space; awkward at networking events; don't know what to do with my hands; get some space
@@ -1135,7 +1135,7 @@ s: Vinh says that when you claim a quality like being a risk taker, the intervie
 u: Pick the quality the role needs most and write a four-sentence story that shows it, ending with why it makes you a good fit.
 r: vve-m-trait-stories, vg-story-bank
 f: How do I do well in a job interview? || How do I talk about myself without bragging?
-src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=0siE31sqz0Q&t=91
+src: Vinh Giang (YouTube), May 2024 https://www.youtube.com/watch?v=xJBLuSHpPL0&t=121 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=0siE31sqz0Q&t=91 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m9-fUdrHfbs
 
 ## vg-m-list-answer | vg | practice | Buy thinking time by answering in a list
 a: put on the spot; blank when asked a question; need time to think; can't organise my answer; ramble
@@ -1192,7 +1192,7 @@ d: Use the skip-ahead trick only when you're stuck. If you meant to follow an or
 u: Cut your next talk down to one page of bullets, and practise pausing and glancing at it without saying sorry.
 r: vg-m-small-slips, vg-m-rehearse-three-ways
 f: How do I speak in front of a group? || Nerves before a big moment
-src: Vinh Giang (YouTube), Dec 2022 https://www.youtube.com/watch?v=OaZLfgPkL0U&t=62
+src: Vinh Giang (YouTube), Dec 2022 https://www.youtube.com/watch?v=OaZLfgPkL0U&t=62 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=31lPzH5IFJM
 
 ## vg-m-mic-volume | vg | voice | Wearing a mic? Don't drop your volume
 a: speaking with a microphone; voice gets quiet on stage; lapel mic; sound confident on stage; volume with a mic
@@ -1475,4 +1475,64 @@ r: vve-prepare-topics, vg-ford, vve-how-are-you
 f: What are good questions to ask? || How do I start a conversation?
 pc: rapport, words
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=BddvcGLVnR8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=B7rQmzXj6tc
+
+## vg-r-analogy-first | vg | story | Explaining something complex? Lead with a simple picture, add detail if asked
+a: explain complex ideas; too technical; jargon; people glaze over when I explain; simplify my explanation; explain my job; complicated topic
+s: Vinh says analogies, metaphors and similes are one of the most useful tools for complex ideas because they cut the load on the listener. He used to describe his training to clients in technical terms and watched them get lost. Now he uses one picture: day one, people learn to play their instrument, the voice and body; day two, they learn to write great music, storytelling. If people want more depth, he gives it to them next.
+d: How to say it: start with the plain picture, check it lands, then offer the detail. Let the listener ask for complexity rather than handing it all over at once.
+e: Try saying: "Think of it like…" || Try saying: "In short, we do two things. Want me to go into either one?"
+u: Pick one thing about your work that people find confusing and write a one-sentence analogy for it.
+r: vg-m-ccc, vg-m-check-level, vg-m-numbers-context
+f: How do I explain things clearly? || How do I stop rambling?
+pc: words, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Mfx9mU_wI64&t=0
+
+## vg-r-legato | vg | voice | Words getting stuck when you talk fast? Slow down and link your words together
+a: words get stuck; trip over my words; speak too fast and stumble; choppy speech; speech doesn't flow; legato; staccato; stammer when excited
+s: Vinh hears a common cause: trying to speak as fast as you think, when the mind runs far ahead of the mouth. First, slow the thinking down. Second, slow your rate of speech. Third, speak in legato. In music, staccato notes are separate and legato notes are joined. Choppy speech sounds like separate notes, so link each word into the next as one smooth line. In a coaching session, one sentence said this way made an instant difference.
+d: How to say it: practise one ordinary sentence, like your greeting, joined up as one smooth phrase, then use it in real talk. If stuttering is persistent, a speech therapist is the right person to see.
+e: Try saying, as one joined line: "Really good to see you, how have you been?"
+u: Say one sentence three times today: choppy, then slower, then fully linked.
+r: vg-m-breath-then-speak, vg-m-tongue-twisters, vg-instrument
+f: How do I slow down when I talk? || How do I stop mumbling?
+pc: voice, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0
+
+## vg-r-prepared-question | vg | openers | Got a few minutes with someone you admire? Do your homework and bring one sharp question
+a: meeting someone successful; 15 minutes with an expert; what to ask a mentor; coffee with someone senior; don't waste their time; informational interview questions
+s: Vinh's most painful lesson: he finally got 15 minutes with a property investor he admired, opened with 'What are the top three things I should know?' and the man ended the meeting. Vinh was angry for months before he saw the point. A generic question tells a busy person you haven't done the work. Read what they've written or said, learn the basics yourself, then ask something only they can answer. Your question shows how far along you are and how much you want it.
+d: How to say it: show briefly what you already know, then ask about the specific gap. It respects their time and makes a second meeting more likely.
+e: Try saying: "I've read your interviews and tried X. Where I'm stuck is Y. What would you do?"
+u: Before your next meeting with someone senior, write one question you couldn't answer by searching online.
+r: vg-m-pragmatic-mentors, vg-m-pick-three
+f: How do I find a mentor? || How do I ask better questions?
+pc: impressions, rapport, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=NoNDbp3ts04&t=0
+
+## vg-r-eq-listening | vg | listening | Want more emotional intelligence? Listen with your eyes too, and apologise when you see you've hurt someone
+a: emotional intelligence; improve my EQ; I hurt people without noticing; read the room better; situational awareness; tone deaf; notice when someone is upset
+s: Vinh's way into emotional intelligence is listening more closely. Listen with your ears, and also with your eyes and your attention: the tone of voice, the face, how they build their sentences, the words they pick. That's how you notice when something you said landed badly, even when they don't say so. Then don't keep talking. Name it gently and apologise. Most people who hurt others don't realise they've done it.
+d: How to say it: name what you noticed, not what they feel, and keep the apology short and sincere. Then let them answer.
+e: Try saying: "I think what I just said came out wrong. I'm sorry, I didn't mean to hurt you." || Try saying: "You went a bit quiet just then. Did that land badly?"
+u: In your next conversation, watch the other person's face for the moment their expression changes.
+r: vg-m-ccc, vve-m-name-it-precisely
+f: How do I read someone's mood? || How do I apologise well?
+pc: emotion, face, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=-yoEl1Zd-lo&t=0
+
+## vg-r-shaky-voice | vg | confidence | Voice shakes when you present? Release the tension: breathe, yawn, loosen your tongue and mouth, then add volume
+a: voice shakes when I present; trembling voice; shaky voice in meetings; nervous voice; voice wobbles on stage; tense when presenting
+s: Vinh shows why a voice shakes: clench your fist hard and it trembles. Pressure makes your body, face and voice tense up the same way. His routine before you go on: a few cycles of deep guided breathing to settle your body. A big audible yawn to loosen the vocal muscles. Circle your tongue around inside a closed mouth, 21 times each way. Say 'ee-oh' over and over for a minute to free up your face. Then speak with a little more volume than feels natural, which relaxes the rest.
+d: How to say it: do the routine somewhere private just before you speak, then open at a slightly fuller volume. A steady first sentence sets up the rest.
+e: Try saying, a notch louder than feels natural: "Good morning everyone, thanks for being here."
+u: Before your next presentation, do one yawn, the tongue circles and 'ee-oh' for a minute.
+r: vg-m-adrenaline, vg-m-excitement-label, vg-m-memory-lapse
+f: How do I calm nerves before a presentation? || How do I sound more confident?
+pc: voice, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Zus0ymdsKXQ&t=0

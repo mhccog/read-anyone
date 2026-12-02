@@ -1,6 +1,6 @@
 ## t-get-better | growth | How do I get better at talking to people?
 q: get better at talking; better at talking; improve social skills; social skills; communication skills; better communicator; improve communication; people skills; awkward; socially awkward
-n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence, vve-m-fresh-start
+n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence, vve-m-fresh-start, vve-r-carrot-or-stick
 b: Practise one small skill at a time, in low-stakes moments. Vinh's method: record a short "before" video, stretch by exaggerating one skill, then compare, and finish with "The one thing I need to work on is…". Expect the clunky stage — it feels unnatural before it feels normal. Chase says fix comfort before scripts, and set a tiny goal like learning one new thing in every conversation. Vanessa's game plan is to practise where you thrive first. Start with low-stakes people like a barista before conversations that matter.
 say: "Tell me more about that."
 tip: Pick one skill for the week, use it three times a day, and notice what changes.
@@ -70,7 +70,7 @@ src:
 
 ## t-good-news | listening | How do I respond when someone shares good news?
 q: good news; celebrate; congratulate; someone got promoted; they got engaged; respond to good news; share in excitement; promotion
-n: vve-dreambuilding, vg-three-followups, ch-display, vve-so-x, vve-awe
+n: vve-dreambuilding, vg-three-followups, ch-display, vve-so-x, vve-awe, vve-r-dream-builder
 b: Get excited with them and ask for the story. Research by Shelly Gable found that active, enthusiastic responses to good news strengthen relationships, while a flat "nice" quietly drains them. Vanessa's Dreambuilding: get excited, bring ideas, and check back later. Vinh's three-follow-ups rule fits perfectly: how did it happen, how did it feel, what's next? Chase's Display step is to let your face show it before you say a word. Then be easily impressed out loud: "You're so ___!"
 say: "That's amazing! How did you find out?"
 tip: Let your face light up first, then lift your pitch on the question.

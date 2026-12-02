@@ -60,7 +60,7 @@ src: Huang et al. 2017 · Before We Forget How to Connect ch. 23
 
 ## t-deeper | deeper | How do I go deeper and have meaningful conversations?
 q: go deeper; deep conversation; meaningful conversation; real conversation; beyond small talk; connect deeply; deep questions; intimate conversation; get to know someone
-n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story
+n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values
 b: Go one level deeper than feels comfortable, at their pace. Vanessa's Conversation Blueprint moves from easy facts, to goals and values, to the story someone tells about their life — and research shows people enjoy deep talk far more than they expect. Move up a level only when their answers get longer and warmer. Vinh's way in is to go first: share a high, a low and something random about yourself (his High, Low, Buffalo), with a real answer, and they'll usually match your depth. Chase agrees — openness invites openness.
 say: "What's something you're working towards right now that you actually care about?"
 tip: Slow down and soften your voice on the question, then give them a beat of silence to think.
@@ -90,7 +90,7 @@ src: Conversation, Levels 1–3
 
 ## t-interesting | story | How do I be more interesting?
 q: be interesting; more interesting; boring person; im boring; i have nothing interesting; interesting to talk to
-n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words, vve-m-red-apple, vg-m-live-a-story-worth-telling
+n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words, vve-m-red-apple, vg-m-live-a-story-worth-telling, vg-r-analogy-first
 b: The quickest way to be interesting is to be interested — Chase's aim is that the other person leaves feeling interesting. But it helps to have a few things ready to share too. Vinh suggests a "Story Bank" on your phone: whenever something moves you — frustration, surprise, pride — jot it down. Vanessa says arrive prepared with a couple of fresh stories and questions, and tease a good one ("Can I tell you something weird that happened?"). Drop the urge to impress; being relaxed and curious is more magnetic than being clever.
 say: "Can I tell you the strangest thing that happened to me this week?"
 tip: Lean in slightly and drop your volume a touch on the tease — it pulls people closer.

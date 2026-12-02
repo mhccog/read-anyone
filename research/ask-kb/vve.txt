@@ -158,7 +158,7 @@ s: The fourth magic phrase. When you spot a shared fact or feeling, say so. Simi
 u: Only when it's true — fake common ground backfires and fails the sincerity test.
 r: vve-thread-theory, vve-magic-phrases
 f: What is Thread Theory? || What if we have nothing in common?
-src: Conversation, Level 1 magic phrase 4
+src: Conversation, Level 1 magic phrase 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=vW6pIQlB39U
 
 ## vve-so-x | vve | warmth | "You're so ___!"
 a: youre so; be easily impressed; awe out loud; compliment
@@ -225,7 +225,7 @@ s: We like people who like us, and your signals are weaker than you think. Resea
 u: Say what you enjoyed — "I really enjoyed that" — when it's true.
 r: vve-attunement, all-liking-gap
 f: What is the liking gap? || How do I end a conversation?
-src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook
+src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0
 
 ## vve-prepare-topics | vve | smalltalk | Prepare your topics
 a: be interesting; prepare for event; what to say at a party
@@ -309,7 +309,7 @@ d: Vinh teaches a related idea, Match, Mirror and Lead: match their pace and vol
 u: Let it happen naturally; if you notice yourself copying, stop.
 r: vg-match-mirror-lead, ch-verbal-mirror, vve-warmth-cues
 f: What is Match, Mirror and Lead? || What is the verbal mirror?
-src: Conversation, Level 1 "Be a Mirror" || Cues ch. 4 || Chartrand & Bargh 1999, as cited in the handbook
+src: Conversation, Level 1 "Be a Mirror" || Cues ch. 4 || Chartrand & Bargh 1999, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=yuzChh8ZoyQ
 
 ## vve-at-ease | vve | confidence | Be at ease, not impressive
 a: trying to impress; impress people; be cool; show off
@@ -575,7 +575,7 @@ s: Your expectations of people shape how they behave around you. Listen for the 
 u: Before a meeting, decide one good thing you expect from the other person.
 r: vve-highlighter, all-assume-liked
 f: What is the Highlighter? || Do people like me more than I think?
-src: Captivate ch. 4
+src: Captivate ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0dlRscsw9FA
 
 ## vve-thread-theory | vve | smalltalk | Thread Theory
 g: Thread Theory; five whys
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -736,7 +736,7 @@ d: Vanessa's exercise: say "I hear you… I hear you… I hear you" slowly, abou
 u: Use it when you want someone to open up more.
 r: vve-warmth-cues, vve-head-tilt, vve-vocal-invitations
 f: What does a head tilt do? || What are vocal invitations?
-src: Cues ch. 4 || Conversation, Level 1
+src: Cues ch. 4 || Conversation, Level 1 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DWnusEeo7QI
 
 ## vve-head-tilt | vve | body | The head tilt
 g: head tilt
@@ -858,7 +858,7 @@ s: Research cited by Vanessa shows people expect deep talk to be more awkward th
 u: Swap "What do you do?" for "What's something you're working on that you actually care about?"
 r: vve-blueprint, vve-power-questions
 f: What is the Conversation Blueprint? || What are the nine power questions?
-src: Conversation research guide https://www.scienceofpeople.com/conversation-guide/ || Kardas, Kumar & Epley 2022, as cited in the handbook
+src: Conversation research guide https://www.scienceofpeople.com/conversation-guide/ || Kardas, Kumar & Epley 2022, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xoA-otbAB9Q
 
 ## vve-m-like-to-do | vve | openers | Ask "What do you like to do?"
 a: what do you like to do; better than what do you do; job question; small talk swap; word swap; micro swap
@@ -885,7 +885,7 @@ d: Ambivalent ties often run on habit, or on someone you're not sure is truly ha
 u: Tonight, write three names in each column, then plan one call to a heck-yes person.
 r: vve-friends, vve-m-one-uppers
 f: How do I make friends as an adult? || What if a friend always one-ups me?
-src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE
+src: The Dan Buettner Podcast, Sep 2025 https://www.youtube.com/watch?v=Bl-VYQbAbVE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Zu_EBPpGnk8&t=182
 
 ## vve-m-one-uppers | vve | tough | One-uppers and one-downers
 a: one upper; one upping; friend competes; not happy for me; frenemy; their bad news is always worse; share good news
@@ -975,7 +975,7 @@ d: Try going back to the same person to go deeper each time, or try new ones to 
 u: Pick one daily spot this week and aim for one exchange beyond "thanks".
 r: vve-m-social-reps, vve-social-game-plan
 f: How do I get better at small talk?
-src: Vanessa Van Edwards (YouTube), Oct 2020 https://www.youtube.com/watch?v=gf5STE2VJKI&t=386
+src: Vanessa Van Edwards (YouTube), Oct 2020 https://www.youtube.com/watch?v=gf5STE2VJKI&t=386 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dYayA4SLvRc
 
 ## vve-m-energy-shortlist | vve | tough | A short list of people who don't get your energy
 a: can't stop thinking about someone; people who underestimate me; overthinking at night; someone who doubted me; let go
@@ -1002,7 +1002,7 @@ d: Notice who you hesitate to tell good news to. That hesitation is information.
 u: Think of who you'd tell good news to first, and who you'd avoid. Spend more time with the first.
 r: vve-m-one-uppers, vve-m-relationship-audit
 f: Some of my friendships drain me. What do I do?
-src: The Unplanned Podcast, Mar 2025 https://www.youtube.com/watch?v=a-BhvjQ5r38&t=961
+src: The Unplanned Podcast, Mar 2025 https://www.youtube.com/watch?v=a-BhvjQ5r38&t=961 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=AxANkzkTiT4
 
 ## vve-m-face-at-rest | vve | body | Check what your face does at rest
 a: resting face; people think I'm angry; people think I'm sad; look bored when listening; neutral face; look unapproachable
@@ -1164,7 +1164,7 @@ d: Don't rush to level three. Hint at it once level two is going well, perhaps b
 u: On your next date, swap one basic question for "What excites you most in your life right now?"
 r: vve-archetypes, vve-go-deeper
 f: What do I say on a date? || How do I go deeper and have meaningful conversations?
-src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0
+src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE
 
 ## vve-m-year-end-questions | vve | deeper | Year-end questions to ask each other
 a: new year questions; new year's eve conversation; reflect on the year; year in review; dinner party questions
@@ -1515,7 +1515,7 @@ d: Science on havening is limited. Treat it as a comforting habit, not a treatme
 u: Before your next nerve-wracking moment, rub your forearm slowly for thirty seconds and notice your breathing.
 r: vve-m-stop-replace-thought, vg-m-adrenaline
 f: Nerves before a big moment || I get nervous meeting people
-src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=sUOLlq7-ZNE&t=72
+src: Vanessa Van Edwards (YouTube), Nov 2021 https://www.youtube.com/watch?v=sUOLlq7-ZNE&t=72 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=5FXzJLhjw_w
 
 ## vve-m-end-mid-sentence | vve | practice | Beat the blank page: start with the easy bit, stop mid-sentence
 a: writer's block; blank page; can't start a speech; procrastinating on a presentation; stuck on a project
@@ -1597,7 +1597,7 @@ s: Vanessa's backup plan for someone who only gives short answers: after trying 
 u: With a quiet person, after two real attempts, ask 'What do you love talking about?' and follow their lead.
 r: vve-context-cues, vve-m-dont-click
 f: They seem bored || What do I do in an awkward silence?
-src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=QenVPLC-utM&t=18
+src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=QenVPLC-utM&t=18 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=H1iPjOi2DPc
 
 ## vve-m-first-question-good | vve | openers | Avoid the accidental negative: start with something good
 a: start a conversation; don't know what to say; apologising when I arrive; complain about traffic; set a positive tone
@@ -1809,7 +1809,7 @@ d: Keep it optional and light. Let people pass on a question without any fuss.
 u: Before your next meeting, pick one question or game from this list and tell the group the format in advance.
 r: vve-m-first-question-good, vve-friends
 f: How do I make friends? || How do I start a conversation?
-src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9IqbMERRIME
+src: Vanessa Van Edwards (YouTube), Nov 2018 https://www.youtube.com/watch?v=SZMg5JyL0fc&t=61 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9IqbMERRIME || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=bADmpoN1M8c
 
 ## vve-m-phone-hello-mood | vve | voice | On the phone, your mood is in your hello
 a: sound good on the phone; phone interview; call a client; sound friendly on calls; nervous at the start of a call; answer the phone well
@@ -1888,7 +1888,7 @@ r: vve-m-name-statement, vg-m-ask-for-the-floor, vve-m-five-minute-vocal-warmup
 f: How do I speak in front of a group? || How do I sound more confident?
 pc: eyes, voice, impressions
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oFBZPieX8Q4&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oFBZPieX8Q4&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=M3piy208LJ4
 
 ## vve-r-couple-questions | vve | deeper | Stuck talking logistics with your partner? Bring one new question to date night
 a: same conversations with my partner; only talk about logistics; couple conversation starters; deeper talk with my husband; date night questions; partner and I never really talk
@@ -1913,3 +1913,63 @@ f: How do I text better? || How do I keep in touch or reconnect with people?
 pc: words, rapport
 st: non
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Wnyb7AK9rOU&t=0
+
+## vve-r-core-values | vve | deeper | Know your five core values, and ask the people close to you for theirs
+a: core values; what are my values; what drives me; values exercise; understand my partner; understand a friend; why do they care so much about fairness
+s: Vanessa calls core values the beliefs that drive your choices. A friend who cares most about fairness keeps turns and bills even, so Vanessa makes a point of honouring that. Her exercise: read a list of values, write down only the ones that feel like you in practice, not in theory, then cut down to five. The test: if you went without it, could you relax? If not, it is probably core. Then ask the people in your life for their five, and check big decisions against your own list.
+d: How to say it: ask with curiosity, not as a quiz, and share yours first so it feels like a swap.
+e: Try saying: "I did a little values exercise. Want to swap top fives?" || Try saying: "What's something that drives you crazy when it's missing?"
+u: Write your top five today, then ask one close person for theirs this week.
+r: vve-primary-value, vve-m-relationship-audit
+f: How do I get to know someone deeply? || What is Primary Value?
+pc: needs, personality, rapport
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=_fNUQeZLGII&t=0
+
+## vve-r-failure-story | vve | presence | Asked about a time you failed? Share a real one, briefly, plus what you learned
+a: tell me about a time you failed; recent failure question; interview failure question; share a failure; talk about mistakes; vulnerability in interviews
+s: Vanessa prepares her answer to this question ahead of time. Use a real failure, because a fake or tidy one is easy to spot and real vulnerability is likeable. Make it one specific story, keep it to 30 seconds to a minute so it doesn't make the listener uneasy, and finish with your redemption: what you learned, how you grew, what you did differently. It shows you're human and that people can trust you to tell the truth.
+d: How to say it: tell the failure plainly without over-apologising, then shift your tone up a little for the lesson.
+e: Try saying: "Here's a real one. Last spring I…" || Try saying: "What I learned from it was…, and since then I…"
+u: Write a 30-second failure story with a one-line lesson before your next interview.
+r: vve-m-real-weakness, vg-m-story-as-evidence
+f: How do I answer "What's your greatest weakness?" || How do I answer "Tell me about yourself"?
+pc: impressions, rapport, words
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=_Ld25iULEMo&t=0
+
+## vve-r-dream-builder | vve | warmth | A friend shares an idea: be a dream builder, and ask whether they want support or problem-solving
+a: friend shares an idea; how to react to someone's plan; supportive friend; I always poke holes; dream killer; dream builder; encourage someone's idea; get honest feedback on my idea
+s: Vanessa sees two kinds of response to someone's idea. Dream builders cheer, get curious and offer help. Dream killers poke holes, and usually mean well: they're trying to protect you from a bad plan. When someone wants encouragement, add to the idea and ask questions. If you're not sure what they want, ask. And when you need your own idea stress-tested before you spend time or money on it, go to a natural critic on purpose and invite their toughest questions.
+d: How to say it: lead with real interest before any 'have you thought about…'. If you're the critic type, say up front which role you're playing.
+e: Try saying: "That's exciting, tell me more. What can I do to help?" || Try saying: "Do you want me to cheer you on right now, or help you problem-solve?" || Try saying: "I'm ready for your toughest questions. Poke holes in this."
+u: Next time someone shares a plan, ask one curious question before giving any advice.
+r: vve-m-subtle-drainers, vve-r-encouraging-listener
+f: How do I support a friend? || How do I give feedback kindly?
+pc: rapport, care, needs
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=JCInd9YWvl4&t=0
+
+## vve-r-charm-cues | vve | warmth | Want to come across as more charming? Slow your smile, echo their words, go one level deeper
+a: be more charming; charm cues; charismatic celebrities; savor smile; slow smile; signature move; come across as likeable on camera
+s: Breaking down Dwayne Johnson's charm, Vanessa picks out a few cues anyone can borrow. Soft, focused eye contact that shows you're listening. Gestures and facial expressions that match what you're saying. Digging past the surface instead of staying on small talk. A savor smile, one that takes about half a second to spread rather than switching on instantly. Echoing a few of the other person's own words back to them. And light, friendly contact like a high five or a handshake where it fits.
+d: How to say it: pick one cue and use it only when you mean it. A slow smile works because it's a real reaction to the person in front of you.
+e: Try saying: "Wait, you said 'chaotic but fun'. Tell me about the fun part."
+u: In your next conversation, let one smile build slowly instead of flashing it.
+r: vve-warmth-cues, vve-mirror, vve-go-deeper
+f: What are warmth cues? || How do I seem more confident and warm?
+pc: face, rapport, impressions
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=3xmPPyikp4A&t=0
+
+## vve-r-carrot-or-stick | vve | ideas | Struggling to stay motivated? Find out if you run on rewards or on consequences
+a: motivation; can't motivate myself; carrot or stick; rewards don't work on me; how to motivate my team; deadlines; motivate a colleague
+s: Vanessa thinks people lean one of two ways. Carrot people are driven by rewards; a threat actually shuts them down. Stick people shrug at rewards and move when something is at stake. Vanessa is firmly a carrot: promise her great chocolate for hitting a book deadline and she writes faster. Work out which you are, build the right kind of nudge into your own goals, and tell the people you work with what works on you. Then notice which kind each of your closest people is.
+d: How to say it: say it plainly and without embarrassment, as useful self-knowledge. When you ask others, keep it curious, not a test.
+e: Try saying: "Heads up, deadlines with a reward work far better on me than warnings." || Try saying: "What gets you moving more, something to look forward to or something at stake?"
+u: Set one small reward or one small consequence for a task you keep putting off, whichever fits you.
+r: vve-r-core-values, vve-primary-value
+f: What are my core values? || How do I understand what drives someone?
+pc: personality, needs, influence
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ghiVsB0SiHw&t=0
