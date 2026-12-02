@@ -1,6 +1,6 @@
 ## t-listening | listening | How do I become a better listener?
 q: better listener; listening; listen better; how to listen; active listening; bad listener; not listening; zoning out while listening
-n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story, vg-m-two-beats
+n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story, vg-m-two-beats, vve-r-listening-silence
 b: Good listening is mostly catching your own habits. Vinh lists five traps — judging, advising, one-upping, mind reading and daydreaming — and says spend a week just noticing which one is yours. To stop planning your reply while they talk, try his theatre game Last Word, Last Letter. Then show you're listening: Vanessa's slow nods and little "mm-hm… and then?" sounds invite more, and Chase says let your face react to the good bits. Finish with reflection: give back a key word they used, and let them go further.
 say: "Hang on — 'stuck'? Tell me more about that."
 tip: Repeat their word softly with a slight rise, then nod slowly and say nothing until they carry on.
@@ -20,7 +20,7 @@ src: DOAC 2026 (Chase) https://www.youtube.com/watch?v=9uSXOr-AdAU · Before We 
 
 ## t-talk-too-much | listening | I talk too much
 q: talk too much; i talk too much; monologue; ramble on; dominate conversations; over share; oversharing; dont let others talk; one upping; make it about me
-n: vve-verbal-catch, vg-traps, vg-three-followups, vg-boring, all-follow-ups, vg-m-count-three, vg-r-overtalker
+n: vve-verbal-catch, vg-traps, vg-three-followups, vg-boring, all-follow-ups, vg-m-count-three, vg-r-overtalker, vve-r-listening-silence
 b: Treat conversation like a game of catch. Vanessa's fix is simple: after your bit, toss it back with "How about you?" A good rule of thumb is to check in once you've talked for a minute or so. Vinh adds that the hidden culprit is often one-upping — hearing their story and reaching for a bigger one. When someone shares something with feeling, ask three follow-ups before you say anything about yourself. And when you do tell a story, cut the detours; know your point before you start.
 say: "Anyway — that's enough about me. What about you?"
 tip: Say it with a smile and a slight drop in pace, then genuinely turn your body towards them.

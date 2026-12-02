@@ -158,7 +158,7 @@ s: The fourth magic phrase. When you spot a shared fact or feeling, say so. Simi
 u: Only when it's true — fake common ground backfires and fails the sincerity test.
 r: vve-thread-theory, vve-magic-phrases
 f: What is Thread Theory? || What if we have nothing in common?
-src: Conversation, Level 1 magic phrase 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=vW6pIQlB39U
+src: Conversation, Level 1 magic phrase 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=vW6pIQlB39U || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=gYeQwvoBB34
 
 ## vve-so-x | vve | warmth | "You're so ___!"
 a: youre so; be easily impressed; awe out loud; compliment
@@ -200,7 +200,7 @@ s: When you run dry, use what's around you: the setting, the host, the event. "H
 u: Scan the room for one shared thing before you start.
 r: vve-treasure, all-awkward-silence
 f: What do I do in an awkward silence? || What is Hughes's FORK?
-src: Conversation, Level 1 "Never Run Out of Things to Say" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74
+src: Conversation, Level 1 "Never Run Out of Things to Say" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=xDWNTn-ttHM || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=q9V4hWVLj74 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Q2cfh8X9v8s
 
 ## vve-how-are-you | vve | smalltalk | Answering "How are you?"
 a: how are you; answer how are you; good thanks
@@ -601,7 +601,7 @@ s: Captivate's Decoder teaches the seven universal expressions (anger, contempt,
 u: If you see a flash of a feeling, respond to it gently: "Did that land oddly?"
 r: lo-lie-spotting, vg-visual-radar
 f: Can you spot liars from body language? || What is visual radar?
-src: Captivate ch. 6
+src: Captivate ch. 6 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=JfUZ6he0ZDw
 
 ## vve-speed-read | vve | ideas | Speed-Reading personality (Big Five)
 g: Big Five; Speed-Read
@@ -717,7 +717,7 @@ s: Show interest with your body: lean in a little, remove barriers between you (
 u: Clear the table between you and turn your whole body their way.
 r: vve-warmth-cues, vve-triple-threat
 f: What are warmth cues? || What is the Triple Threat?
-src: Cues ch. 3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=eOoCe3An4VE
+src: Cues ch. 3 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=eOoCe3An4VE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=9kdPmKnCrDk
 
 ## vve-warmth-cues | vve | body | Warmth cues
 g: warmth cues
@@ -726,7 +726,7 @@ s: Vanessa's warmth cues: a well-timed head tilt, a slow triple nod, a quick eye
 u: Pick one — the head tilt while listening is easiest — and practise it this week.
 r: vve-triple-nod, vve-head-tilt, vve-mirror
 f: What is the triple nod? || What does a head tilt do?
-src: Cues ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc
+src: Cues ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Q2cfh8X9v8s
 
 ## vve-triple-nod | vve | body | The slow triple nod
 g: triple nod; slow triple nod
@@ -834,7 +834,7 @@ s: Colours, props, backgrounds and photos also send warmth or competence signals
 u: Check your profile photo shows your hands or a real smile.
 r: vve-charisma, vg-video
 f: What does Vinh say about video calls? || What is charisma?
-src: Cues ch. 10 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=YPSo6DXOzs4
+src: Cues ch. 10 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=YPSo6DXOzs4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=-QGaV1E5hWc
 
 ## vve-curious-critical | vve | tough | Curious before critical
 a: curious before critical; frustrated with someone; annoyed; judge someone
@@ -1164,7 +1164,7 @@ d: Don't rush to level three. Hint at it once level two is going well, perhaps b
 u: On your next date, swap one basic question for "What excites you most in your life right now?"
 r: vve-archetypes, vve-go-deeper
 f: What do I say on a date? || How do I go deeper and have meaningful conversations?
-src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo
+src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ljcDFxKHjE0
 
 ## vve-m-year-end-questions | vve | deeper | Year-end questions to ask each other
 a: new year questions; new year's eve conversation; reflect on the year; year in review; dinner party questions
@@ -1269,7 +1269,7 @@ s: Vanessa names two mistakes. The first is choosing a mentor because they inspi
 u: Think of one person whose know-how you need, and work out one useful thing you could offer them before you ask.
 r: vve-m-expert-power
 f: How do I network without being fake? || How do I build relationships at work?
-src: Vanessa Van Edwards (YouTube), Jun 2024 https://www.youtube.com/watch?v=Etdw_cGawXs&t=22
+src: Vanessa Van Edwards (YouTube), Jun 2024 https://www.youtube.com/watch?v=Etdw_cGawXs&t=22 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=JfUZ6he0ZDw
 
 ## vve-m-expert-power | vve | presence | Become the go-to person for one useful skill
 a: stand out at work; get noticed by my boss; career growth; become valuable; be known for something; promotion
@@ -1900,7 +1900,7 @@ r: vve-m-date-levels, vve-m-friend-questions, vve-m-year-end-questions
 f: How do I talk better with my partner or family? || How do I go deeper?
 pc: rapport, emotion
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DSoLJvGmHfY&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=_YSp6PpeyZs
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DSoLJvGmHfY&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=_YSp6PpeyZs || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ljcDFxKHjE0
 
 ## vve-r-text-starters | vve | openers | Texts going stale, or haven't messaged a friend in ages? Better text openers
 a: what to text; boring texts; text conversation starters; reconnect with an old friend by text; haven't spoken in ages; what's up texts; texting a coworker
@@ -2020,7 +2020,7 @@ r: vve-m-relationship-audit, vg-m-pragmatic-mentors
 f: How do I build confidence? || How do I ask for help?
 pc: rapport, care, needs
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=7--8vdgNktk&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=YW_PoOFWFlo
 
 ## vve-r-video-call-stamina | vve | presence | Worn out by video calls? Use a fixed opener, sit back, and switch to audio if it lags
 a: zoom fatigue; tired after video calls; back to back zoom calls; video call stamina; awkward start to video calls; lag on video calls; remote work exhaustion
@@ -2405,3 +2405,87 @@ f: How do I make a good first impression? || How do I find a partner?
 pc: impressions, words, needs
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=T97sQLfcM3k&t=0
+
+## vve-r-pitch-panel | vve | presence | Pitching to investors? Enter with a smile and nod, get them involved, tell a story, know your numbers
+a: pitch to investors; pitch my business; shark tank; present to a panel; funding pitch; pitch to the board; sales presentation
+s: Vanessa's team coded hundreds of Shark Tank pitches. The entrepreneurs who did best made a warm entrance: they walked in, paused, smiled and nodded before starting. They made the pitch interactive, handing over the product or getting the panel to try something, because people engage more when they take part. They told a story that put the customer into the narrative instead of reciting features. They spoke with vocal power and warmth, varying their voice rather than droning. And the biggest deal-breaker was shaky maths: when the numbers wobbled, trust went with them.
+d: How to say it: open with a brief pause and a smile before your first line, then hand them something to hold or try early on.
+e: Try saying: "Before I explain, try this yourself." || Try saying: "Let me tell you about the first customer who used it."
+u: For your next pitch, add one moment where the audience does something, and rehearse your key numbers out loud.
+r: vve-m-name-statement, vve-vocal-power, vve-r-intro-invites-how
+f: How do I give a great presentation? || How do I persuade people?
+pc: influence, voice, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MKmJMurOaH4&t=0
+
+## vve-r-memorable-toast | vve | story | Giving a toast? Open with a hook about them, add a playful intro, then tell one to three stories
+a: give a wedding toast; best man speech; maid of honour speech; birthday toast; anniversary speech; what to say in a toast; nervous about a toast
+s: Vanessa's toast formula. A toast is a gift, so don't open with 'I'm the bride's brother'. Open with a hook about them, like 'Today you'll learn three things you never knew about the groom.' Then give your background with a playful twist, for example 'I was her college roommate and her partner in crime.' Next come one to three short stories on a theme, depending on how much time you have. Tell a little story rather than just stating a fact, because people laugh at stories and remember them. If a story might make them blush, check with them first, and leave exes out. Swap tired superlatives like 'the nicest' for a fresh comparison. And don't apologise for nerves or anything else; it pulls attention onto you instead of the couple.
+d: How to say it: stand tall, pause after the hook so people settle, and raise your glass on the last line.
+e: Try saying: "Tonight you're going to learn three things you never knew about Sam." || Try saying: "I was her roommate at university, and also the reason she got into so much trouble."
+u: Draft a toast for someone you love using a hook, a playful intro and one short story.
+r: vg-r-toast-ladder, vg-storytelling, vve-r-one-word-story
+f: How do I tell a good story? || How do I speak in front of a group?
+pc: rapport, care, words
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0VHZeYp3TCo&t=0
+
+## vve-r-profile-photo | vve | presence | Choosing a profile photo? Show your eyes, face the camera fully, and include a hint of what you love doing
+a: best profile picture; dating app photo; linkedin photo; what makes a good photo; profile pic tips; headshot; how to look approachable in photos
+s: Vanessa's lab compared highly rated and low-rated photos from a rating website, and research shows that small changes in a photo of the same person shift how trustworthy or likeable they seem. What helped: let people see your eyes, because sunglasses, and to a lesser degree hats, made people seem distant, since we connect through eye contact. Face the camera squarely rather than angling away; facing someone head-on is a quiet signal of respect and attention. And add context. Photos with a bit of story, like hiking, cooking or travelling, did better than plain posed shots, because they give people something to connect with and talk about.
+d: How to say it: choose a photo with a real smile, clear eyes and your body turned towards the camera, doing something you'd happily chat about.
+e: Try saying, as a caption: "Happiest halfway up a hill with a flask of tea."
+u: Check your main profile photo: are your eyes visible, are you facing the camera, and is there a hint of something you love?
+r: vve-imagery, vve-r-dating-profile, vve-m-video-first-impression
+f: How do I make a good first impression? || How do I come across as approachable?
+pc: appearance, impressions, eyes
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=-QGaV1E5hWc&t=0
+
+## vve-r-social-saves | vve | tough | Made an awkward social slip? Say 'nice to see you', own it with light humour, apologise quickly and move on
+a: awkward moment; embarrassed myself; forgot their name; put my foot in my mouth; laughed at a joke I didn't get; we've met before; social fail
+s: Vanessa's quick saves for common awkward moments. Say 'Nice to see you' instead of 'Nice to meet you', so it works whether or not you've met before. If you laughed at a joke you didn't hear and someone asks what you thought, own it with humour: admit you were laughing to seem friendly. If someone knows your name and you've forgotten theirs, 'nice to see you' buys time, or ask to swap contact details again. With a friend, agree a signal beforehand: if you introduce them first, it means you've forgotten the name, so they ask for it. If you put your foot in your mouth, apologise quickly, add a light line and move the conversation along. And if you pretended to know something, just admit it and ask.
+d: How to say it: keep the apology short and warm, laugh at yourself, then change the subject. Lingering makes it more awkward.
+e: Try saying: "Nice to see you!" || Try saying: "Oh my goodness, I'm so sorry. I think I need more coffee." || Try saying: "Have you met my friend Danielle?"
+u: Swap 'nice to meet you' for 'nice to see you' this week, and agree a name-rescue signal with a friend.
+r: vve-name-game, vve-m-repair-first-impression, vve-humour
+f: How do I remember names? || How do I recover from an awkward moment?
+pc: impressions, rapport, stress
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y1SDB0sjABQ&t=0
+
+## vve-r-listening-silence | vve | listening | Jump in the moment someone stops, or before? Try a day of only listening to get comfortable with pauses
+a: I interrupt people; scared of awkward silence; I talk too much; planning what to say while they talk; become a better listener; can't stop interrupting
+s: A friend once told Vanessa she was an interrupter. It stung, but she knew why: she was terrified of awkward silences, so she jumped in the moment someone paused, often before they'd finished. That also meant she was busy planning her next line instead of listening. Her fix was a 'vow of silence'. For a day, or even a week, she didn't talk, write or text, but still went to her usual meetings and events and simply listened. She found people told her remarkable things, and that letting someone feel heard is a bigger gift than any clever story or comeback. She now does it every year. A shorter version works too: one conversation where you only listen.
+d: How to say it: when they stop, count two beats before you speak. Often they'll keep going with the most interesting part.
+e: Try saying, after a pause: "Tell me more." || Try saying: "Sorry, I cut you off. Go on."
+u: Pick one conversation this week where you only listen and ask short follow-ups, and notice what you hear.
+r: vve-tell-me-more, vve-interruptions, vve-r-encouraging-listener
+f: How do I become a better listener? || How do I stop talking too much?
+pc: rapport, care, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=QDTi1AdP1pQ&t=0
+
+## vve-r-boss-bad-mood | vve | tough | Boss in a bad mood? Don't catch it, treat it as temporary, and steer towards what's next
+a: boss in a bad mood; manager is grumpy; tense office; moody boss; managing up; boss stressed and snappy; bad atmosphere at work
+s: Vanessa points to research showing a leader's mood spreads through a team. Her steps for 'managing up' when your boss is in a funk start with not catching it: notice the shift, ground yourself, and remember how you want to leave work today. Next, keep things hopeful and short-term. Treat the mood as a passing blip rather than a catastrophe, and offer to come back later. Then get future-focused: mention progress, upcoming goals or something good on the horizon, even in a quick email. A little humour or a warm smile can help too. In one job she started 'puppy time', five minutes of puppy videos for the office when her boss came in frazzled.
+d: How to say it: stay calm and light. Offer to revisit things later rather than pushing an issue while they're stressed.
+e: Try saying: "No worries on this one. I can come back to you this afternoon." || Try saying: "Quick good news: we're ahead on the launch."
+u: Next time someone above you is in a mood, check in with yourself first, then offer one hopeful, forward-looking line.
+r: vve-m-work-with-boss-traits, vg-r-intense-talker, vve-vips
+f: How do I deal with a difficult boss? || How do I handle a stressed colleague?
+pc: emotion, stress, conflict, influence
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=3eDjA63uK84&t=0
+
+## vve-r-set-intention | vve | openers | Dreading small talk at an event? Set one intention on the way, then start your approach with a smile
+a: nervous before a party; what to talk about at an event; meeting the in-laws; networking event nerves; make conversation with anyone; awkward lulls
+s: Vanessa says the best conversationalists set an intention before they arrive. Decide what you want to bring to the event and get from it: new business, meeting someone, learning something, or simply having a laugh. She does this in the car on the way, and it gives your conversations direction and fewer awkward lulls. Then remember that the first impression starts with the approach, before you speak: hands visible and out of your pockets, shoulders down and back rather than hunched, and a smile, which works as your real opening line.
+d: How to say it: say your intention to yourself in one sentence before you walk in, then let it guide which questions you ask.
+e: Try saying, to yourself: "Tonight I just want to laugh and meet one new person." || Try saying: "Hi, I'm Sam. How do you know the host?"
+u: Before your next event, set one intention on the way there.
+r: vve-social-game-plan, vve-warmth-cues, vve-r-conference-plan
+f: How do I start a conversation with a stranger? || How do I feel less nervous at parties?
+pc: impressions, body, needs
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=PMmnPpjtU7c&t=0

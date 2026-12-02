@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -152,7 +152,7 @@ s: Learning goes from not knowing you're bad, to knowing you're bad, to clunky a
 u: When a new habit feels weird, tell yourself "unfamiliar, not fake".
 r: vg-practice, vg-instrument
 f: How should I practise? || What is Practical Magic?
-src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=vXVVkft87E8
+src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=vXVVkft87E8 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GzpOWuNfDi4
 
 ## vg-practical-magic | vg | practice | Practical Magic: Look Back, Stretch, Compare
 g: Practical Magic; The One Thing
@@ -273,7 +273,7 @@ s: Vinh calls listening the bigger half of connection. At the end of a conversat
 u: After your next conversation, answer that question in one line.
 r: vg-traps, vg-reflection, ch-heard-seen
 f: What are the five listening traps? || How do I reflect what I heard?
-src: Before We Forget How to Connect ch. 24 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=tiiZ8qgYpoM
+src: Before We Forget How to Connect ch. 24 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=tiiZ8qgYpoM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=avJNqDafWrs
 
 ## vg-traps | vg | listening | Name your trap: five passive listening traps
 g: listening traps
@@ -477,7 +477,7 @@ s: If you rehearse sitting down, reading flatly from a script, that is how you'l
 u: Rehearse your opening line standing up, at full energy, ten times.
 r: vg-practical-magic, vg-m-clean-thinking
 f: How do I practise? || How do I speak with more presence?
-src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_n23PZRevIk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=WrFQC8j7SNk
+src: BigDeal with Codie Sanchez, Nov 2026 https://www.youtube.com/watch?v=zGAngsNti60 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=6bfzfEHi_iU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_n23PZRevIk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=WrFQC8j7SNk || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7hdmKgd4Z0o
 
 ## vg-m-vocal-image | vg | voice | Your vocal image is earned
 a: vocal image; first impression voice; sound competent; image; how i come across
@@ -573,7 +573,7 @@ s: Vinh separates aspirational mentors (famous names who inspire you) from pragm
 u: Name one person a step or two ahead of you in a skill you want, and send them one specific question this week.
 r: vg-m-pick-three
 f: How do I practise these skills?
-src: Mamak Sessions Podcast, Nov 2023 https://www.youtube.com/watch?v=_He5Ct1hdeM&t=660
+src: Mamak Sessions Podcast, Nov 2023 https://www.youtube.com/watch?v=_He5Ct1hdeM&t=660 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=8GJ9gHT0i10
 
 ## vg-m-camera-room | vg | voice | On camera, speak to a room of 10 to 20
 a: video calls; zoom energy; sound flat on camera; online meetings; camera presence; webinar
@@ -702,7 +702,7 @@ d: To level up, read with a pen held across your mouth, which makes your lips an
 u: Read one page aloud tonight, over-moving your mouth on every word.
 r: vg-instrument, vg-m-vocal-image
 f: How do I sound more confident? || My voice is too quiet
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=702 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=702 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=mfjbSKP9Rac
 
 ## vg-m-vocal-archetypes | vg | voice | Four voices: motivator, educator, coach, friend
 a: sound the same all the time; people don't take me seriously; people find me intimidating; boring speaker; adapt my voice; sound fake changing voice
@@ -819,7 +819,7 @@ d: Separating sound, sight and words shows habits you'd miss watching normally. 
 u: Record five minutes today and do the listen-only pass tomorrow.
 r: vg-m-pick-three, vg-practical-magic
 f: How do I stop saying "um"? || How do I get better at talking to people?
-src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=jv7CHnxEFTk&t=554
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=jv7CHnxEFTk&t=554 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=k5ikiV7z-dQ
 
 ## vg-m-join-with-question | vg | groups | Join a conversation with a question
 a: can't get a word in; friends talk over me; too polite to join; don't know the topic; feel ignored in groups
@@ -999,7 +999,7 @@ d: This differs from his quick review after a conversation. That review is about
 u: Record five minutes on any topic today and put a reminder in to watch it tomorrow.
 r: vg-instrument, vg-m-review-right-after
 f: How do I practise these skills? || What should I practise every day?
-src: Vinh Giang (YouTube), May 2025 https://www.youtube.com/watch?v=U40qvUiefQo&t=40
+src: Vinh Giang (YouTube), May 2025 https://www.youtube.com/watch?v=U40qvUiefQo&t=40 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=-4GpHVeET8E
 
 ## vg-m-name-association | vg | groups | Make names stick with a wild picture
 a: remember names; forget names instantly; name memory trick; meeting lots of people; my name is hard to remember
@@ -1317,7 +1317,7 @@ d: One or two slips in twenty minutes are fine; it becomes a problem when the sa
 u: Watch five minutes of yourself speaking and note the one thing that pulls your attention from the message.
 r: vg-m-record-wait, vg-m-three-pass-review, vg-m-small-slips
 f: How do I improve my speaking? || I talk too fast or ramble
-src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=HSJvpP1X_q0&t=1018
+src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=HSJvpP1X_q0&t=1018 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=-4GpHVeET8E
 
 ## vg-m-quiet-voice-soft-palate | vg | voice | Speak quietly when unsure? Practise a louder volume in private
 a: my voice is quiet; speak up; low volume when nervous; nobody hears me; english is my second language and I speak softly; invisible in a room
@@ -1499,7 +1499,7 @@ r: vg-m-breath-then-speak, vg-m-tongue-twisters, vg-instrument
 f: How do I slow down when I talk? || How do I stop mumbling?
 pc: voice, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=PuaZVQiVrdU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=wdaUeBQMKPI
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=ID9zHdOOZV8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=PuaZVQiVrdU || Vinh Giang (YouTube) https://www.youtube.com/watch?v=wdaUeBQMKPI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Nm2gBR5LWkM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs
 
 ## vg-r-prepared-question | vg | openers | Got a few minutes with someone you admire? Do your homework and bring one sharp question
 a: meeting someone successful; 15 minutes with an expert; what to ask a mentor; coffee with someone senior; don't waste their time; informational interview questions
@@ -1607,7 +1607,7 @@ r: vg-r-three-words, vg-instrument, vg-m-vocal-image
 f: How do I change the way I sound? || Will people think I'm fake if I change?
 pc: personality, voice, impressions
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=08ZG8x1ru9I
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=08ZG8x1ru9I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=U7SnKsuvA9E
 
 ## vg-r-get-attention | vg | tough | Someone isn't paying attention when you need to talk? Say their name, pause, then thank them
 a: someone isn't listening to me; they're on their phone while I talk; get someone's attention; distracted colleague; need to raise something important; ignored when I speak
@@ -1715,7 +1715,7 @@ r: vg-pause, vg-tonality, vg-r-legato
 f: How do I sound more confident? || How do I get people to listen?
 pc: voice, words, influence
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2qVTN54hRV0&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2qVTN54hRV0&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fhnc7g_tETE
 
 ## vg-r-on-a-continuum | vg | confidence | Felt clumsy and rambly today? Everyone has off moments; aim to rise to it when it really counts
 a: I was so awkward today; bad at talking some days; I rambled; inconsistent communicator; good some days and bad others; why can't I always be articulate
@@ -1763,7 +1763,7 @@ r: vg-m-overarticulate, vg-r-show-dont-lecture
 f: How do I speak more clearly? || How do I sound more confident?
 pc: voice, background, impressions
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=hTmbH0W3EEQ&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=hTmbH0W3EEQ&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=mfjbSKP9Rac
 
 ## vg-r-kind-guess | vg | openers | Meeting someone new and stuck for words? Make a kind guess about them, framed as a question
 a: what to say when I meet someone; conversation starter with a stranger; first thing to say; break the ice; I don't know what to say to new people
@@ -1812,3 +1812,39 @@ f: How do I get honest feedback? || How do I handle disagreement?
 pc: influence, conflict, care
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=1mtniSaH2Ns&t=0
+
+## vg-r-hippo | vg | ideas | Does the boss's opinion always win? Watch for the 'HIPPO' and weigh advice by expertise, not pay
+a: highest paid person's opinion; boss always gets their way; meetings where nobody disagrees with the boss; taking advice from successful people; expert outside their field
+s: Vinh warns about the 'HIPPO', the highest paid person's opinion. In many groups, whatever that person says is treated as right. Vinh is one of the highest-paid people in his own circle, and he notices people assume he has answers to everything, even life problems that have nothing to do with communication. Doing well in one field doesn't make someone's advice outside it worth more. So weigh advice by whether the person really knows that area, and if you're the HIPPO, say openly where your expertise ends. People tend to trust you more when you do.
+d: How to say it: if you're senior, name the limits of your knowledge and invite others in before giving your view.
+e: Try saying: "This is outside my area, so take my view lightly. What do you all think?" || Try saying: "Who here has actually done this before?"
+u: In your next meeting, notice whether ideas are judged on their merit or on who said them.
+r: vg-r-challenge-network, vg-m-pragmatic-mentors, vve-r-better-meetings
+f: How do I run a better meeting? || How do I disagree with my boss?
+pc: influence, conflict
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=a0VNT5oAvEM&t=0
+
+## vg-r-honest-feedback | vg | practice | Everyone says 'great job'? Ask a better question, listen without defending, and get notes from someone with real expertise
+a: nobody gives me honest feedback; how did my presentation go; people only praise me; get real feedback; take criticism; defensive about feedback
+s: Vinh learned this early in his speaking career. After his first paid talk, the organiser told him it was amazing, and then said exactly the same to the next, much weaker speaker. Most people won't tell you the truth about how you come across, because they don't want to hurt you. Often the only note you'll get is 'maybe a bit fast'. And when we ask for feedback, we're often really asking for praise, so honest notes feel like a personal attack. His advice: when someone does give you feedback, just listen and thank them; don't defend. Instead of 'Any feedback?', ask something easier to answer honestly, like whether they think communication is an area you should work on. For real improvement, get notes from a coach or a workshop, where honest feedback is expected.
+d: How to say it: ask a specific, low-pressure question, then stay quiet and let them finish. Thank them even if it stings.
+e: Try saying: "Honestly, do you think communication is an area I should work on?" || Try saying: "Thank you. That's really useful. What else did you notice?"
+u: After your next talk, ask one person one specific question, and only listen and say thanks.
+r: vg-m-arena-feedback, vg-r-challenge-network, vg-m-three-pass-review
+f: How do I take feedback? || How do I get better at presenting?
+pc: conflict, stress, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Dq4s2jrT1iA&t=0
+
+## vg-r-dare-to-be-dull | vg | confidence | Frozen because it has to be perfect? 'Dare to be dull': let it be ordinary so you actually show up
+a: perfectionism; afraid of making mistakes; not good enough yet; scared to speak in front of peers; won't try until I'm ready; fear of looking foolish
+s: Vinh can speak calmly to 5,000 people, but speaking to 400 fellow professional speakers left him pacing, dry-mouthed and sweating. Wanting it to be perfect held him back from his best. It reminded him of his theatre coach's motto, 'dare to be dull'. Actors who wanted to be perfect sometimes never auditioned at all, because they didn't feel good enough yet. Daring to be dull isn't settling for boring. It's having the courage to try, even when it might be ordinary, whether that's a talk, a new role at work or telling someone how you feel. Afterwards, his peers were nothing but supportive; the harsh judges were all in his head.
+d: How to say it: give yourself permission out loud before you start. Aim to show up and connect, not to be flawless.
+e: Try saying, to yourself: "It doesn't have to be perfect. It just has to be real." || Try saying: "I'm still working this out, but here's my first go."
+u: Pick one thing you've been putting off until it's perfect, and do a deliberately ordinary first version this week.
+r: vg-r-bank-of-evidence, vg-r-on-a-continuum, vve-anti-perfect
+f: How do I calm nerves before a presentation? || How do I feel more confident?
+pc: stress, emotion, personality
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=_HlWnH4BGxQ&t=0

@@ -40,7 +40,7 @@ src: Conversation, Level 1 · The Behavior Ops Manual pp. 96–97
 
 ## t-silence | smalltalk | What do I do in an awkward silence?
 q: awkward silence; awkward pause; silence; conversation dies; conversation died; lull; dead air; it went quiet; uncomfortable silence
-n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork, vve-m-ask-what-you-love
+n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork, vve-m-ask-what-you-love, vve-r-listening-silence
 b: First, don't panic — a short silence feels far longer to you than to them. Vinh, the self-described "Pause Guy", says you don't have to fill a pause at all — a calm one makes you look composed. If it stretches, change lanes openly; Vanessa's line is "Totally shifting gears for a second…", which feels smooth rather than abrupt. Or pick up an earlier thread — something they mentioned in passing — or a FORK topic from Chase. Calling back to something they said earlier also shows you were really listening.
 say: "Going back to something you said earlier — how did the move go?"
 tip: Let the silence sit for one easy breath, smile, then speak a little slower than before.

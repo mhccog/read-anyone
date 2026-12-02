@@ -1,6 +1,6 @@
 ## t-get-better | growth | How do I get better at talking to people?
 q: get better at talking; better at talking; improve social skills; social skills; communication skills; better communicator; improve communication; people skills; awkward; socially awkward
-n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence, vve-m-fresh-start, vve-r-carrot-or-stick, vg-r-three-words, vg-r-neutral-ears, vg-r-habits-serve-you, vg-r-accent-feedback
+n: vg-practice, vg-competence-stages, vg-practical-magic, ch-one-new-thing, ch-acss, vve-social-game-plan, all-follow-ups, vve-m-social-reps, vg-m-cant-get-wrong, vg-m-try-on-styles, vg-m-say-it-again, vve-m-tell-them-the-question, vve-m-think-big-act-small, vve-m-end-mid-sentence, vve-m-fresh-start, vve-r-carrot-or-stick, vg-r-three-words, vg-r-neutral-ears, vg-r-habits-serve-you, vg-r-accent-feedback, vg-r-honest-feedback
 b: Practise one small skill at a time, in low-stakes moments. Vinh's method: record a short "before" video, stretch by exaggerating one skill, then compare, and finish with "The one thing I need to work on is…". Expect the clunky stage — it feels unnatural before it feels normal. Chase says fix comfort before scripts, and set a tiny goal like learning one new thing in every conversation. Vanessa's game plan is to practise where you thrive first. Start with low-stakes people like a barista before conversations that matter.
 say: "Tell me more about that."
 tip: Pick one skill for the week, use it three times a day, and notice what changes.
@@ -40,7 +40,7 @@ src:
 
 ## t-persuade | ethics | How do I persuade someone honestly?
 q: persuade; persuasion; convince; influence; get someone to agree; sell; sales; win an argument; change someones mind; get a yes
-n: ch-values-map, ch-their-words, ch-decision-style, vve-primary-value, vve-own-it, ch-objections, all-sincerity, vve-m-feeling-words
+n: ch-values-map, ch-their-words, ch-decision-style, vve-primary-value, vve-own-it, ch-objections, all-sincerity, vve-m-feeling-words, vve-r-pitch-panel
 b: Find out what matters to them, then show plainly how your idea serves it. Chase listens for the end goal behind what people want — often heard as "so I can finally…" — and speaks in their words so he's understood. Vanessa's Primary Value idea: people value different things (status, information, service, money), so offer what means something to them. Give a real reason; "because" makes requests feel fair. Answer doubts with the true picture. And accept no — if they'd feel steered knowing your full intent, it isn't honest.
 say: "You said you want to finally get your evenings back. This would save about five hours a week — does that help?"
 tip: Use their exact words, slow down on the benefit, and pause so they can respond.

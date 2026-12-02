@@ -30,7 +30,7 @@ src:
 
 ## t-feedback | tough | How do I give feedback?
 q: give feedback; feedback; criticism; criticise; tell someone they did badly; performance conversation; constructive criticism; correct someone
-n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay, vve-r-review-questions, vve-r-start-stop-continue, vg-r-challenge-network
+n: vve-feedback, vg-situation-not-person, vve-believe, vve-pygmalion, ch-plain-speech, vg-m-firm-friendly, vg-m-criticism, vg-m-feedback-sandwich, vve-m-awkward-truth, vg-m-feedback-with-care, vve-m-ai-roleplay, vve-r-review-questions, vve-r-start-stop-continue, vg-r-challenge-network, vg-r-honest-feedback
 b: Lead with belief, be specific, and aim at the work. Vanessa's approach: start by saying you believe in them, describe exactly what happened, then ask how you can help it not happen again. Research on "wise feedback" found notes framed around high standards and belief in the person were taken up far more. Vinh says keep it about the situation — "this report", not "you". Chase's plain-speech habit matters here: no hedging or burying the point; say it once, kindly and clearly. Expecting the best from people tends to bring it out.
 say: "I'm telling you this because I know you can hit a high bar — the intro needs to be shorter. How can I help?"
 tip: Keep your voice warm and level, say the main point once, then pause for their reply.
@@ -70,7 +70,7 @@ src:
 
 ## t-boss | work | How do I talk to my boss or someone important?
 q: boss; manager; senior people; important people; vip; ceo; executive; intimidating person; leadership; impress my boss
-n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first, vve-m-micromanager, vg-m-style-colours, vg-m-expert-shift-gears, vg-m-natural-breaks, vve-m-two-kinds-of-vip, vve-m-work-with-boss-traits, vg-r-senior-respect, vg-r-intense-talker
+n: vve-vips, vg-low-status, ch-authority, ch-acss, vve-high-stakes, all-voice-competence, ch-m-authority-not-rank, vg-m-headline-first, vve-m-micromanager, vg-m-style-colours, vg-m-expert-shift-gears, vg-m-natural-breaks, vve-m-two-kinds-of-vip, vve-m-work-with-boss-traits, vg-r-senior-respect, vg-r-intense-talker, vg-r-hippo, vve-r-boss-bad-mood
 b: Be calm, brief and genuinely curious. Vanessa's advice for VIPs is to skip the fan compliment and ask for their take on something real. Vinh says watch the low-status habits — over-apologising, shrinking your body, rushing — and start with a pause instead of "sorry". Chase sees authority as self-work: comfort first, then calm, gratitude and visible enjoyment of the moment. If you have an update, lead with the headline. And asking a senior person for advice tends to make you look more competent, not less.
 say: "Quick headline: the launch is on track. I'd love your take — what's the biggest risk you see?"
 tip: Lead with your conclusion, keep an unhurried pace, and hold eye contact as you finish.
@@ -80,7 +80,7 @@ src:
 
 ## t-difficult | tough | How do I deal with a difficult or annoying person?
 q: difficult person; annoying person; deal with difficult people; toxic person; hard to get along with; irritating; frustrating colleague; pet peeve
-n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns, vg-r-heartfelt-apology, vg-r-get-attention, vg-r-walls-down, vg-r-intense-talker, vve-r-good-gossip, vg-r-bad-news
+n: ch-people-are-reasons, vve-curious-critical, vve-nut-job, vve-disliked, vg-situation-not-person, all-six-needs, vve-m-platinum-rule, vg-m-complainer, vve-m-shared-goals, vve-m-close-talker, vve-m-dont-click, vve-m-ai-roleplay, vve-m-plan-vs-actual, vve-m-follow-their-gaze, vve-r-hurtful-patterns, vg-r-heartfelt-apology, vg-r-get-attention, vg-r-walls-down, vg-r-intense-talker, vve-r-good-gossip, vg-r-bad-news, vve-r-boss-bad-mood
 b: Get curious about what's driving them, then set limits where needed. Chase's view is that behaviour has reasons — people carry things and wear masks, so they aren't broken; something is driving them. His six needs make good listening prompts: are they after recognition, control, or acknowledgement of how hard it's been? Treat that as a guess, never a label. Vanessa's check: what explanation would you give if you'd done the same thing? If they're worried, name the fear and solve it together. And accept that not everyone will click with you.
 say: "I want this to work for both of us. What matters most to you here?"
 tip: Use a calm, slower voice and a neutral face, and let them finish before you respond.
@@ -90,7 +90,7 @@ src:
 
 ## t-apologise | tough | How do I apologise well (and stop over-apologising)?
 q: apologise; apologize; apology; say sorry; sorry; over apologising; i say sorry too much; made a mistake; messed up; my fault
-n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin, vg-m-apology-prefix, vg-r-eq-listening, vg-r-heartfelt-apology
+n: vg-low-status, vg-practice, ch-composure, ch-plain-speech, vve-anti-perfect, vve-franklin, vg-m-apology-prefix, vg-r-eq-listening, vg-r-heartfelt-apology, vve-r-social-saves
 b: Apologise once, properly, for real mistakes — and drop the reflex "sorry" everywhere else. Vinh lists over-apologising as a low-status habit that makes people take you less seriously; his swap is to start with a pause, not an apology, or to say "thank you" instead ("Thanks for waiting" rather than "Sorry I'm late"). Chase's composure point fits: grovelling is collapse. When you do need to apologise, name exactly what you did, how it affected them, and what you'll do now — then stop. Vanessa notes that owning a small flaw makes you easier to warm to, not weaker.
 say: "I got that wrong, and it cost you an evening. I've fixed it, and it won't happen again."
 tip: Say it slowly and plainly, with eye contact. One clear apology lands; three nervous ones don't.
