@@ -539,7 +539,7 @@ d: Unspent adrenaline also makes speakers pace the stage for no reason and talk 
 u: Before your next high-stakes moment, find a corridor and walk briskly for two minutes.
 r: vg-m-pause-clarify, vg-presence
 f: How do I calm my nerves before speaking?
-src: Vinh Giang (YouTube), Aug 2024 https://www.youtube.com/watch?v=6-shbSFc48E&t=1867 || Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=I8h2a2Pkzhs&t=135
+src: Vinh Giang (YouTube), Aug 2024 https://www.youtube.com/watch?v=6-shbSFc48E&t=1867 || Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=I8h2a2Pkzhs&t=135 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Edg54WnYqkE&t=251
 
 ## vg-m-para | vg | story | Answer with PARA: Point, Action, Result, Ask
 a: ramble when answering; structure an answer; explain a decision; work update; how to answer clearly; framework
@@ -702,7 +702,7 @@ d: To level up, read with a pen held across your mouth, which makes your lips an
 u: Read one page aloud tonight, over-moving your mouth on every word.
 r: vg-instrument, vg-m-vocal-image
 f: How do I sound more confident? || My voice is too quiet
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=702
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=702 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0
 
 ## vg-m-vocal-archetypes | vg | voice | Four voices: motivator, educator, coach, friend
 a: sound the same all the time; people don't take me seriously; people find me intimidating; boring speaker; adapt my voice; sound fake changing voice
@@ -1015,7 +1015,7 @@ s: Vinh treats vocal exercises like tuning a guitar before you play it. His rout
 u: Before your next important call, do one minute each of sirens, lip trills and a slow yawn.
 r: vg-melody, vg-m-breath-support, vg-instrument
 f: My voice is too quiet || How do I sound more confident?
-src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71
+src: Vinh Giang (YouTube), Apr 2025 https://www.youtube.com/watch?v=HT9_VxN8iSE&t=71 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=so9l8homNCE
 
 ## vg-m-grammar-check | vg | voice | Ask a speech pathologist for your top ten errors
 a: english is my second language; grammar mistakes when speaking; accent; non-native speaker; sound credible in english; tenses and plurals
@@ -1292,7 +1292,7 @@ s: Vinh describes a trap: people start a talk with good energy, then drift back 
 u: Record one minute and check whether the last word of each sentence has the same energy as the first.
 r: vg-melody, vg-m-count-three
 f: My voice is monotone || How do I sound more confident?
-src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=ivlWpYV9InA&t=0
+src: Vinh Giang (YouTube), Jun 2025 https://www.youtube.com/watch?v=ivlWpYV9InA&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=S5f0FKhPax0&t=122
 
 ## vg-m-hands-while-listening | vg | body | Not sure what to do with your hands while listening? Relax them
 a: awkward hands; don't know what to do with my hands; standing and listening; feel stiff in conversation; hands in a group
@@ -1336,3 +1336,97 @@ u: This week, do one small thing you've never done, then tell someone what you l
 r: vg-story-bank, vg-link, vg-m-three-peaks
 f: I have no good stories || I run out of things to say
 src: Vinh Giang (YouTube, guest on Raj Shamani's show), Nov 2026 https://www.youtube.com/watch?v=BPDUxSHZrGY&t=500
+
+## vg-r-colleague-openers | vg | openers | Nothing to say to people you see every day? Three easy openers
+a: nothing to say to coworkers; awkward lunch with colleagues; same people every day; how was your weekend good; small talk at work; colleagues silence; break room conversation
+s: Vinh says talk with colleagues stalls because you think they already know everything about you. Someone has to go first, so be the spark. He uses three openers. The headline: bring up something recent you saw or read and found interesting. The follow-up: ask how something they mentioned last time is going. The story opener: share one small moment from your week and how it made you feel, then hand it over by asking if anything like that has happened to them.
+d: How to say it: keep it light and short, then stop and let them in. Small, ordinary moments work better than big dramatic ones. To have material, save things you genuinely find interesting, and at the end of the day note one thing that moved you.
+e: Try saying: "Did any of you see that documentary about…?" || Try saying: "How's the sleep been since the baby arrived?" || Try saying: "You know what happened the other day? … Has that ever happened to you?"
+u: Tonight, write down one moment from today that made you feel something, and share it at work tomorrow.
+r: vg-threads, vve-last-time, vg-m-live-a-story-worth-telling
+f: How do I keep a conversation going? || I have no good stories
+pc: rapport, words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mHEnidEC-c&t=60
+
+## vg-r-topic-bridges | vg | smalltalk | Change the topic without seeming selfish: build a bridge
+a: change the subject; switch topics; bored of the topic; want to talk about something else; steer the conversation; topic change rude
+s: Vinh's way to move a chat somewhere new is to build on what they said rather than cut it off. First, satisfy their topic: ask a few genuine follow-up questions before you switch. Then cross with a bridge. A keyword bridge picks one word they used and links it to your topic. An emotion bridge links to the same feeling, even if the subject is completely different.
+d: How to say it: say "Yes, and…" and name their word or feeling out loud, so they can hear you building on them. If nobody picks up your new topic, let it go and hand the floor back.
+e: Try saying: "Yes, and when you said strategy, it made me think of chess…" || Try saying: "I know exactly that guilty feeling. I've been doing the same with…"
+u: Next time you want to change the subject, ask two more questions about theirs first, then bridge from one word they used.
+r: vve-transition, vg-yes-and, vg-threads
+f: How do I change the subject politely? || How do I keep a conversation going?
+pc: rapport, words, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mHEnidEC-c&t=669
+
+## vg-r-bring-in-the-quiet-one | vg | groups | Bring the quiet person into a group chat, even if you're quiet too
+a: someone hasn't spoken; include quiet people; group conversation left out; I'm the quiet one in the group; inclusive conversation; topic falling flat
+s: Vinh watches the table for two things. If nobody is taking up your topic, don't cling to it: hand the conversation over with an open question to everyone. If someone hasn't said much, ask them an open question by name. If you're the quiet one yourself, you can still do this for another quiet person, and when they finish they'll often turn the question back to you.
+d: How to say it: make it an easy, open question about the topic, not a spotlight on their silence.
+e: Try saying: "Has anyone else seen anything interesting this week?" || Try saying: "We haven't heard from Dan yet. Dan, what do you think?"
+u: In your next group chat, ask the person who has said least what they think.
+r: vg-entering-group, vg-m-join-with-question, vve-can-i-guess
+f: How do I join a group conversation? || I'm shy at parties
+pc: rapport, needs
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mHEnidEC-c&t=366
+
+## vg-r-play-cues | vg | warmth | Spot the cue that someone wants to play, then add to it
+a: be more playful; fun at work; banter; joke along; serious all the time; teasing; humour in conversation; work feels boring
+s: Vinh says a lot of fun is offered to us and we talk straight past it. Learn the play cues: the cheeky look of someone trying not to smile, an over-the-top comment, a put-on accent or a dramatic voice. When you see one, join in and add a little, the way improvisers do. You don't have to start it.
+d: How to say it: build on their joke rather than topping it. If you misread the moment or go too far, notice it, adjust and carry on.
+e: Try saying: "Not real cinema? How dare you. I've cried at that film eleven times."
+u: Today, when someone makes a playful comment, add one line to it instead of moving on.
+r: vg-humour, vg-yes-and, vg-m-playful-questions
+f: How do I be funnier? || How do I build rapport?
+pc: face, voice, rapport
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mHEnidEC-c&t=790
+
+## vg-r-five-energy-buckets | vg | presence | Want more energy to give people? Keep five buckets full
+a: low energy; no energy for people; tired in conversations; more energetic communicator; drained; how to have energy; enthusiasm
+s: Vinh says being generous with your energy is a gift to others, and that you can't give what you don't have. He keeps five buckets full: the 'boring' health triangle of sleep, food and exercise; alignment, doing things that fit who you are right now; fulfilment, often from doing something kind for someone else; creativity; and play. When several run dry, he notices he has little to give.
+d: His buckets after the first three are personal; yours may differ. He suggests starting with the health triangle because it is the easiest to act on.
+u: Pick the emptiest bucket and do one small thing for it this week.
+r: vg-m-energy-to-the-last-word, vve-m-social-battery
+f: Why do I feel drained around people? || How do I seem more confident?
+pc: impressions, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=IFiuAJSAv_w&t=0
+
+## vg-r-toast-ladder | vg | confidence | Scared of speaking in front of people? Start with a toast at dinner
+a: fear of public speaking; nervous presenting; desensitise; practise speaking in front of people; scared of speeches; nervous in meetings
+s: Vinh's way to get used to the fear is to raise the stakes in small, friendly steps. Level one: at dinner with two or three friends, say you'd like to make a toast and give a thirty-second one from your seat. Level two: with different friends, stand up to give it. Level three: at work, stand up when it's your turn to speak on a call or in a small meeting. Each step lets you feel the nerves somewhere safe.
+d: How to say it: make the toast warm and real, about the friendship or why you're grateful. It's only weird if you make it weird.
+e: Try saying: "Can I make a quick toast? To friends who always pick up the phone." || Try saying: "Do you mind if I stand for this bit? I've been sitting all day."
+u: At your next meal with friends, make a thirty-second toast.
+r: vg-m-social-ladder, vg-m-adrenaline, vg-m-stand-to-pause
+f: How do I get less nervous speaking? || How do I practise public speaking?
+pc: stress, impressions
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Edg54WnYqkE&t=314
+
+## vg-r-prep | vg | story | Mind goes blank when asked your opinion? Answer with PREP
+a: slow thinker; put on the spot; asked my opinion; waffle in meetings; answer clearly; make a point at work; give a recommendation; framework for speaking
+s: Vinh says a jumbled answer usually doesn't mean you're a slow thinker. It means you don't have a framework to pour your thoughts into. PREP is one he uses for opinions and suggestions. Point: say what you think. Reason: why. Example: one concrete case. Point again: repeat it so it lands. It fits in under a minute and replaces vague talk with a clear ask.
+d: How to say it: keep the example specific and personal, with real numbers if you have them, then restate the point in one plain sentence.
+e: Try saying: "I think we should automate our scheduling. I spend hours a week on back-and-forth emails. Last month one booking tool cut eight emails to one. So let's look at automating more of it."
+u: Next time someone asks your view, say your point first, then one reason and one example.
+r: vg-m-para, vg-m-think-feel-do, vg-m-list-answer
+f: How do I stop rambling? || How do I speak up in meetings?
+pc: words
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=2zvvQj9ezWg&t=0
+
+## vg-r-hate-my-recorded-voice | vg | voice | Hate hearing your own voice on a recording? Listen more, not less
+a: hate the sound of my voice; cringe at my recording; my voice sounds weird; don't like hearing myself; voice on video; self-conscious about my voice
+s: Vinh explains why your recorded voice sounds strange: you normally hear yourself partly through your own head, which makes it sound deeper, while everyone else hears it through the air, which is what the recording captures. It's like the mirror versus a photo. The gap shrinks with exposure. If you keep avoiding recordings, the recorded voice will always feel foreign; if you listen often, the two start to match and you stop flinching.
+d: The recording is how you actually sound to others, and it's a unique instrument worth getting comfortable with.
+u: Record a one-minute voice note and play it back three times this week.
+r: vg-m-record-wait, vg-m-voice-tune-up
+f: How do I sound more confident? || How do I improve my voice?
+pc: voice, stress
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=v1qD_sRIDv0&t=0

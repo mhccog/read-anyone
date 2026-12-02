@@ -726,7 +726,7 @@ s: Vanessa's warmth cues: a well-timed head tilt, a slow triple nod, a quick eye
 u: Pick one — the head tilt while listening is easiest — and practise it this week.
 r: vve-triple-nod, vve-head-tilt, vve-mirror
 f: What is the triple nod? || What does a head tilt do?
-src: Cues ch. 4
+src: Cues ch. 4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc
 
 ## vve-triple-nod | vve | body | The slow triple nod
 g: triple nod; slow triple nod
@@ -763,7 +763,7 @@ s: Vanessa's gentle toolkit for interrupters and talkers: the Fish (open your mo
 u: Start with the Preview before you speak, and the Bookmark if they jump in.
 r: ch-interruptions, vve-exit
 f: What does Hughes say about interruptions? || How do I end a conversation?
-src: Cues ch. 5
+src: Cues ch. 5 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=oh1AvmUOA0k
 
 ## vve-anchor-touch | vve | exits | Leaving a monologue
 a: someone wont stop talking; trapped in conversation; escape conversation; long story
@@ -1819,3 +1819,38 @@ u: Before your next call, take one breath, think of something that makes you smi
 r: vve-permission-warmth, vve-m-outbreath-hello
 f: How do I sound more confident? || How do I sound warmer?
 src: Vanessa Van Edwards (YouTube), Aug 2018 https://www.youtube.com/watch?v=5HKVPQOaT7c&t=60
+
+## vve-r-review-questions | vve | deeper | Running a performance review? Start with their wins, then ask, don't guess
+a: performance review; appraisal meeting; one to one with my team; manager review questions; annual review; feedback meeting with staff
+s: Vanessa's advice for managers is to make a review about connection, not just output, and to ask rather than guess. Start on a high by asking for their proudest win of the last few months. Ask which learning or growth they want next. Ask where they would like more or less direction from you, which helps both micromanagers and distant managers. Ask how they think the team is working. Ask how they would rate their work-life balance right now, which lets them flag stress without getting too personal.
+d: How to say it: pick two or three questions, not all of them, and listen properly to the answers before you move to the issues.
+e: Try saying: "What are you proudest of from the last few months?" || Try saying: "Where would you like more direction from me, and where less?"
+u: Before your next one-to-one, choose two of these questions and open with the win.
+r: vve-m-work-goals, vve-m-ask-preferences, vve-feedback
+f: How do I give tough feedback? || How do I talk to my boss?
+pc: rapport, stress
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=VcHJgnkAwQo&t=0
+
+## vve-r-hurtful-patterns | vve | tough | Someone keeps making you feel bad? Look at the pattern, not at yourself
+a: toxic person; toxic traits; is it me; always late; silent treatment; pushes my boundaries; guilt trips; someone explodes at me; one sided friendship
+s: Vanessa lists behaviours that wear people down when they keep happening: never taking any blame, saying yes and then cancelling, always being late, acting entitled, never asking about you, stirring up drama, the silent treatment instead of saying what's wrong, pushing past your no, using guilt to get their way, and sudden outbursts of anger. Her point is that if this is a steady pattern, it isn't your fault and you're not imagining it. Your options are to set a boundary, say no, or step back.
+d: How to say it: name the behaviour, not the person's character, and say what you'll do. One bad day isn't a pattern; look for the repeat.
+e: Try saying: "When plans get cancelled on the day, I lose the evening. If it happens again, I'll make other plans." || Try saying: "I've said no, and I'd like you to accept that."
+u: If someone comes to mind, write down the one behaviour that keeps repeating and the boundary you'd set.
+r: vve-m-relationship-audit, vve-m-platinum-rule, vve-m-subtle-drainers
+f: How do I deal with a difficult person? || How do I say no?
+pc: conflict, influence
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=BCgRudlYOtA&t=0
+
+## vve-r-encouraging-listener | vve | listening | Show someone you're really listening: an open face, raised brows and small sounds
+a: look interested; listening face; people say I look bored; resting face while listening; encourage someone to open up; show I care while they talk
+s: Vanessa points out that many of us listen with a 'down face': still, tired-looking features that discourage the speaker. An 'up face' does the opposite: brows lifted, eyes open, mouth relaxed upward. A quick eyebrow raise says 'tell me more' without words. Small sounds like 'mm', 'oh' and 'wow' let people hear that you're with them. When someone opens up, give them steady eye contact so they know they have your full attention.
+d: How to say it: keep it real. These cues work because they show interest you actually feel; if you're not interested, ask a better question instead of faking the face.
+u: In your next conversation, notice your face while you listen and lift your brows when something interests you.
+r: vve-warmth-cues, vve-m-face-at-rest, vve-triple-nod
+f: How do I look friendlier? || How do I be a better listener?
+pc: face, eyes, voice
+st: non
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=hamZkjdXUSc&t=40

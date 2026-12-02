@@ -32,6 +32,8 @@ for fn in ORDER:
         elif k in ("s", "d", "u"): cur[k] = v
         elif k in ("e", "f"): cur[k] = [x.strip() for x in v.split("||") if x.strip()]
         elif k == "r": cur["r"] = [x.strip() for x in v.split(",") if x.strip()]
+        elif k == "pc": cur["pc"] = [x.strip() for x in v.split(",") if x.strip()]
+        elif k == "st": cur["st"] = v
         elif k == "src":
             out = []
             for x in [x.strip() for x in v.split("||") if x.strip()]:
@@ -39,6 +41,22 @@ for fn in ORDER:
                 out.append({"u": mm.group(1), "l": mm.group(2) or ""} if mm else {"l": x})
             cur["src"] = out
         else: errs.append(f"{cur['i']}: unknown key {k}")
+# people categories (20, shared with Read the Room) + Mainstream/Non-mainstream stream
+sys.path.insert(0, "/workspace/rc-hub/repo/tools")
+try:
+    import people as _P
+except Exception:
+    _P = None
+_RES = re.compile(r"\b(stud(y|ies)|research(ers)?|experiment|our lab|data from|survey(ed)?|participants|scientists?)\b", re.I)
+for e in entries:
+    if "pc" not in e and _P is not None:
+        e["pc"] = _P.tag(" ".join([e["t"], " ".join(e["a"]), e["s"]]), limit=3) or ["rapport"]
+    if _P is not None:
+        for k in e.get("pc", []):
+            if k not in _P.KEYS: errs.append(f"{e['i']}: bad people cat {k}")
+    if "st" not in e:
+        e["st"] = "main" if ("vve" in e["w"] and _RES.search(e["s"] + " " + e.get("d", ""))) else "non"
+    if e["st"] not in ("main", "non", "both"): errs.append(f"{e['i']}: bad stream {e['st']}")
 ids = {e["i"] for e in entries}
 if len(ids) != len(entries): errs.append("duplicate ids")
 for e in entries:
