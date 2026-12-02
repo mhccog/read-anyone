@@ -30,7 +30,7 @@ src: Before We Forget How to Connect ch. 3, 15 · The Behavior Ops Manual p. 163
 
 ## t-quiet | voice | My voice is too quiet
 q: quiet voice; too quiet; soft spoken; people cant hear me; speak up; mumble; mumbling; louder; project my voice
-n: vg-volume, vg-instrument, vve-vocal-power, vg-practice, vg-m-instrument-not-type, vg-m-breath-support, vg-m-voice-tune-up, vg-m-mic-volume, vve-m-five-minute-vocal-warmup, vg-m-quiet-voice-soft-palate, vg-r-habits-serve-you, vve-r-open-office, vg-r-one-skill-a-week
+n: vg-volume, vg-instrument, vve-vocal-power, vg-practice, vg-m-instrument-not-type, vg-m-breath-support, vg-m-voice-tune-up, vg-m-mic-volume, vve-m-five-minute-vocal-warmup, vg-m-quiet-voice-soft-palate, vg-r-habits-serve-you, vve-r-open-office, vg-r-one-skill-a-week, vve-r-shy-pick-one-or-two
 b: Volume is a dial, so learn where yours sits and practise turning it. Vinh maps volume from 1 to 10: Whisper (1–2), Close Conversation (3–4), Everyday Leader (5–6), Projection (7–8) and Emergency (9–10). Ask three people where your normal volume sits — quiet speakers are often a 3 when the moment needs a 5. Then practise moving between zones. Breathe low so the sound comes from your body, not a strained throat. Vanessa adds control: a fuller, steady volume reads as capable.
 say: "Can everyone hear me okay at the back?"
 tip: Breathe low, open your mouth a little wider, and send your last word to the furthest person.

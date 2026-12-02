@@ -152,7 +152,7 @@ s: Learning goes from not knowing you're bad, to knowing you're bad, to clunky a
 u: When a new habit feels weird, tell yourself "unfamiliar, not fake".
 r: vg-practice, vg-instrument
 f: How should I practise? || What is Practical Magic?
-src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=vXVVkft87E8 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GzpOWuNfDi4
+src: @askvinh on YouTube https://www.youtube.com/@askvinh || Before We Forget How to Connect ch. 14 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=vXVVkft87E8 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GzpOWuNfDi4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=du60zB9JvLE
 
 ## vg-practical-magic | vg | practice | Practical Magic: Look Back, Stretch, Compare
 g: Practical Magic; The One Thing
@@ -1440,7 +1440,7 @@ r: vg-m-headline-first, vg-m-longer-intro
 f: How do I speak up in meetings? || How do I seem more confident?
 pc: impressions, words
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bHKXFCycKZw&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=bHKXFCycKZw&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Iktogkq8-Ao
 
 ## vg-r-when-not-to-tell-a-story | vg | story | When not to tell a story: read the room first
 a: should I tell a story; too many stories; insensitive stories; when to tell a story; read the room; story at the wrong time
@@ -1679,7 +1679,7 @@ r: vg-instrument, vg-r-three-words, vg-m-quiet-voice-soft-palate
 f: How do I change the way I sound? || How do I speak up more?
 pc: voice, background, personality
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Xf-t-racEw4
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Xf-t-racEw4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ceAWIlDLBjs&t=9
 
 ## vg-r-compliment-deflectors | vg | warmth | Complimenting someone who always brushes it off? Describe what you saw, then ask a question
 a: they can't take a compliment; friend deflects compliments; brushes off praise; awkward giving praise; colleague says it was nothing; compliment without making them uncomfortable
@@ -2028,3 +2028,39 @@ f: How do I support someone who's struggling? || How do I build a deeper connect
 pc: emotion, care, needs
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=vNmsul0IPbg&t=0
+
+## vg-r-amp-to-12-show-8 | vg | presence | Want more stage presence? Build your energy to a 12 out of 10 backstage, then show an 8
+a: stage presence; low energy presenter; flat on stage; how to have presence; before a talk; warm up before speaking; charisma on stage
+s: Vinh says stage presence has three parts: voice, body and a mindset most people skip. Backstage, he deliberately raises his energy to about 12 out of 10 with intense music, push-ups or jumping around. Then, as he walks on, he holds it back and shows only about an 8. That gap, more energy inside than you're showing, is what an audience senses as presence: it feels like something is radiating just under the surface. It works for meetings and pitches too, scaled to the room.
+d: How to say it: let the extra energy show in your eyes, your first line and your pace, not in shouting. Calm control on top of high energy underneath.
+e: Try saying (to yourself, backstage): "Up to twelve, show an eight."
+u: Before your next talk or big meeting, spend two minutes getting your energy up, then walk in deliberately calm.
+r: vve-r-warm-up-ritual, vg-r-bigger-version, vg-presence
+f: How do I give a great presentation? || How do I sound more confident?
+pc: impressions, stress, body
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Yq6g70t_bYo&t=0
+
+## vg-r-self-touch-misread | vg | body | Fidget with your hair, jewellery or knuckles while talking? Give your hands a few go-to gestures instead
+a: fidgeting when I talk; playing with my hair; touching my face; cracking knuckles; look shifty; look like I am lying; nervous hands; what to do with my hands when talking
+s: In a conversation with Vanessa, she points out that lots of self-touch while talking, such as playing with jewellery or hair, touching your collar, wringing your hands or cracking your knuckles, is soothing and can be misread as hiding something, even when you're telling the truth. Vinh adds that most people do it simply because they don't know what else to do with their hands. The fix is to learn a few basic gestures, so your hands have a job and don't drift back to fidgeting.
+d: How to say it: pick two or three gestures you're comfortable with, like an open palm or showing a number, and let your hands rest when you're not using them.
+e: Try saying (with an open palm): "Here's what I think we should do." || Try saying (counting on your fingers): "There are two reasons."
+u: Watch a clip of yourself talking and count the self-touches, then pick two gestures to use instead.
+r: vg-m-hands-while-listening, vve-r-explain-with-hands, vve-m-self-soothing-touch
+f: What should I do with my hands when presenting? || How do I look more confident?
+pc: body, stress, impressions
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=T5jDc-bMz40&t=0
+
+## vg-r-photo-reel-stories | vg | story | Telling the same stories over and over? Scroll your photo reel for moments that moved you
+a: same stories over and over; run out of stories; nothing interesting to talk about; find stories to tell; story ideas; boring stories; where to find stories
+s: Vinh says that if you keep telling the same few stories, you probably just need to collect more, and your phone's photo reel is a great place to start. We tend to take photos of moments that moved us or made us laugh, so each one is a small story already. Scroll back through a few weeks, notice which photos still make you feel something, and add them to your story bank.
+d: How to say it: start from the moment in the photo and the feeling it gave you, then tell it in the present tense, as if it's happening again.
+e: Try saying: "So the other day, my friend sends me this photo, and I just lost it…" || Try saying: "Can I show you something that made my week?"
+u: Tonight, scroll back two weeks in your photos and pick three moments you could tell as a short story.
+r: vg-story-bank, vg-storytelling, vg-boring
+f: How do I tell a good story? || How do I make small talk more interesting?
+pc: rapport, emotion
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=VypBNHp-IDQ&t=14

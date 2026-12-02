@@ -70,7 +70,7 @@ src: Chartrand & Bargh 1999
 
 ## t-body | body | What should my body be doing?
 q: body language; posture; stand; how to stand; what to do with my body; open body language; closed body language; power pose; confident body language
-n: all-body-language, vg-posture-doorway, vg-presence, vg-power-sphere, vve-triple-threat, vve-charisma-cues, ch-move-slower, all-myth-power-pose, vve-r-read-the-eyes, vve-r-where-to-sit, vve-r-explain-with-hands, vve-r-spot-boredom, vve-r-gestures-abroad
+n: all-body-language, vg-posture-doorway, vg-presence, vg-power-sphere, vve-triple-threat, vve-charisma-cues, ch-move-slower, all-myth-power-pose, vve-r-read-the-eyes, vve-r-where-to-sit, vve-r-explain-with-hands, vve-r-spot-boredom, vve-r-gestures-abroad, vg-r-self-touch-misread, vve-r-lower-lid-check-in
 b: Keep it open, upright and unhurried. Vinh's three habits: reset your posture at every doorway, stay still rather than swaying or fiddling (stillness reads as presence), and keep gestures in his Power Sphere, roughly between your navel and your eyes. Vanessa says face people with your toes, torso and head, keep your hands visible, and remove barriers like crossed arms or a bag held in front. Chase's rule: never move faster than you would in a swimming pool. One myth to drop: power poses don't reliably change your hormones, though open posture may still help you feel steadier.
 say: "Hey — great to see you."
 tip: Shoulders down, chin level, hands visible, and one slow breath before you speak.

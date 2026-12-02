@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions, vg-r-photo-reel-stories, vve-r-social-media-skips-discovery
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
