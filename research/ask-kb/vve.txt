@@ -84,7 +84,7 @@ s: "What book, movie or TV character are you most like, and why?" is a Level 3 q
 u: Answer it yourself too, so it feels like play rather than an interview.
 r: vve-pq-misunderstood, vve-archetypes
 f: What are the five self-story archetypes? || What is Level 3?
-src: Conversation, Level 3 "Get People to Reveal Their True Selves"
+src: Conversation, Level 3 "Get People to Reveal Their True Selves" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Q16obe-RFJc
 
 ## vve-pq-misunderstood | vve | deeper | "How do you feel most misunderstood?"
 a: misunderstood question; deep question
@@ -317,7 +317,7 @@ s: Drop the clever line. Vanessa says people connect with someone relaxed who le
 u: Make your goal "help them feel at ease" instead of "impress them".
 r: ch-performance-mode, vve-anti-perfect
 f: What is performance mode? || Should I show flaws?
-src: Conversation, Level 1 "Stop Trying to Impress People"
+src: Conversation, Level 1 "Stop Trying to Impress People" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kRvhcTz7-3w
 
 ## vve-exit | vve | exits | The graceful exit
 g: graceful exit
@@ -478,7 +478,7 @@ s: "When do you feel rich?" opens up how someone thinks about money. Only for pe
 u: Share your own answer first.
 r: vve-lucky, vve-pq-misunderstood
 f: What is "are you lucky?" || What is Level 3?
-src: Conversation, Level 3 "A Question That Might Lead to Divorce"
+src: Conversation, Level 3 "A Question That Might Lead to Divorce" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=d13cetAcsiM
 
 ## vve-awe | vve | deeper | Awe
 a: awe; be amazed; connection ingredient
@@ -1791,7 +1791,7 @@ d: Move to serve the message. Pacing around because you're nervous distracts, so
 u: In your next rehearsal, mark three spots on the floor for the start, middle and end of your talk, and walk between them.
 r: vg-presence, vve-m-five-minute-vocal-warmup
 f: How do I speak in front of a group?
-src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DnejL720AVk
+src: Vanessa Van Edwards (YouTube), Mar 2018 https://www.youtube.com/watch?v=ZmM41c1F9s4&t=32 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=DnejL720AVk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wOlXglxzB58
 
 ## vve-m-prepare-dreaded-question | vve | confidence | Get ready for the question you dread, in advance
 a: question I hate answering; awkward question at parties; social anxiety; what do I say when asked about; dread small talk questions; introvert prep
@@ -2452,7 +2452,7 @@ r: vve-name-game, vve-m-repair-first-impression, vve-humour
 f: How do I remember names? || How do I recover from an awkward moment?
 pc: impressions, rapport, stress
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y1SDB0sjABQ&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y1SDB0sjABQ&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pP_DEfyYIeA&t=31
 
 ## vve-r-listening-silence | vve | listening | Jump in the moment someone stops, or before? Try a day of only listening to get comfortable with pauses
 a: I interrupt people; scared of awkward silence; I talk too much; planning what to say while they talk; become a better listener; can't stop interrupting
@@ -2765,3 +2765,15 @@ f: How do I make small talk? || How do I keep in touch with friends?
 pc: rapport, impressions
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=OGtJPD86Yfc&t=0
+
+## vve-r-know-your-cringe | vve | confidence | Cringe when people praise you? Learn what your cringe face looks like so you can catch it
+a: cringe when complimented; awkward when people praise me; shoulders creep up; nervous face; imposter syndrome on camera; my nervous tell; look awkward on TV; flinch at praise
+s: Vanessa says everyone has a cringe face and cringe body language, and you should know what yours looks like. Hers is a scrunched face with shoulders creeping up towards her ears. Because she knows it, she can catch it coming and tell herself to keep her shoulders down and her face calm. She shows a time she missed it, on live TV while hosts were praising her and her imposter feelings kicked in, as proof that it happens to everyone and is worth catching.
+d: How to say it: when you feel the cringe coming, drop your shoulders, soften your face, breathe out, and simply say thank you.
+e: Try saying (to yourself): "Shoulders down, face calm." || Try saying: "Thank you, that means a lot."
+u: Ask a friend, or check a video, to find your cringe tell, then pick a two-word cue to reset it.
+r: vg-r-imposter-as-friend, vg-r-compliment-deflectors
+f: How do I take a compliment? || How do I stop looking nervous?
+pc: body, stress, impressions
+st: main
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=egvJznUdOGg&t=0

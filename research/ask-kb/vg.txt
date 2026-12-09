@@ -1679,7 +1679,7 @@ r: vg-instrument, vg-r-three-words, vg-m-quiet-voice-soft-palate
 f: How do I change the way I sound? || How do I speak up more?
 pc: voice, background, personality
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Xf-t-racEw4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ceAWIlDLBjs&t=9
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=dnmmXenyu-U&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Xf-t-racEw4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ceAWIlDLBjs&t=9 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=If45JhjG48Q
 
 ## vg-r-compliment-deflectors | vg | warmth | Complimenting someone who always brushes it off? Describe what you saw, then ask a question
 a: they can't take a compliment; friend deflects compliments; brushes off praise; awkward giving praise; colleague says it was nothing; compliment without making them uncomfortable
@@ -2064,3 +2064,15 @@ f: How do I tell a good story? || How do I make small talk more interesting?
 pc: rapport, emotion
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=VypBNHp-IDQ&t=14
+
+## vg-r-outgrowing-friends | vg | groups | Outgrowing old friends? Get clear on your values, then see them less often, kindly, instead of cutting them off
+a: outgrowing friends; friends I have nothing in common with; drifting apart; old friends hold me back; friendship feels draining; should I end a friendship; different values
+s: Vinh says a common trap is staying in 'convenient' relationships, often the ones from when we were young, and never growing beyond them. It's healthy to move into new environments. He still sees old friends, but once or twice a year, and sees the friends who share his values every week. When you're unclear on your own values, you can stay too long with people whose values clash with yours and wonder why it hurts. The answer isn't cutting people off. It's adjusting how often you see them, with kindness and compassion.
+d: How to say it: stay warm and keep in touch on a lighter rhythm. There's no need for a big announcement or a falling-out.
+e: Try saying: "I'd love to catch up properly. Dinner in the spring?" || Try saying (to yourself): "Is this a value clash, or just a bad week?"
+u: List the people you see most and ask which ones share the values you care about now.
+r: vve-r-connection-hour, vg-r-overtalker
+f: How do I make new friends? || How do I keep in touch with people?
+pc: needs, conflict, care
+st: non
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=mGFZw47YSx8&t=0

@@ -40,7 +40,7 @@ src: Yeager et al. 2014
 
 ## t-say-no | tough | How do I say no?
 q: say no; saying no; decline; turn down; boundaries; set boundaries; people pleaser; people pleasing; refuse; overcommitted
-n: vve-say-no, ch-plain-speech, ch-composure, vg-low-status, vve-m-say-no-calendar, vve-m-start-fresh-question, vve-m-no-without-excuse, vve-m-assertive-habits, vve-r-open-office, vve-r-when-feel-need, vve-r-difficult-limits, vve-r-clear-no
+n: vve-say-no, ch-plain-speech, ch-composure, vg-low-status, vve-m-say-no-calendar, vve-m-start-fresh-question, vve-m-no-without-excuse, vve-m-assertive-habits, vve-r-open-office, vve-r-when-feel-need, vve-r-difficult-limits, vve-r-clear-no, vg-r-outgrowing-friends
 b: Say no to the thing, yes to the person. That's Vanessa's approach: decline clearly, then offer something smaller you're genuinely happy to do ("I can't do dinner, but let's grab a coffee"). Chase's plain-speech rule keeps it short — no pile of excuses, no "I'll try", just say it once and stop. Over-explaining invites negotiation. Vinh's point about low-status habits applies too: skip the over-apologising. You can be warm and still mean no.
 say: "I can't take that on this month — but I'm happy to look over the plan on Friday."
 tip: Keep a friendly tone, a level pitch on "can't", and don't rush to fill the pause afterwards.

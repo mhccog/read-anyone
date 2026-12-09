@@ -50,7 +50,7 @@ src:
 
 ## t-friends | social | How do I make friends?
 q: make friends; making friends; friendship; new friends; lonely; loneliness; no friends; adult friends; find my people
-n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend, vve-m-meeting-icebreakers, vve-r-board-of-directors, vve-r-stop-hiding, vve-r-friends-travelling, vve-r-bridge-circles, vve-r-partner-in-joy, vve-r-growth-not-destiny, vve-r-social-media-skips-discovery
+n: vve-friends, all-liking-gap, ch-go-first, ch-insecurities, vg-vulnerability, vve-thinking-of-you, vve-m-friend-questions, vve-m-social-muscle, vve-m-kids-friend-plan, vve-m-friendship-courtship, vve-m-level-up-a-friend, vve-m-meeting-icebreakers, vve-r-board-of-directors, vve-r-stop-hiding, vve-r-friends-travelling, vve-r-bridge-circles, vve-r-partner-in-joy, vve-r-growth-not-destiny, vve-r-social-media-skips-discovery, vg-r-outgrowing-friends
 b: Show up repeatedly, go first, and assume people like you more than you think. Vanessa's approach: schedule regular social time, build shared contexts — a class, a club, a regular spot — and try small, low-key invitations. The liking gap research says people usually liked you more than you guessed, so ask again. Chase's go-first principle helps: share something real, and they'll find it easier to share back; people like imperfect people. Vinh adds that real struggles connect more than polished highlights. And reaching out is appreciated more than we expect.
 say: "I really enjoyed chatting last time — want to grab a coffee next week?"
 tip: Keep the invite specific and light, with a smile, and don't over-explain it.
@@ -60,7 +60,7 @@ src: Boothby et al. 2018 · Liu et al. 2023
 
 ## t-keep-touch | social | How do I keep in touch or reconnect with people?
 q: keep in touch; reconnect; reach out; rekindle; lost touch; old friend; follow up with someone; stay in touch; catch up
-n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude, vve-m-social-muscle, vve-m-specific-resolution, vve-r-text-starters, vve-r-network-online, vve-r-connection-hour, vve-r-partner-in-joy, vve-r-social-media-skips-discovery
+n: vve-thinking-of-you, vve-last-time, vve-friends, ch-go-first, ch-gratitude, vve-m-social-muscle, vve-m-specific-resolution, vve-r-text-starters, vve-r-network-online, vve-r-connection-hour, vve-r-partner-in-joy, vve-r-social-media-skips-discovery, vg-r-outgrowing-friends
 b: Reach out first with something specific. Vanessa's "thinking of you" message works because it shows you remembered — mention something they told you last time. Research by Liu and colleagues found people underestimate how much others appreciate being reached out to. Chase's go-first principle applies here too: suggest a concrete time rather than "we should catch up". If it's been a while, you can simply say you miss them. Small, regular contact matters more than big gestures.
 say: "I saw this and thought of you — how did the new job turn out?"
 tip: Send it warmly and briefly, with a question they can answer easily.
