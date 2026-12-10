@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -494,7 +494,7 @@ d: Fixing one thing often reveals the next. Quiet students who turn up their vol
 u: Record five minutes today, watch it once, and write down three changes.
 r: vg-practical-magic, vg-instrument
 f: What is Practical Magic? || How do I become more self-aware?
-src: Lewis Howes, Nov 2026 https://www.youtube.com/watch?v=JyiGdb2SEMs || Mark Manson, Nov 2026 https://www.youtube.com/watch?v=10QFfl3GipI
+src: Lewis Howes, Nov 2026 https://www.youtube.com/watch?v=JyiGdb2SEMs || Mark Manson, Nov 2026 https://www.youtube.com/watch?v=10QFfl3GipI || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/MeG-wS8tC4c
 
 ## vg-m-art-not-science | vg | ideas | Communication is an art, not a science
 a: does this work every time; formula; same advice different results; it worked once but not again; rules for communication; read the room
@@ -819,7 +819,7 @@ d: Separating sound, sight and words shows habits you'd miss watching normally. 
 u: Record five minutes today and do the listen-only pass tomorrow.
 r: vg-m-pick-three, vg-practical-magic
 f: How do I stop saying "um"? || How do I get better at talking to people?
-src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=jv7CHnxEFTk&t=554 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=k5ikiV7z-dQ
+src: Vinh Giang (YouTube), Aug 2026 https://www.youtube.com/watch?v=jv7CHnxEFTk&t=554 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=k5ikiV7z-dQ || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/MeG-wS8tC4c
 
 ## vg-m-join-with-question | vg | groups | Join a conversation with a question
 a: can't get a word in; friends talk over me; too polite to join; don't know the topic; feel ignored in groups
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/0UVPmZvlaWc
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -1607,7 +1607,7 @@ r: vg-r-three-words, vg-instrument, vg-m-vocal-image
 f: How do I change the way I sound? || Will people think I'm fake if I change?
 pc: personality, voice, impressions
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=08ZG8x1ru9I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=U7SnKsuvA9E
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=FcHjpnDFAUY&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pOSKNpes_5Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=08ZG8x1ru9I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=U7SnKsuvA9E || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/y99g1n9ULe0
 
 ## vg-r-get-attention | vg | tough | Someone isn't paying attention when you need to talk? Say their name, pause, then thank them
 a: someone isn't listening to me; they're on their phone while I talk; get someone's attention; distracted colleague; need to raise something important; ignored when I speak
@@ -2076,3 +2076,39 @@ f: How do I make new friends? || How do I keep in touch with people?
 pc: needs, conflict, care
 st: non
 src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=mGFZw47YSx8&t=0
+
+## vg-r-curious-first | vg | listening | Want more connection but feel it isn't coming back? Be genuinely curious about them first
+a: want connection; nobody connects with me; why don't people connect with me; make it about me; be more curious; people aren't curious about me; feel lonely; lonely in conversations
+s: Vinh's advice for when you want more connection but feel it isn't coming back: when someone is talking, don't make it about you, and get genuinely curious about them instead. Stay curious long enough and it tends to come back around, because people become interested in someone who is clearly interested in them. So in your next conversation, ask a handful of real questions, three to five, and watch what happens.
+d: How to say it: keep the spotlight on them for a while. Ask a follow-up about what they just said before you bring in your own story.
+e: Try saying: "What was that like for you?" || Try saying (to yourself): "Stay curious a bit longer."
+u: In your next conversation, ask three to five questions about the other person before you talk about yourself.
+r: vg-listening, vg-m-three-to-one, vve-m-assume-a-story
+f: How do I become a better listener? || How do I go deeper and have meaningful conversations?
+pc: rapport, needs, words
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/jaSjQ1LC6kc
+
+## vg-r-join-and-be-ready | vg | groups | Awkward about joining a group? Politely ask if you can join, have a short intro ready, and don't let one 'no' stop you
+a: join a conversation; awkward joining a group; how to join a group; don't know how to join; feel awkward joining; walked into a group; they asked about me; group said no
+s: Asked how to join a conversation without feeling awkward, Vinh keeps it simple: step in and politely ask whether you can join, with a slight hesitance in your voice so it lands as a friendly request. Then be ready, because once you're in, the group will often turn to you and ask you to say a little about yourself. Have a short, roughly one-minute version of yourself ready so you aren't caught blank. And if one group says it's a private conversation, don't let that stop you: most groups will welcome you.
+d: How to say it: ask with a light, slightly hesitant tone, not flat or demanding, so it sounds like a friendly request.
+e: Try saying: "Hey, do you mind if I join?" || Have ready: a short, one-minute version of who you are and what you do, with one detail people can ask about.
+u: Write a one-minute intro about yourself, and next time you see a friendly group, ask if you can join.
+r: vg-entering-group, vg-m-natural-breaks, vg-m-longer-intro
+f: How do I join a group conversation? || How do I answer "How are you?" and "What do you do?"
+pc: rapport, words, stress
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/WELl9bGxrsY
+
+## vg-r-add-value-nerves | vg | confidence | Nervous before meeting someone you admire? Ask how you can add value to them, and get out of your own head
+a: nervous meeting someone; nervous meeting someone I admire; starstruck; self conscious meeting people; in my own head; nervous before meeting; how to calm nerves before meeting
+s: Vinh admits he was so nervous before meeting someone he admired that he went to the toilet four times. What calmed him was asking himself how he could add the most value to the person he was about to meet. His reasoning: we get self-conscious because we're focused on ourselves, and the more we think about ourselves, the more nervous we get. Turning the focus outward, onto how you can serve them or help with what they're trying to achieve, gets you out of your own head.
+d: How to say it: before you meet, silently ask what you can offer them, and let your first words be about them.
+e: Try saying (to yourself): "How can I add value to them today?" || Try saying: "I've been looking forward to hearing about your project."
+u: Before your next meeting with someone you look up to, write one way you could be useful to them.
+r: vg-r-serve-the-audience, vg-r-spotlight
+f: How do I feel more confident? || I get nervous meeting people
+pc: stress, emotion, rapport
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/P41T9kzIOJk

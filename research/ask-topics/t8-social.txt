@@ -20,7 +20,7 @@ src:
 
 ## t-join-group | social | How do I join a group conversation?
 q: join a group; join a conversation; group conversation; group of people; break into a group; walk up to a group; circle of people
-n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy, vg-m-join-with-question, vg-m-natural-breaks, vg-r-bring-in-the-quiet-one, vve-r-dinner-party
+n: vg-entering-group, vve-context-cues, vve-break-script, vg-generosity-energy, vg-m-join-with-question, vg-m-natural-breaks, vg-r-bring-in-the-quiet-one, vve-r-dinner-party, vg-r-join-and-be-ready
 b: Approach a group that's open, listen first, then add to what's already being said. Vinh's way in: hover near the group, catch someone's eye, wait for a natural gap, then add to the topic they're already on rather than changing it. Vanessa suggests a short, warm opener that connects to the setting. Once you're in, ask someone a question so the group naturally opens up.
 say: "Mind if I join you? This sounded too good to miss."
 tip: Approach from the side, smile at whoever's speaking, and keep your first line short and light.

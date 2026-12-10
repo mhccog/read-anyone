@@ -40,7 +40,7 @@ src:
 
 ## t-compliment | likeability | How do I give a good compliment?
 q: compliment; compliments; praise; flattery; appreciation; appreciate someone; say something nice; acknowledge someone
-n: vve-compliments, ch-compliments, vve-so-x, vve-highlighter, vve-appreciation, vve-m-compliment-both-ways, vg-r-specific-compliments, vg-r-compliment-deflectors, vg-r-kind-guess
+n: vve-compliments, ch-compliments, vve-so-x, vve-highlighter, vve-appreciation, vve-m-compliment-both-ways, vg-r-specific-compliments, vg-r-compliment-deflectors, vg-r-kind-guess, vve-r-deadpan-one-liners
 b: Compliment something they chose or worked on, make it specific, and make sure it's true. Vanessa's rule: if you think something nice, say it — but skip the obvious and praise effort, taste or skill rather than looks. Her "You're so ___!" is the quick version: "You're so organised!" Chase's line is compliment freely but never suck up; a compliment must be true and never tied to a request. Then let them enjoy it, or follow with a question so they can talk about the thing you admired.
 say: "The way you handled that question was brilliant — how did you stay so calm?"
 tip: Say it plainly with eye contact, then stop. Don't water it down with a joke.
@@ -50,7 +50,7 @@ src:
 
 ## t-humour | likeability | How do I be funnier?
 q: funny; funnier; humour; humor; jokes; be witty; make people laugh; banter; playful; sense of humour
-n: vg-humour, vve-humour, vg-yes-and, vve-anti-perfect, vg-r-play-cues, vve-r-one-word-story, vve-r-social-saves
+n: vg-humour, vve-humour, vg-yes-and, vve-anti-perfect, vg-r-play-cues, vve-r-one-word-story, vve-r-social-saves, vve-r-deadpan-one-liners
 b: You don't need jokes — you need honest little moments, told with timing. Vinh says the easiest humour comes from small, true, self-aware stories, with a pause before the punchline. Vanessa agrees: the gentlest way to be funny is to be your own butt, and shared laughs become glue when you call back an inside joke later. Borrow Vinh's improv habit too — "Yes, and…" builds on what someone says, where "yes, but…" kills the fun. Keep it warm; teasing only works when everyone's in on it.
 say: "Okay, so I confidently walked into the wrong meeting today — and stayed ten minutes."
 tip: Pause for a beat just before the funny bit, and let your face give away that you're enjoying it.

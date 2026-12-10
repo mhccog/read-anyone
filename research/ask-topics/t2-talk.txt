@@ -30,7 +30,7 @@ src: The Behavior Ops Manual pp. 91–93 · Conversation, Level 1
 
 ## t-intros | smalltalk | How do I answer "How are you?" and "What do you do?"
 q: how are you; what do you do; answer what do you do; describe my job; elevator pitch; introduce myself; where are you from; tell me about yourself
-n: vve-how-are-you, vve-logline, ch-four-threads, vve-verbal-catch, vve-m-intro-formula, vve-m-fun-fact-prompts, vg-m-longer-intro, vve-r-tell-me-about-you, vve-r-intro-invites-how, vg-r-five-new-questions
+n: vve-how-are-you, vve-logline, ch-four-threads, vve-verbal-catch, vve-m-intro-formula, vve-m-fun-fact-prompts, vg-m-longer-intro, vve-r-tell-me-about-you, vve-r-intro-invites-how, vg-r-five-new-questions, vg-r-join-and-be-ready
 b: Answer with something they can grab, then hand it back. For "How are you?", Vanessa suggests a tiny real story instead of "Good, you?" — something from your week — then turn it back with a better question. For "What do you do?", have a short, plain one-liner about your work. Chase's Four Threads trick works for any basic question: give the answer plus three or four hooks, so they can pick whichever interests them. Then finish with "How about you?" so it doesn't become a monologue.
 say: "Honestly, good — I finally fixed my bike this weekend. What's been good with you?"
 tip: Keep it under fifteen seconds, smile on the hook, and end with your voice rising gently on the question back.
@@ -60,7 +60,7 @@ src: Huang et al. 2017 · Before We Forget How to Connect ch. 23
 
 ## t-deeper | deeper | How do I go deeper and have meaningful conversations?
 q: go deeper; deep conversation; meaningful conversation; real conversation; beyond small talk; connect deeply; deep questions; intimate conversation; get to know someone
-n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one
+n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one, vg-r-curious-first
 b: Go one level deeper than feels comfortable, at their pace. Vanessa's Conversation Blueprint moves from easy facts, to goals and values, to the story someone tells about their life — and research shows people enjoy deep talk far more than they expect. Move up a level only when their answers get longer and warmer. Vinh's way in is to go first: share a high, a low and something random about yourself (his High, Low, Buffalo), with a real answer, and they'll usually match your depth. Chase agrees — openness invites openness.
 say: "What's something you're working towards right now that you actually care about?"
 tip: Slow down and soften your voice on the question, then give them a beat of silence to think.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions, vg-r-curious-first
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.

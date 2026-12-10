@@ -2777,3 +2777,39 @@ f: How do I take a compliment? || How do I stop looking nervous?
 pc: body, stress, impressions
 st: main
 src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=egvJznUdOGg&t=0
+
+## vve-r-deadpan-one-liners | vve | warmth | Not naturally funny? Try a few deadpan one-liners that treat ordinary moments as a big deal
+a: want to be funny; not funny; awkward humour; ice breakers; funny lines; get a laugh; lighten the mood; awkward when complimented; funny comeback
+s: Vanessa says she isn't naturally that funny but has learned some playful bits, and that humour can be learned. They all work the same way: take something completely ordinary and treat it as if it were a big deal or a secret, with a deadpan or over-approving tone. Examples: granting someone permission like a judge for something totally normal, saying 'I've said too much' after an ordinary remark, or calling a mundane choice a bold one. For people who get awkward when complimented, a silly reply like 'Thanks, I grew it myself' turns the moment into a shared laugh.
+d: How to say it: keep a straight, mock-serious face, or an approving one, and use these only with people who already enjoy playful banter.
+e: Try saying, after a tiny win: "That's why they pay me the big bucks." || Try saying, when praised: "Thanks, I grew it myself."
+u: Pick one line and try it once this week with a friend who enjoys banter.
+r: vve-humour, vg-humour, vve-r-social-saves
+f: How do I be funnier? || How do I make small talk less boring?
+pc: rapport, words, personality
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/E3UypnAp4y4
+
+## vve-r-dog-cat-blind-spots | vve | personality | Too eager, or a bit aloof? Spot your conversation style's blind spot: give space, or give a bit more warmth
+a: too eager; come on too strong; people think I'm aloof; seem cold; aloof; needy in conversations; do you like me; give people space; conversation style; blind spots
+s: Vanessa describes two conversation styles, using dogs and cats as a playful picture. The 'dog' style is eager and excitable, keen to know you, and quietly wondering whether you like them. The 'cat' style is more aloof and holds back, as if deciding whether they like you. She says either can be men or women. Each has a blind spot. Eager people may need to give others space, since quieter people can need more time to warm up, and they're likeable as they are without needing outside approval. Reserved people may need to give a little more, because others can worry they don't like them.
+d: How to say it: if you're the eager type, slow down and leave pauses. If you're the reserved type, show a little more warmth, like a smile or a follow-up question, so people don't wonder whether you like them.
+e: Try saying (to yourself, eager): "They might need a little time to warm up." || Try saying (reserved): "I'd love to hear more about that."
+u: Notice which style you lean towards, and try the opposite small adjustment in your next conversation.
+r: vve-r-introvert-questions, vg-match-mirror-lead
+f: How do I adapt to different people? || How do I read people and body language?
+pc: personality, baseline, impressions
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/EN0TadX5fZ4
+
+## vve-r-yap-challenge | vve | practice | Want to speak up with more confidence? Record a one-minute 'yap' on camera about something you know
+a: speak with authority; speak up in meetings; share my opinion; practise confidence; uncomfortable speaking; fear of camera; record myself; confident and warm
+s: Vanessa's 'yap challenge' is to speak with authority on something you know for about a minute. You prepare a topic, such as a piece of advice or something you feel strongly about, record it on camera in one take, and post it if you like. Her point is that the camera is meant to make you a little uncomfortable. Practising in your head or in the mirror tends to be quiet and internal, but in the real moment you have to use volume, face a camera or look someone in the eye. Confidence, she says, isn't the absence of awkwardness; it's feeling uncomfortable, managing it, and doing it anyway.
+d: How to say it: pick a topic you know well, like a piece of advice, and explain it to the camera in one take, aiming for about a minute.
+e: Practice prompt: "My best advice for someone starting out in my field is…"
+u: Record one 60-second take on a topic you know well, and notice how the nerves feel.
+r: vg-r-random-word, vg-r-before-youre-ready, vve-m-social-reps
+f: How do I come across more confident? || How do I get better at talking to people?
+pc: voice, stress, words
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/NJvmjGH-PXA
