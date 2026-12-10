@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -43,7 +43,7 @@ d: To calm someone who's upset, he says first match their pace, then gradually s
 u: Slow down on the one sentence you most want remembered.
 r: vg-calm-pace, vg-pause, vg-melody
 f: How do I calm an upset person with my voice? || How does Vinh use pauses?
-src: Before We Forget How to Connect ch. 4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BURvMrq3hmA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m6BJVkRe0Yo
+src: Before We Forget How to Connect ch. 4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BURvMrq3hmA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m6BJVkRe0Yo || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2rvzp6nbsGk || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/oOtUemNfZ3k
 
 ## vg-calm-pace | vg | tough | Calm someone by matching, then slowing
 a: calm someone down; upset person; panicking; anxious friend; slow them down; soothe
@@ -2195,4 +2195,16 @@ r: vg-threads, vve-thread-theory, vg-m-three-to-one
 f: How do I go deeper and have meaningful conversations? || How do I keep a conversation going?
 pc: emotion, rapport, face
 st: non
-src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8NgvDNiyCk0
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8NgvDNiyCk0 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/IIlSHATmDqA
+
+## vg-r-preframe-the-nudge | vg | tough | Short on time with someone who rambles? Ask permission up front, then bridge at their next breath
+a: someone rambles and I have a time limit; interrupt politely; discovery call time limit; they keep talking; how to move on without being rude; meeting with a talker; client goes off topic; steer a conversation
+s: Vinh's advice, when you have a time limit with someone who tends to wander, is to set it up before it happens. At the start, say that you may need to move them on to the next topic, and that you're doing it so you get the full picture, not because you're disrespecting them. That gives you permission, so a nudge later won't feel rude. He also says to avoid the habit of saying 'yeah, yeah, yeah' over and over to hurry them along. Instead, wait for a natural breath, say you're glad they raised the point, show you've heard it, and then segue to your next question.
+d: How to say it: ask permission at the start, then wait for a breath, show you heard them, and bridge to the next topic.
+e: Try saying at the start: "I might nudge us along so we cover everything. It's not because I'm not interested." || Try saying at a breath: "I'm glad you raised that. Can I ask about the next part?"
+u: At the start of your next time-limited chat, say you may need to nudge things along.
+r: vve-interruptions, vg-m-exit-one-more, vg-r-overtalker
+f: How do I get away from someone who won't stop talking? || How do I end a conversation?
+pc: words, rapport, influence
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/sYm7fo_XxeM

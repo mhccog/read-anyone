@@ -109,7 +109,7 @@ s: Vanessa treats small talk as hunting for what lights someone up. "What do you
 u: Watch for the topic that makes them speed up or smile, then dig there.
 r: vve-sparkers, vve-stories-not-facts, ch-smalltalk
 f: What are conversation sparkers? || What is Hughes's small-talk formula?
-src: Conversation, Level 1 "Turn Small Talk into a Treasure Hunt" || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/zq8C_HOLS4E
+src: Conversation, Level 1 "Turn Small Talk into a Treasure Hunt" || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/zq8C_HOLS4E || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/btn56ERNF7I
 
 ## vve-stories-not-facts | vve | smalltalk | Ask for stories, not facts
 a: stories not facts; story questions; how was your weekend; positive memory prompt
@@ -1119,7 +1119,7 @@ d: For the handshake: thumb up, hand vertical, never flipped on top. Keep your h
 u: At your next greeting, decide first, hug or handshake, and make your body say it.
 r: vve-power-cues, vve-warmth-cues
 f: How do I make a good first impression? || What should my body be doing?
-src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ESm3ixmocl4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ID70kw6FCCw
+src: Vanessa Van Edwards (YouTube), Jun 2025 https://www.youtube.com/watch?v=P6JS1m1dJSw&t=154 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ESm3ixmocl4 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ID70kw6FCCw || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/IcV3kpXcR64
 
 ## vve-m-space-touch | vve | body | Space, eye contact and touch: the top pet peeves
 a: standing too close; close talker; too much eye contact; personal space; touchy person; nonverbal pet peeves
@@ -2560,7 +2560,7 @@ r: vve-power-cues, vve-vocal-variety, vve-r-pitch-panel
 f: What do I do with my hands? || How do I give a great presentation?
 pc: body, clusters, impressions
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=66 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MlrfXXgz2iw&t=250
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=zn2iRG7bI2I&t=66 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=MlrfXXgz2iw&t=250 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/Eg9e0lHk7xo
 
 ## vve-r-bounce-forward | vve | deeper | You or someone close went through something hard? Feel it, talk it through, then name what grew
 a: trauma; going through a hard time; after a setback; recover from failure; friend went through something awful; post traumatic growth; adversity; bounce back
@@ -2861,3 +2861,39 @@ f: What do I say on a date? || How do I start a conversation?
 pc: impressions, rapport, words
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/qcYq2sb4Fa0
+
+## vve-r-warmth-goes-first-when-stressed | vve | warmth | Tired and snappy at work? Warmth goes first under stress, so add one warm line on purpose
+a: stressed and short with people; burnt out and cold; friction on the team; tired and snappy; email sounds harsh; need to sound warmer; warmth disappears under stress; work with someone different from me
+s: Vanessa says warmth is usually the first casualty when we are worn out or under pressure. We're trying to get things done, and end up creating friction with the people around us. So recognise it, and fight that instinct on purpose. Her other ideas: pair up with someone who is your opposite, since the best duos match different strengths. And if warmth is hard in person, practise on email, where you have time, for example by asking an AI tool whether a message sounds warm enough and treating it as a coach, not an authority.
+d: How to say it: when you're tired, add one warm line before the request, like a thank-you or a check-in.
+e: Try saying: "Thanks for the quick turnaround. I really appreciate it." || Try writing: "Hope your day is going okay. When you have a minute, could you look at this?"
+u: Before sending your next work message, add one warm sentence at the start.
+r: vve-charisma, vve-warmth-cues, vve-r-burnout-power-statement
+f: How do I come across well in work meetings? || How do I deal with a difficult or annoying person?
+pc: stress, personality, care
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/13l0Bfz1ALM
+
+## vve-r-the-lottery-question | vve | deeper | Want to know someone's values early? Try the lottery question, and listen for the reasons
+a: question that reveals values; ask my partner a deep question; money values; core values mismatch; deal breaker question; early dating questions; lottery question; what to ask before getting serious
+s: Vanessa says certain questions unlock core values, and gives one example from her book: if you won the lottery, what is the minimum amount of money you'd need to never work again? She tells of a couple whose answers were very far apart, and says they split within months. Whatever the truth of that one story, her point is that some questions show how differently two people see security and money, so they are worth asking and answering yourself. It is a possibility to listen for, not a verdict: the reasons behind an answer tell you more than the figure does.
+d: How to say it: ask it as curiosity, answer it yourself first, and listen for the reasons behind the number, not just the number.
+e: Try saying: "If you won the lottery, how much would you need to never work again, and why?"
+u: Ask a close person the lottery question and ask what is behind their number.
+r: vve-r-core-values, vve-m-date-levels, vve-r-growth-not-destiny
+f: How do I go deeper and have meaningful conversations? || What do I say on a date?
+pc: background, needs, words
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/i0ByolScGS4
+
+## vve-r-late-bloomer | vve | confidence | Feel like you're behind? Late bloomers often build their confidence deliberately, which can last
+a: I feel behind in life; late bloomer; everyone else is ahead; catching up; slow start; lacking confidence; found it hard to be social when young; didn't have it easy socially
+s: Vanessa, describing herself as a late bloomer, offers a different way to see feeling behind. She suggests that people who were quickly rewarded early for confidence, looks or talent may never have had to build social skills on purpose, while late bloomers often learned how to recover from rejection, how people work, and how to develop a skill, resilience and self-awareness, because they had to earn their confidence rather than inherit it. Her view is that many people's success peaks later than they expect. It is one way to see a slow start, not a rule about anyone.
+d: How to say it: swap 'I'm behind' for 'I built this on purpose', and name one skill you earned the hard way.
+e: Try saying (to yourself): "I had to learn this on purpose, and that makes it solid."
+u: Write down one social skill you learned the hard way and how it helps you now.
+r: vve-r-time-alone, vg-r-before-youre-ready, vg-r-outgrowing-friends
+f: How do I feel more confident? || How do I get better at talking to people?
+pc: background, personality, stress
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/ycg_GYdlGTc
