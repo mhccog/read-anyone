@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/6BZm6HaxaUg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/RCou4U75jiA
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/6BZm6HaxaUg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/RCou4U75jiA || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bOELybHE1X8
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -43,7 +43,7 @@ d: To calm someone who's upset, he says first match their pace, then gradually s
 u: Slow down on the one sentence you most want remembered.
 r: vg-calm-pace, vg-pause, vg-melody
 f: How do I calm an upset person with my voice? || How does Vinh use pauses?
-src: Before We Forget How to Connect ch. 4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BURvMrq3hmA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m6BJVkRe0Yo || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2rvzp6nbsGk || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/oOtUemNfZ3k
+src: Before We Forget How to Connect ch. 4 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=BURvMrq3hmA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=m6BJVkRe0Yo || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2rvzp6nbsGk || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/oOtUemNfZ3k || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/nky1Hfl9WkU
 
 ## vg-calm-pace | vg | tough | Calm someone by matching, then slowing
 a: calm someone down; upset person; panicking; anxious friend; slow them down; soothe
@@ -109,7 +109,7 @@ d: Palms up versus palms down even changes your voice: say the same firm sentenc
 u: Palms up when you open a conversation, palms down when you make your key point.
 r: vve-power-cues, vg-movement
 f: What does Vanessa say about power cues? || How should I move when I speak?
-src: Before We Forget How to Connect ch. 10
+src: Before We Forget How to Connect ch. 10 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/JyAc0TunBhM
 
 ## vg-expression | vg | body | Expression: let your face speak
 a: blank face; facial expression; resting face; look bored; look unfriendly; unfreeze your face
@@ -1967,7 +1967,7 @@ r: vg-321, vve-r-one-word-story, vg-r-prep
 f: How do I stop my mind going blank? || How do I get better at talking to people?
 pc: words, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=okLw0lO-3GY&t=30 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7P8K62RL-EQ
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=okLw0lO-3GY&t=30 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7P8K62RL-EQ || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/DnzuNesLBt0
 
 ## vg-r-empty-tank-talk | vg | deeper | Relationship feels like you're both running on empty? Have the honest 'are we meeting each other's needs' talk
 a: unhappy relationship; partner doesn't meet my needs; running on empty; drifting apart; bitter in marriage; relationship check in; talk about needs
@@ -2256,3 +2256,27 @@ f: How do I feel more confident? || How do I get better at talking to people?
 pc: background, stress, personality
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2tjFHDu-wJI
+
+## vg-r-five-ps-small-talk | vg | smalltalk | Running dry after 'What do you do?' Try the five Ps: past, patterns, preferences, pet peeves, possibilities
+a: run out of small talk; what to ask after what do you do; five areas to ask about; questions that reveal who someone is; go deeper in small talk; conversation dries up; back pocket topics
+s: Vinh says people run dry after 'What do you do?' and 'How was your weekend?', so he keeps five areas in his back pocket, all starting with P. Past: childhood memories, school, what they wanted to be when little. Patterns: habits, good and not so good, and daily routine. Preferences: what they love, what they can't stand, unpopular opinions. Pet peeves: the small things that irritate them more than they should. Possibilities: what they want to try, learn or experience one day. Each one tends to show who someone actually is.
+d: How to say it: pick one area and ask a light question, then follow what they say.
+e: Try saying: "What did you want to be when you were little?" || Try saying: "What's something you want to try one day?"
+u: Pick one P and use one question from it in your next conversation.
+r: vg-r-back-pocket-questions, vve-treasure, vve-m-friend-questions
+f: How do I make small talk less boring? || What are good questions to ask?
+pc: background, personality, rapport
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/z0_pGihLTEo
+
+## vg-r-relive-the-story | vg | story | Stories falling flat? Relive the moment instead of reporting it, and let your voice and face follow
+a: boring stories; tell a story that grabs people; wikipedia version of a story; relive the story; story with feeling; talk about a nervous moment; make audience feel it; storytelling trap
+s: Vinh warns against the storytelling trap of reporting, which gives people the Wikipedia version of your life: 'I was nervous, then I gave my talk.' He then retells the same moment by reliving it, with the bright lights, shaking hands and rattling notes, the voice in his head telling him he didn't belong, and every face looking back. When you relive a story, he says, your voice, face and gestures shift, because you are reliving it as you tell it, and the audience doesn't just understand what you went through, they experience it. Reporting informs, reliving makes them feel they were there.
+d: How to say it: slip back into the moment: where you were, what you saw, what your body felt, then say what happened.
+e: Try saying: "The lights were so bright I couldn't see anyone. My hands were shaking."
+u: Retell one recent story from inside the moment, with what you saw and felt.
+r: vg-m-story-details-dialogue, vg-m-three-peaks, vg-m-scar-not-wound
+f: How do I tell a good story? || How do I be more interesting?
+pc: emotion, voice, body
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/5E1IZ-8h7dI

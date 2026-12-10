@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions, vg-r-photo-reel-stories, vve-r-social-media-skips-discovery, vve-r-playful-question-game
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions, vg-r-photo-reel-stories, vve-r-social-media-skips-discovery, vve-r-playful-question-game, vg-r-five-ps-small-talk
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
@@ -70,7 +70,7 @@ src: Conversation, Levels 1–3 · Kardas, Kumar & Epley 2022
 
 ## t-nothing-common | smalltalk | We have nothing in common
 q: nothing in common; no common ground; different from me; dont relate; cant relate; different interests; old people; young people
-n: vve-teach-me, vve-thread-theory, vve-same-here, ch-teach-me, vve-yums, vg-m-offer-and-echo
+n: vve-teach-me, vve-thread-theory, vve-same-here, ch-teach-me, vve-yums, vg-m-offer-and-echo, vg-r-five-ps-small-talk
 b: Nothing in common is actually a gift — it means they can teach you something. Vanessa's move when there's no "me too" is to ask them to teach you, and Chase agrees as long as you genuinely want to learn. People love explaining what they know. Meanwhile keep listening for small overlaps — a place, a worry, a love of bad coffee — and when you find one, say "Same here!" Similarity is one of the oldest findings in liking research. And if they're into something you'd never choose, meet it with curiosity, not a wince.
 say: "I know nothing about that — teach me? What got you into it?"
 tip: Lean in a little and keep your eyebrows up while they explain. Your face shows you mean it.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions, vg-r-curious-first, vve-r-playful-question-game, vve-r-the-lottery-question
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions, vg-r-curious-first, vve-r-playful-question-game, vve-r-the-lottery-question, vg-r-five-ps-small-talk
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.
@@ -90,7 +90,7 @@ src: Conversation, Levels 1–3
 
 ## t-interesting | story | How do I be more interesting?
 q: be interesting; more interesting; boring person; im boring; i have nothing interesting; interesting to talk to
-n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words, vve-m-red-apple, vg-m-live-a-story-worth-telling, vg-r-analogy-first
+n: ch-interesting, vve-prepare-topics, vve-story-stack, vg-storytelling, vve-confetti, vve-at-ease, vve-m-interested-wins, vg-m-story-details-dialogue, vve-m-feeling-words, vve-m-red-apple, vg-m-live-a-story-worth-telling, vg-r-analogy-first, vg-r-relive-the-story
 b: The quickest way to be interesting is to be interested — Chase's aim is that the other person leaves feeling interesting. But it helps to have a few things ready to share too. Vinh suggests a "Story Bank" on your phone: whenever something moves you — frustration, surprise, pride — jot it down. Vanessa says arrive prepared with a couple of fresh stories and questions, and tease a good one ("Can I tell you something weird that happened?"). Drop the urge to impress; being relaxed and curious is more magnetic than being clever.
 say: "Can I tell you the strangest thing that happened to me this week?"
 tip: Lean in slightly and drop your volume a touch on the tease — it pulls people closer.

@@ -462,7 +462,7 @@ s: Vanessa describes five ways people tell their life story: the ambitious hero,
 u: Never name the type out loud; just respond to the story they're telling.
 r: vve-narrative-hints, all-six-needs
 f: Are the six needs labels? || What is Level 3?
-src: Conversation, Level 3 "Know Who You're Dealing With"
+src: Conversation, Level 3 "Know Who You're Dealing With" || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/76mIcyjMwDo
 
 ## vve-lucky | vve | deeper | "Are you lucky?"
 a: are you lucky; luck question; optimism
@@ -1408,7 +1408,7 @@ d: Don't share confidential details. An AI is a rehearsal partner, not the real 
 u: Write a three-line brief with who it is, the setting and what you want, and ask any AI chatbot to play the other person for five minutes.
 r: vve-m-awkward-truth, vg-m-ai-question-rehearsal
 f: How do I give feedback? || How do I deal with a difficult person?
-src: Vanessa Van Edwards (YouTube, with her team), May 2024 https://www.youtube.com/watch?v=1b9WNnVVq-w&t=72
+src: Vanessa Van Edwards (YouTube, with her team), May 2024 https://www.youtube.com/watch?v=1b9WNnVVq-w&t=72 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/JW916OxHP4U
 
 ## vve-m-tell-them-the-question | vve | confidence | Make a promise to yourself stick: tell someone, and tell them what to ask
 a: can't keep promises to myself; hold myself accountable; stay consistent with habits; skip the gym; follow through
@@ -2945,3 +2945,39 @@ f: How do I adapt to different people? || How do I deal with a difficult or anno
 pc: personality, baseline, stress
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/KiCZ7Fi2HPs
+
+## vve-r-inspiration-information | vve | presence | Presentation falls flat? Blend inspiration and information: story, fact, then the story to remember
+a: presentation too dry; too many slides; audience forgets; make a talk memorable; mix stories and facts; interview answers; leading a meeting; inspiration and information
+s: Vanessa's hack for presenters, whether speaking to two people or two hundred, is a blend of inspiration and information. A common mistake is all information: slides, data and more data, which the brain can't hold or remember. Inspiration means stories, emotion, case studies, even a funny image, since laughter counts. But all story can leave people asking what the takeaway is. Her pattern for interviews, presentations and meetings is inspiration, information, inspiration: tell a quick story, share the fact, then end with the story you hope they'll take home.
+d: How to say it: open with a short story, give the fact, then end on the story you want them to remember.
+e: Structure: story, then fact, then the story you want them to take home.
+u: Take one point from your next talk and give it as story, fact, story.
+r: vve-story-stack, vg-m-ccc, vve-m-feeling-words
+f: How do I give a great presentation? || How do I tell a good story?
+pc: words, influence, impressions
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/5t_EOu-g7Ow
+
+## vve-r-micro-social-skills | vve | practice | Social skills feel like too much? Start from what you're already good at and add one small skill
+a: social skills overwhelm; start small with social skills; courage to try new things; what am I already good at; awkward at work; nervous trying new conversation skills; back pocket topics; flow topics
+s: Vanessa prefers to start small, with micro social skills: skills you are already good at without realising they are skills. Telling a story, explaining something technical, listening well, or warm nonverbals like nodding and eye contact all count. First identify what you're already good at, because that gives you the courage to get through the discomfort of something new. Then try a small new skill with people who bring out your best at work, using soft skills as an experiment. She also suggests keeping back-pocket topics you are fired up about, so that if you end up in conversation by accident with your boss or a client, you can find your rhythm.
+d: How to say it: pick one skill you already have, and try one new thing next to it, with someone you feel at ease with.
+e: Practice prompt: "Which topic can I talk about with energy for five minutes?"
+u: Write down one social strength and one topic you could talk about with energy.
+r: vve-m-social-reps, vve-m-practice-spots, vg-m-social-ladder
+f: How do I get better at talking to people? || I get nervous meeting people
+pc: personality, stress, rapport
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/yOLiV_u0ccw
+
+## vve-r-tone-matches-intention | vve | voice | Same words, different message? Match your tone to your intention instead of using harsher words
+a: assertive tone; sound harsher than I mean; same words different message; sound passive; tone of voice at work; set a boundary without being rude; sound warm and firm; delivery matters
+s: Vanessa demonstrates that the same words, such as 'I like you' or 'Take your time', can carry completely different messages depending on tone. Her point is that many people who think they struggle with assertiveness are really struggling with delivery. You don't need harsher words or more volume; you need a tone that matches your intention. The biggest communication mistake she sees is focusing on what to say and ignoring how it is said.
+d: How to say it: keep your words, and change your delivery so it matches your intention: warm for kindness, steady for a boundary.
+e: Try saying, warmly and slowly: "Take your time. Whatever works best for you." || Try saying, steadily: "That doesn't work for me. Here's what does."
+u: Say one sentence three ways today, warm, firm and neutral, and notice the difference.
+r: vg-r-words-vs-voice, vve-vocal-power, vg-tonality
+f: How do I sound more confident? || How do I say no?
+pc: voice, words, influence
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/FD3H1dpPGtk
