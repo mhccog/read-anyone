@@ -225,7 +225,7 @@ s: We like people who like us, and your signals are weaker than you think. Resea
 u: Say what you enjoyed — "I really enjoyed that" — when it's true.
 r: vve-attunement, all-liking-gap
 f: What is the liking gap? || How do I end a conversation?
-src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dbx4vh7P_40 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Tah_2L9aIxE
+src: Conversation, Level 1 "How to Create a Magnetic Presence" || Boothby et al. 2018, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=6z4Hah7JcT0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=dbx4vh7P_40 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=Tah_2L9aIxE || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/b3XjVYvxQ-4
 
 ## vve-prepare-topics | vve | smalltalk | Prepare your topics
 a: be interesting; prepare for event; what to say at a party
@@ -699,7 +699,7 @@ d: This rests on well-supported research on warmth and competence (Fiske, Cuddy 
 u: In most first meetings, lead with warmth, then show one clear point of competence.
 r: vve-warmth-cues, vve-power-cues, all-warmth-first
 f: What are warmth cues? || What are power cues?
-src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=63 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wkfYzs2Qv-M
+src: Cues ch. 1 || Fiske, Cuddy & Glick 2007, as cited in the handbook || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=WBGAV5cRRNk || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=kwZAVCveHMw || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=mKEAcIVaVws || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=63 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wkfYzs2Qv-M || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/aQ4Lr9EfG3U
 
 ## vve-cue-cycle | vve | ideas | The Cue Cycle
 g: Cue Cycle
@@ -2981,3 +2981,51 @@ f: How do I sound more confident? || How do I say no?
 pc: voice, words, influence
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/FD3H1dpPGtk
+
+## vve-r-excitement-questions | vve | openers | Want to be remembered? Vanessa swaps autopilot questions for ones about what excites people
+a: what to ask instead of what do you do; make people remember me; be memorable; questions that excite people; dopamine; mental post-it notes; autopilot questions; interesting questions
+s: Vanessa says a conversation can feel more memorable when a question touches something that excites the other person. She cites memory research (Dr. Medina) that emotionally charged moments act like mental post-it notes. Her suggestion is to swap an autopilot question like "What do you do?", which can sound like "What are you worth?", for one about what someone gets excited about. It is a simple swap, and it only works when you genuinely want to hear the answer.
+d: How to say it: ask what lights them up, and only ask it if you're curious about the answer.
+e: Try saying: "What are you excited about lately?" || Try saying: "What's something you're looking forward to?"
+u: Next time you meet someone, ask what they're excited about and really listen.
+r: vve-treasure, vve-signal-liking
+f: What should I ask instead of "What do you do?" || How do I be more memorable?
+pc: rapport, emotion, words
+st: main
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/0CuCtAb1LDw
+
+## vve-r-practise-through-awkward | vve | confidence | Feel socially awkward? Vanessa says skills only grow with practice, so keep some friction in your week
+a: social skills practice; socially awkward; avoid discomfort; work from home to avoid people; hiding behind apps; friction interactions; practise conversation; young people and social skills; I'm awkward so I avoid
+s: Vanessa teaches students from five generations, from 12 to 90. She has noticed that many older students say they're uncomfortable and awkward but try it anyway to see whether they like it. Some younger ones instead shape their life and work so they never have to try, for example by working from home or socialising only through apps. Because social skills need practice, limiting friction-filled interactions makes it hard to build them. This is her observation as a teacher, not a rule about any generation, and a reason to keep a few small, low-stakes conversations in your week.
+d: How to say it: name the awkwardness out loud, then try the conversation anyway, in a small dose.
+e: Try saying (to yourself): "I'm awkward, and I'm going to try it anyway."
+u: Start one small, low-stakes conversation this week that you would normally skip.
+r: vve-r-micro-social-skills, vve-r-ambivert, vg-r-choose-hard-things
+f: How do I get better at talking to people? || How do I feel more confident?
+pc: stress, personality, background
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/i9fYM15hBEo
+
+## vve-r-question-inflection | vve | presence | Stop ending sentences like a question: Vanessa on how a rising tone makes listeners scrutinise
+a: uptalk; question inflection; going up at the end of a sentence; sound unsure; sound confident; ending sentences like a question; asking my price; asking for a number; sound more certain
+s: Vanessa describes research suggesting that when a statement accidentally ends on a rising, question-like note, listeners shift from listening to scrutinising, as if they sense uncertainty and wonder whether they should be unsure too. Some people speak this way habitually, so it's one possibility to notice, not proof of anything. For your own speaking, she says that asking your number or boundary as though it were a question invites others to negotiate it. When you hear it from someone who doesn't normally speak that way, it can be a gentle cue to ask a friendly question and check how sure they are.
+d: How to say it: say the statement or number as a statement, with your voice settling down at the end.
+e: Try saying: "My rate is this." (voice settles at the end) || Try saying (to yourself): "Land it. Don't lift it."
+u: Record yourself stating one fact or number, and let your voice settle at the end.
+r: vve-r-tone-matches-intention, vve-charisma
+f: How do I sound more confident? || How do I use my voice?
+pc: voice, words, impressions
+st: main
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/08TB3dljwew
+
+## vve-r-feedback-from-someone-who-stayed | vve | warmth | How did Vanessa learn to like herself? Honest feedback from someone who stayed through her awkward years
+a: feedback from my partner; socially awkward over questioning; overcompensate; thought everyone was angry at me; avoidant independent; learning to like myself; a person who stayed; honest feedback kindly; reality check after a party
+s: Asked what changed her from disliking herself to liking herself, Vanessa points to meeting her husband at 20, when she was at her most awkward. She describes herself then as avoidant and independent, with awkwardness that showed up as over-questioning and over-compensating. He gave her honest feedback, including a version of "too much", and checked her fears after parties, such as the worry that everyone was angry, and he stayed. She was surprised he wanted to stay. It's one person's story, and a possibility to consider: kind, honest feedback from someone who stays can make growth feel safer.
+d: How to say it: ask someone you trust for an honest read of the evening, and tell them you can take it.
+e: Try saying: "Did that come across as too much? I'd rather know."
+u: Ask one trusted person for kind, honest feedback on how you come across.
+r: vve-r-micro-social-skills, vve-r-ambivert
+f: How do I stop overthinking what people think? || How do I feel more confident?
+pc: background, care, personality
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/kSx3LyMDozk
