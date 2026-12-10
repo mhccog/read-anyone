@@ -80,7 +80,7 @@ src:
 
 ## t-date | social | What do I say on a date?
 q: date; first date; dating; romantic; flirting; flirt; crush; date conversation; second date; how to flirt; talk to girls; talk to guys; talk to women; talk to men; someone i fancy; attractive
-n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity, vve-m-date-levels, vve-m-just-hey, vve-r-couple-questions, vve-r-first-date-seconds, vve-r-attachment-patterns, vve-r-signs-of-interest, vve-r-first-date-avoid, vve-r-dating-profile, vve-r-growth-not-destiny, vve-r-clear-no, vve-r-playful-question-game
+n: vve-blueprint, vve-signal-liking, vve-pq-exciting, vg-high-low-buffalo, vve-warmth-cues, vve-yums, all-sincerity, vve-m-date-levels, vve-m-just-hey, vve-r-couple-questions, vve-r-first-date-seconds, vve-r-attachment-patterns, vve-r-signs-of-interest, vve-r-first-date-avoid, vve-r-dating-profile, vve-r-growth-not-destiny, vve-r-clear-no, vve-r-playful-question-game, vve-r-number-not-handle
 b: Be curious, show you're enjoying it, and go a little deeper as you go. Vanessa says your signals of liking are weaker than you think, so turn your warmth up: smile, lean in, react. Skip interview-style questions; start light, then move to goals and what matters to them, at their pace — her Conversation Blueprint. Vinh's High, Low, Buffalo is a playful way in: a high, a low and something random, and you go first. Meet their passions with curiosity, even the odd ones. If you'd like to see them again, say so — warmth plus directness is attractive.
 say: "I've really enjoyed this. What's something you're looking forward to right now?"
 tip: Lean in slightly, keep your voice warm and unhurried, and let the pauses breathe.
@@ -100,7 +100,7 @@ src:
 
 ## t-interview | work | How do I do well in a job interview?
 q: job interview; interview; interviewing; hiring; recruiter; job application; tell me about yourself interview
-n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual, vve-r-interview-questions, vve-r-wear-blue, vve-r-invite-honesty
+n: vve-logline, vve-triple-threat, vg-spark-point-link, vg-story-bank, vve-story-stack, all-voice-competence, ch-nervous-excited, ch-m-interview-excited, vve-m-real-weakness, vve-m-trait-stories, vg-m-story-as-evidence, vve-m-recent-example, vve-r-failure-story, vg-r-prepared-question, vve-r-tell-me-about-you, vve-r-interview-donts, vve-r-where-to-sit, vve-r-warm-up-ritual, vve-r-interview-questions, vve-r-wear-blue, vve-r-invite-honesty, vg-r-blank-broad-question
 b: Prepare stories, not just answers. Pick three or four from your work with real stakes, and shape them Vinh's way: start at the moment of tension, give one clear point, then link it to the job. Vanessa suggests a short, hooky logline for "Tell me about yourself" and her Triple Threat for the first seconds: hands visible, Launch Stance and good eye contact. Nervous? Chase's reframe is "I'm excited", not "calm down". End by asking a real question about the team or the work.
 say: "One example: we were three weeks behind, so I split the project into two releases — and we shipped on time."
 tip: Practise your top stories aloud, and pause after the result so it lands.

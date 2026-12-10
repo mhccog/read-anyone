@@ -109,7 +109,7 @@ s: Vanessa treats small talk as hunting for what lights someone up. "What do you
 u: Watch for the topic that makes them speed up or smile, then dig there.
 r: vve-sparkers, vve-stories-not-facts, ch-smalltalk
 f: What are conversation sparkers? || What is Hughes's small-talk formula?
-src: Conversation, Level 1 "Turn Small Talk into a Treasure Hunt"
+src: Conversation, Level 1 "Turn Small Talk into a Treasure Hunt" || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/zq8C_HOLS4E
 
 ## vve-stories-not-facts | vve | smalltalk | Ask for stories, not facts
 a: stories not facts; story questions; how was your weekend; positive memory prompt
@@ -2452,7 +2452,7 @@ r: vve-name-game, vve-m-repair-first-impression, vve-humour
 f: How do I remember names? || How do I recover from an awkward moment?
 pc: impressions, rapport, stress
 st: main
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y1SDB0sjABQ&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pP_DEfyYIeA&t=31
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=y1SDB0sjABQ&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=pP_DEfyYIeA&t=31 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/I-x5mCnLe5k
 
 ## vve-r-listening-silence | vve | listening | Jump in the moment someone stops, or before? Try a day of only listening to get comfortable with pauses
 a: I interrupt people; scared of awkward silence; I talk too much; planning what to say while they talk; become a better listener; can't stop interrupting
@@ -2836,4 +2836,28 @@ r: vve-break-script, vg-m-playful-questions, vve-m-fun-fact-prompts
 f: What are good questions to ask? || What do I say on a date?
 pc: rapport, personality, words
 st: non
-src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/qNAa6EcXxyU
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/qNAa6EcXxyU || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/rl8ZO8UzX2I
+
+## vve-r-say-the-weird-nice-thing | vve | warmth | Think something nice about someone? Say it, be specific, and notice what they put effort into
+a: compliment someone; non obvious compliments; people never hear good things; notice small things; compliment effort; make someone feel welcome; what to say to a colleague; stand out kindly
+s: Vanessa says that if you think something nice about someone, say it out loud, and the more specific the better. Most people wonder what others think of them, and few hear the good stuff, let alone the non-obvious things. Her examples are about how someone makes you feel, such as feeling calm or welcome around them. She likes to praise something people spent time or energy on, like a custom video background or unusual glasses, and then ask where the idea came from. Her point is that compliments boost the other person and strengthen connection, because people remember how you made them feel.
+d: How to say it: name the specific thing you noticed, say it plainly, and add a question about it if it fits.
+e: Try saying: "Your energy made me feel really welcome." || Try saying: "I love your glasses. Where did you find them?"
+u: Today, give one specific compliment about something a person clearly put effort into.
+r: vve-compliments, vg-r-specific-compliments, vve-m-compliment-both-ways
+f: How do I give a good compliment? || How do I be more likeable?
+pc: rapport, care, words
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/CcEEjIkAwgo
+
+## vve-r-number-not-handle | vve | openers | Asked for your Instagram, not your number? Vanessa's view: get to know people in person
+a: dating; asked for my Instagram instead of my number; want to ask someone out; get to know someone; social media before dating; ask for a number; look someone up before a date; ask someone for coffee
+s: This is Vanessa's own view, which she calls a hot take. When someone you've just met asks for your social media handle instead of your number, it's often because they want to look you up before they connect. But a feed is a curated performance, so you don't really get to know the person, and a photo of their dog tells you less than hearing the story of how they got him. Her invitation is twofold. You're allowed to say no, for example by saying your account is just for family and friends and that you might get there one day. And be brave enough to ask for the number, or ask them out for coffee or dinner, because you find out faster in person.
+d: How to say it: if you'd rather keep your social accounts private, say so kindly and offer another way to connect.
+e: Try saying: "I'd rather get to know you in person. Can I take you for a coffee?" || Try saying: "I keep that one for family and friends, but we can get there."
+u: If you'd like to know someone better, ask them for coffee instead of checking their feed.
+r: vve-r-first-date-avoid, vve-r-dating-profile, vve-m-date-levels
+f: What do I say on a date? || How do I start a conversation?
+pc: impressions, rapport, words
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/qcYq2sb4Fa0

@@ -10,7 +10,7 @@ src: Before We Forget How to Connect ch. 24–26, 29
 
 ## t-heard | listening | How do I make someone feel heard?
 q: feel heard; make them feel heard; feel understood; validate; validation; empathy; empathise; show i understand; be supportive
-n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love
+n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love, vg-r-words-vs-voice
 b: People feel heard when you show them what you heard, not when you say "I understand". Chase calls making people feel heard and seen the most important people skill there is. Vinh's method: notice a strong word, reflect it back, pause, then gently name the feeling as a question. Labelling a feeling, research suggests, can actually take the edge off it. Chase's verbal mirror — repeating their last few words — does the same thing. Hold off on advice; fixing too early tells them you've stopped listening.
 say: "That sounds exhausting. Did it feel like nobody noticed?"
 tip: Lower your volume, slow down, and let your face show a little of the feeling — then wait.
@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots, vg-r-words-vs-voice
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.
@@ -60,7 +60,7 @@ src: Bond & DePaulo 2006 · The Behavior Ops Manual pp. 205–278 (excluded) · 
 
 ## t-bored | listening | They seem bored
 q: bored; they seem bored; seem bored; disengaged; not interested; losing them; looking at phone; looking around; zoning out; short answers; uninterested
-n: vg-vocal-radar, vg-visual-radar, vg-boring, vve-verbal-catch, vve-transition, vg-what-they-want, vve-exit, vve-m-ask-what-you-love, vve-m-follow-their-gaze, vg-r-get-attention
+n: vg-vocal-radar, vg-visual-radar, vg-boring, vve-verbal-catch, vve-transition, vg-what-they-want, vve-exit, vve-m-ask-what-you-love, vve-m-follow-their-gaze, vg-r-get-attention, vg-r-words-vs-voice
 b: First, check it's not you holding the floor too long — that's the most common cause, and the easiest fix. Hand it back with a question about them. If they're still flat, Vinh's advice is to read what they want from the chat: some people want quick information, some connection, some just fun, so shift gears. Vanessa's open topic switch ("Totally shifting gears…") gives you a graceful reset. And if the energy really isn't there, end warmly rather than dragging it out; a good ending beats a long fade.
 say: "I've been rambling — what's been keeping you busy lately?"
 tip: Say it lightly with a smile and a slightly faster pace, so it feels playful, not apologetic.

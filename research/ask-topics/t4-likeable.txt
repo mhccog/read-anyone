@@ -1,6 +1,6 @@
 ## t-likeable | likeability | How do I be more likeable?
 q: likeable; likable; more likeable; people like me; be liked; liked more; why dont people like me; make people like me; win people over; attractive personality
-n: all-warmth-first, all-assume-liked, all-liking-gap, vve-signal-liking, ch-interesting, all-follow-ups, vve-highlighter, vve-r-charm-cues
+n: all-warmth-first, all-assume-liked, all-liking-gap, vve-signal-liking, ch-interesting, all-follow-ups, vve-highlighter, vve-r-charm-cues, vve-r-say-the-weird-nice-thing
 b: Be warm first, be curious, and let people know you like them. Vanessa's research says people judge warmth before competence, and the "liking gap" means they already like you more than you think — so walk in assuming you're liked and you'll relax. Signal it back: a real smile, using their name, and saying what you enjoyed. Ask follow-up questions; studies show people who ask more of them are liked more. Chase's aim is to leave people feeling interesting. Vinh's angle is generosity: give a bit more energy than feels necessary.
 say: "I really enjoyed hearing about that — you explain it so well."
 tip: Mean it, smile with your eyes, and say it slightly slower than your normal pace so it lands.
@@ -40,7 +40,7 @@ src:
 
 ## t-compliment | likeability | How do I give a good compliment?
 q: compliment; compliments; praise; flattery; appreciation; appreciate someone; say something nice; acknowledge someone
-n: vve-compliments, ch-compliments, vve-so-x, vve-highlighter, vve-appreciation, vve-m-compliment-both-ways, vg-r-specific-compliments, vg-r-compliment-deflectors, vg-r-kind-guess, vve-r-deadpan-one-liners
+n: vve-compliments, ch-compliments, vve-so-x, vve-highlighter, vve-appreciation, vve-m-compliment-both-ways, vg-r-specific-compliments, vg-r-compliment-deflectors, vg-r-kind-guess, vve-r-deadpan-one-liners, vve-r-say-the-weird-nice-thing
 b: Compliment something they chose or worked on, make it specific, and make sure it's true. Vanessa's rule: if you think something nice, say it — but skip the obvious and praise effort, taste or skill rather than looks. Her "You're so ___!" is the quick version: "You're so organised!" Chase's line is compliment freely but never suck up; a compliment must be true and never tied to a request. Then let them enjoy it, or follow with a question so they can talk about the thing you admired.
 say: "The way you handled that question was brilliant — how did you stay so calm?"
 tip: Say it plainly with eye contact, then stop. Don't water it down with a joke.

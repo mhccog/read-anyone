@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -443,7 +443,7 @@ d: Lots of people ask vague questions. "When you say an update on the campaign, 
 u: Next time you're put on the spot, try "Good question. Do you mean ___ or ___?"
 r: vg-321, vg-rate
 f: What is 3-2-1? || How do I speak more clearly?
-src: The Mel Robbins Podcast, Nov 2026 https://www.youtube.com/watch?v=PBUMOJ3M0DQ
+src: The Mel Robbins Podcast, Nov 2026 https://www.youtube.com/watch?v=PBUMOJ3M0DQ || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/_dxGTPeOK68
 
 ## vg-m-be-engaged | vg | voice | To be engaging, be engaged
 a: boring voice; engaging; more interesting; monotone; quiet voice; vocal range; unlock body language
@@ -2148,3 +2148,27 @@ f: How do I go deeper and have meaningful conversations? || I get nervous meetin
 pc: stress, rapport, words
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/gA6xMQd_km8
+
+## vg-r-words-vs-voice | vg | listening | Someone says 'I'm fine' but it sounds off? Listen for voice changes and clusters, then ask gently
+a: someone says I'm fine; that's fine but doesn't sound fine; tone doesn't match words; how to tell if someone is upset; reading voice; mixed signals; their voice changed; they're ringing their hands
+s: In this clip from Vinh's channel, the speaker points out that the same words can carry different meanings depending on how they are said. 'That's fine' in a neutral voice means one thing, but said with a flat or clipped edge it may well not be fine, and said with a lift it can sound like a question. So as you get better at listening, listen to the vocal changes as well as the words. Someone who normally speaks calmly but is suddenly speaking fast may be nervous. A usually confident person wringing their hands on a date might be too. When a voice change, body language and certain words all point the same way, that is a cluster, and a reason to lean in with curiosity rather than leap to a conclusion.
+d: How to say it: if the words and the voice disagree, name what you noticed gently and ask, instead of guessing.
+e: Try saying: "You said that's fine, but you sounded a bit flat. Is it really?" || Try saying: "Something sounded different just then. Do you want to talk about it?"
+u: Next time someone's words and tone don't match, say what you noticed and ask a gentle question.
+r: vg-vocal-radar, vg-visual-radar, vg-undercurrent
+f: How do I read people and body language? || How do I make someone feel heard?
+pc: voice, words, clusters, baseline
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/U74HLzaGSvg
+
+## vg-r-blank-broad-question | vg | confidence | Mind goes blank on a broad question? Pause, then ask which situation they mean
+a: go blank when asked a question; mind goes blank on broad questions; unexpected question; question too vague; tell me about yourself blank; what do you think about this; freeze when asked
+s: Vinh says that when a question comes out of nowhere, the first step is simply to pause, and the second is to ask a question that clarifies theirs, so your answer can be more useful. That buys you time and clarity, and clarity matters more. One reason we go blank is that the question was very wide and your brain races through the possible settings: is this about work, a friend, a networking event? So when you feel yourself blanking, reach for specificity instead of grabbing the first answer.
+d: How to say it: pause, then narrow the question before you answer. Ask which setting or which part they mean.
+e: Try saying: "Good question. Do you mean at work, or in general?" || Try saying: "Can I check which part you'd like me to start with?"
+u: Next time you're asked something wide open, ask one narrowing question before you answer.
+r: vg-m-pause-clarify, vg-321, vg-r-prep
+f: What do I do when I'm put on the spot? || What do I say? (I go blank)
+pc: stress, words, rapport
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/_dxGTPeOK68
