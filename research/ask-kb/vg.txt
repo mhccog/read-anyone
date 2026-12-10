@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -246,7 +246,7 @@ s: Vinh's two arrows: the first arrow is what happened; the second is the meanin
 u: Write the first arrow (just the events), then the second (what you told yourself), then a new link.
 r: vve-change-story, vg-link
 f: What does Vanessa say about changing the story? || What is the Link?
-src: Before We Forget How to Connect ch. 22 (Two Arrows, pp. 211–212)
+src: Before We Forget How to Connect ch. 22 (Two Arrows, pp. 211–212) || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/oAProCQjisc
 
 ## vg-high-low-buffalo | vg | openers | High, Low, Buffalo (fill the shelf)
 g: High Low Buffalo; fill the shelf; two-shelf exercise
@@ -485,7 +485,7 @@ s: Most people polish how they look, but Vinh points out that clothes, shoes and
 u: Spend the time you'd give to an outfit on one recorded practice round.
 r: vg-instrument, vg-delivery
 f: What is the voice as an instrument? || Why does delivery matter so much?
-src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GF3UCIsP9as
+src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GF3UCIsP9as || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/5HRoQpGk1ck
 
 ## vg-m-pick-three | vg | practice | Record once, fix three things
 a: improve communication fast; where do i start; self awareness; record and review; feedback on myself
@@ -965,7 +965,7 @@ s: Vinh's fast track: choose three to five communicators you admire (a speaker, 
 u: Pick one communicator you admire and borrow just one habit of theirs in a conversation this week.
 r: vg-practice, vg-m-random-word
 f: How do I practise these skills? || How do I find my own style?
-src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=uZRMykRmJRg&t=884
+src: Vinh Giang (YouTube), Nov 2025 https://www.youtube.com/watch?v=uZRMykRmJRg&t=884 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/9nl_jdkG220
 
 ## vg-m-tongue-twisters | vg | voice | Tongue twisters, slow first
 a: mumble when i speak fast; speak faster clearly; articulation drill; words run together; diction exercise
@@ -2172,3 +2172,27 @@ f: What do I do when I'm put on the spot? || What do I say? (I go blank)
 pc: stress, words, rapport
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/_dxGTPeOK68
+
+## vg-r-say-i-miss-you | vg | groups | Drifted from a close friend? Try 'I miss you' instead of 'We should catch up'
+a: reconnect with an old friend; friend I feel distant from; haven't seen a friend in ages; want to catch up; text a friend I lost touch with; drifted apart; message after a long gap; friend too busy
+s: In this clip on Vinh's channel, a friend describes feeling disconnected from a close friend and saying, 'I miss you' and suggesting the families have dinner. The other speaker picks out those words as a practical tip. If you haven't seen someone for a while, 'I miss you' tends to land differently from 'We should catch up' or 'It's been too long', because it takes the person out of their own head and straight to the feeling, and it is harder to answer with 'Sorry, too busy'. They also note it needs a certain level of closeness. It would not suit a work meeting or a stranger.
+d: How to say it: keep it short and true, and send it only to someone you are genuinely close to. It would sound odd to a barista or a colleague you barely know.
+e: Try saying: "I miss you. Dinner with the families soon?" || Try texting: "I was thinking of you today. I really miss you."
+u: Send 'I miss you' plus a small plan to one close friend you haven't seen in a while.
+r: vg-r-outgrowing-friends, vve-m-friendship-courtship, vg-r-listen-for-love
+f: How do I keep in touch or reconnect with people? || How do I make friends?
+pc: rapport, care, words
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/Hzin6fzWTQI
+
+## vg-r-pull-the-thread-that-lit-up | vg | listening | Want to deepen a chat? Go back to the moment someone lit up and invite them to say more
+a: deepen a conversation; ordering food small talk; they said something in passing; follow up on what someone said; make a friend light up; go deeper at dinner; ask about memories; meaningful conversation at a meal
+s: Vinh uses an everyday dinner as his example. When everyone is ordering, someone mentions a dish and adds a little memory, like a grandmother who used to make it. That is a thread, a chance to go deeper instead of jumping to something generic like a TV show. He suggests returning to what they said earlier, mentioning that you saw them light up and smile, and inviting them to share a little more, such as what they think of when they think of that person. The person is likely to light up even more. It is one possibility to listen for: a small shift in face or voice often points to something that matters.
+d: How to say it: mention the moment you noticed ('I saw you light up'), then invite them to share, and let them decline if they like.
+e: Try saying: "When you said your grandma used to make that, you lit up. What's a memory you have of her?" || Try saying: "Tell us a bit more about that, if you feel like sharing."
+u: At your next meal, notice one moment someone lights up and ask about it.
+r: vg-threads, vve-thread-theory, vg-m-three-to-one
+f: How do I go deeper and have meaningful conversations? || How do I keep a conversation going?
+pc: emotion, rapport, face
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8NgvDNiyCk0

@@ -1876,7 +1876,7 @@ r: vve-charisma-cues, vve-m-greeting-signals, vve-break-script
 f: How do I start a conversation? || How do I look friendlier?
 pc: posture, appearance, impressions
 st: non
-src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ggibBdWkGro&t=0
+src: Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ggibBdWkGro&t=0 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/PLfgF0Nw6Bw || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/Y6STkvdMV50
 
 ## vve-r-first-line-and-slides | vve | confidence | Presenting? Don't waste your first line, and look at people, not slides
 a: presentation mistakes; start a presentation; nervous at the start of a talk; apologise before presenting; talking to my slides; presenting in a meeting
@@ -2800,7 +2800,7 @@ r: vve-r-introvert-questions, vg-match-mirror-lead
 f: How do I adapt to different people? || How do I read people and body language?
 pc: personality, baseline, impressions
 st: non
-src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/EN0TadX5fZ4
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/EN0TadX5fZ4 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/VdDfbx9ptKc
 
 ## vve-r-yap-challenge | vve | practice | Want to speak up with more confidence? Record a one-minute 'yap' on camera about something you know
 a: speak with authority; speak up in meetings; share my opinion; practise confidence; uncomfortable speaking; fear of camera; record myself; confident and warm
