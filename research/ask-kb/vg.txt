@@ -2089,7 +2089,7 @@ pc: rapport, needs, words
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/jaSjQ1LC6kc
 
-## vg-r-join-and-be-ready | vg | groups | Awkward about joining a group? Politely ask if you can join, have a short intro ready, and don't let one 'no' stop you
+## vg-r-join-and-be-ready | vg | groups | Awkward about joining a group? Ask politely if you can join, and have a short intro ready
 a: join a conversation; awkward joining a group; how to join a group; don't know how to join; feel awkward joining; walked into a group; they asked about me; group said no
 s: Asked how to join a conversation without feeling awkward, Vinh keeps it simple: step in and politely ask whether you can join, with a slight hesitance in your voice so it lands as a friendly request. Then be ready, because once you're in, the group will often turn to you and ask you to say a little about yourself. Have a short, roughly one-minute version of yourself ready so you aren't caught blank. And if one group says it's a private conversation, don't let that stop you: most groups will welcome you.
 d: How to say it: ask with a light, slightly hesitant tone, not flat or demanding, so it sounds like a friendly request.
@@ -2101,7 +2101,7 @@ pc: rapport, words, stress
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/WELl9bGxrsY
 
-## vg-r-add-value-nerves | vg | confidence | Nervous before meeting someone you admire? Ask how you can add value to them, and get out of your own head
+## vg-r-add-value-nerves | vg | confidence | Nervous meeting someone you admire? Ask yourself how you can add value to them
 a: nervous meeting someone; nervous meeting someone I admire; starstruck; self conscious meeting people; in my own head; nervous before meeting; how to calm nerves before meeting
 s: Vinh admits he was so nervous before meeting someone he admired that he went to the toilet four times. What calmed him was asking himself how he could add the most value to the person he was about to meet. His reasoning: we get self-conscious because we're focused on ourselves, and the more we think about ourselves, the more nervous we get. Turning the focus outward, onto how you can serve them or help with what they're trying to achieve, gets you out of your own head.
 d: How to say it: before you meet, silently ask what you can offer them, and let your first words be about them.
