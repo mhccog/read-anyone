@@ -184,7 +184,7 @@ s: Most small talk runs on autopilot ("How are you?" "Good, you?"). Vanessa says
 u: Pick one autopilot line you use and replace it this week.
 r: vve-how-are-you, vve-ask-good, vve-sparkers
 f: How do I answer "How are you?" || What are conversation sparkers?
-src: Conversation, Level 1 "The Weirdest, Best Party" || Read Anyone handbook §5.1
+src: Conversation, Level 1 "The Weirdest, Best Party" || Read Anyone handbook §5.1 || Vanessa Van Edwards, guest on Vinh Giang's channel (YouTube, short) https://www.youtube.com/shorts/dHkMsj5JMVw
 
 ## vve-high-stakes | vve | tough | High-stakes conversations: affirm, safety, shared mission
 a: high stakes; important meeting; nervous meeting; difficult conversation; job interview
@@ -1164,7 +1164,7 @@ d: Don't rush to level three. Hint at it once level two is going well, perhaps b
 u: On your next date, swap one basic question for "What excites you most in your life right now?"
 r: vve-archetypes, vve-go-deeper
 f: What do I say on a date? || How do I go deeper and have meaningful conversations?
-src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ljcDFxKHjE0
+src: Vanessa Van Edwards (YouTube), Feb 2025 https://www.youtube.com/watch?v=KIh-57wDKZo&t=0 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZyiVjfxoDeE || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=0JpcPMk9ndo || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ljcDFxKHjE0 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/gA6xMQd_km8
 
 ## vve-m-year-end-questions | vve | deeper | Year-end questions to ask each other
 a: new year questions; new year's eve conversation; reflect on the year; year in review; dinner party questions
@@ -1728,7 +1728,7 @@ d: Go at the other person's pace. Deeper questions work best when you answer the
 u: Suggest one new activity to someone you'd like to know better, and ask one deeper question while you do it.
 r: vve-m-friendship-courtship, vve-friends
 f: How do I make friends? || How do I go deeper with someone?
-src: Vanessa Van Edwards (YouTube), May 2016 https://www.youtube.com/watch?v=Q82wfAwBO7Q&t=60
+src: Vanessa Van Edwards (YouTube), May 2016 https://www.youtube.com/watch?v=Q82wfAwBO7Q&t=60 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/pchNWA25Gu0
 
 ## vve-m-short-visit-trust | vve | warmth | Build trust in a short meeting: name, their people, a small note
 a: build trust quickly; first minutes with a client; bedside manner; short appointment; make someone feel remembered; remember details about people
@@ -2813,3 +2813,27 @@ f: How do I come across more confident? || How do I get better at talking to peo
 pc: voice, stress, words
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/NJvmjGH-PXA
+
+## vve-r-shared-vision | vve | groups | Want a group or friendship to bond? Remind everyone you're in it together and share a goal
+a: team doesn't gel; group of people who don't know each other; build a friend group; make a team feel united; shared goals with friends; vision with friends; create unity; ensemble; new group wants to bond
+s: Vanessa tells a story about the TV show Friends. The creator reportedly brought the cast together early on and asked them to actually be friends. One cast member, who was already successful, reportedly told the others there were no stars on this show and suggested they model themselves on another hit show whose cast were real friends. Vanessa picks out two things that were helpful: she reminded everyone they were in it together, and she gave them a shared goal and a model to aim at. Her friendship tip is to talk about your goals with friends and share a vision of the future you'd like to build together, because people who picture the same future tend to help each other.
+d: How to say it: say it as an invitation, not an order, and keep the shared goal light and specific.
+e: Try saying: "We're all in this together. What do we want this to look like?" || Try saying to a friend: "What would you love for us to do this year?"
+u: Ask one friend or teammate what they would love to achieve this year, and share yours.
+r: vve-m-level-up-a-friend, vve-friends, vve-m-larger-mission
+f: How do I make friends? || How do I get better at talking to people?
+pc: rapport, influence, care
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/pchNWA25Gu0
+
+## vve-r-playful-question-game | vve | openers | Small talk gone flat? Play a quick game of silly, specific questions, and answer one yourself first
+a: run out of things to say; boring date; fun questions for a partner; weird questions; icebreaker questions; playful questions; game to play with my partner; questions to spark conversation
+s: Vanessa uses silly, specific questions to get out of dull small talk, and plays them as a quick game with her partner. Examples: which reality show would we actually win, what is my life theme song right now, what am I weirdly competitive about, what would I most likely be arrested for, and which rule would I decide didn't apply to me. Her five weirder ones include what name you would pick if you could rename yourself, whose sibling you would be, which theme song you would enter rooms to, which food you would be embarrassed to love, and which household object you have a strong opinion about. People often say they have no answer, then come up with something funny after a few seconds. She says go first, and the answers often lead to real conversation.
+d: How to say it: offer them like a game, answer one yourself first, and give people a few seconds to think.
+e: Try saying: "What would be your walk-in song, and why?" || Try saying: "What household object do you have a strangely strong opinion about?"
+u: Pick one question from the list and ask it at your next meal with a friend or partner.
+r: vve-break-script, vg-m-playful-questions, vve-m-fun-fact-prompts
+f: What are good questions to ask? || What do I say on a date?
+pc: rapport, personality, words
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/qNAa6EcXxyU

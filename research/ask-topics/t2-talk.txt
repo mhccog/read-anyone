@@ -10,7 +10,7 @@ src: Conversation, Level 1 · DOAC 2026 (Vanessa) https://www.youtube.com/watch?
 
 ## t-what-say | openers | What do I say? (I go blank)
 q: what do i say; what should i say; i go blank; mind goes blank; dont know what to say; nothing to say; freeze up; run out of things to say; stuck
-n: vve-context-cues, ch-fork, vg-ford, vg-tell-me-more, vve-tell-me-more, vve-prepare-topics, vg-r-colleague-openers, vg-r-back-pocket-questions, vg-r-kind-guess
+n: vve-context-cues, ch-fork, vg-ford, vg-tell-me-more, vve-tell-me-more, vve-prepare-topics, vg-r-colleague-openers, vg-r-back-pocket-questions, vg-r-kind-guess, vg-r-aim-for-a-level, vve-r-playful-question-game
 b: When your mind goes blank, you don't need something clever — you need something easy. Three fallbacks. Look around: the place, the event, the food — Vanessa's context cues. Pick a FORK topic, Chase's shortcut: Family, Occupation, Recreation, Knowledge (Vinh uses FORD, with Dreams instead). Or go back to what they last said and ask for more; Vinh points out that "tell me more" buys you thinking time and makes them feel heard. And before events, arrive with two questions and one short story ready, so you're never starting from zero.
 say: "Wait, go back — tell me more about that."
 tip: Pause for a breath before you speak. A calm pause reads as thoughtful, not stuck.
@@ -20,7 +20,7 @@ src: The Behavior Ops Manual p. 96 · @askvinh (FORD) · DOAC 2025 (Vinh)
 
 ## t-small-talk | smalltalk | How do I make small talk less boring?
 q: small talk; boring small talk; hate small talk; small talk tips; better small talk; shallow conversation; surface level
-n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions, vg-r-photo-reel-stories, vve-r-social-media-skips-discovery
+n: ch-smalltalk, vve-treasure, vve-stories-not-facts, ch-interesting, vve-been-busy, vve-weather, vve-ask-good, vve-sparkers, vg-m-playful-questions, vve-m-assume-a-story, vg-m-elaborate-replies, vve-m-say-it-is-uncomfortable, vve-m-numbers-questions, vve-m-prepare-dreaded-question, vve-r-introvert-questions, vg-r-five-new-questions, vg-r-photo-reel-stories, vve-r-social-media-skips-discovery, vve-r-playful-question-game
 b: Small talk gets boring when it's a swap of facts, so turn it into a hunt for what lights them up. Vanessa calls it a treasure hunt: ask for stories, not facts, and dig wherever their voice speeds up. Chase gives you a simple loop to run: listen, let your face show you heard it, react in a few words, ask one small follow-up, then offer a related bit of your own. His aim is that they walk away feeling interesting. Skip "Been busy?" and bad-weather moaning — they drag the mood down. Ask for something good instead.
 say: "What's been the best part of your week so far?"
 tip: Let your face react before your words do — eyebrows up, a real smile — then ask your follow-up.
@@ -60,7 +60,7 @@ src: Huang et al. 2017 · Before We Forget How to Connect ch. 23
 
 ## t-deeper | deeper | How do I go deeper and have meaningful conversations?
 q: go deeper; deep conversation; meaningful conversation; real conversation; beyond small talk; connect deeply; deep questions; intimate conversation; get to know someone
-n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one, vg-r-curious-first
+n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one, vg-r-curious-first, vg-r-listen-for-love, vg-r-aim-for-a-level
 b: Go one level deeper than feels comfortable, at their pace. Vanessa's Conversation Blueprint moves from easy facts, to goals and values, to the story someone tells about their life — and research shows people enjoy deep talk far more than they expect. Move up a level only when their answers get longer and warmer. Vinh's way in is to go first: share a high, a low and something random about yourself (his High, Low, Buffalo), with a real answer, and they'll usually match your depth. Chase agrees — openness invites openness.
 say: "What's something you're working towards right now that you actually care about?"
 tip: Slow down and soften your voice on the question, then give them a beat of silence to think.
@@ -80,7 +80,7 @@ src: Captivate ch. 5
 
 ## t-questions | openers | What are good questions to ask?
 q: good questions; questions to ask; best questions; interesting questions; question list; power questions; what to ask
-n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions, vg-r-curious-first
+n: vve-power-questions, vve-signature, vve-pq-learn, ch-one-liners, vg-ford, vve-lucky, vve-m-first-question-good, vve-m-recent-example, vve-m-numbers-questions, vg-r-back-pocket-questions, vve-r-introvert-questions, vve-r-interview-questions, vve-r-ask-for-advice, vg-r-five-new-questions, vg-r-curious-first, vve-r-playful-question-game
 b: The best questions invite a story and are easy to answer. Vanessa's nine power questions work in order. Light: "Working on anything exciting these days?", "Any fun plans coming up?" Deeper: "What's your biggest goal right now?", "What have you always wanted to learn?" Meaningful (only with trust): "What would you do if you weren't afraid?" Chase likes open, opinion-style questions such as "What's your take on all this?" Vinh's favourite easy one is "What do you do in your free time?" Pick one you'd genuinely love to hear answered and make it your signature question.
 say: "What do you love to talk about?"
 tip: Ask one question, then stop. Don't stack a second question on top while they're thinking.

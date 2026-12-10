@@ -693,7 +693,7 @@ d: Ending on their topic means the last thing they remember is you being interes
 u: Next time you need to leave, pick one thing they mentioned and ask one final question about it.
 r: vg-threads, vg-last-word
 f: How do I end a conversation? || How do I get away from someone who won't stop talking?
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=216
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=8nSLFPw7Jco&t=216 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/4KxvOfX7Afk
 
 ## vg-m-overarticulate | vg | voice | Exaggerate your mouth to speak more clearly
 a: mumble; speak clearly; articulation; diction; people ask me to repeat myself; accent clarity; enunciate
@@ -2112,3 +2112,39 @@ f: How do I feel more confident? || I get nervous meeting people
 pc: stress, emotion, rapport
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/P41T9kzIOJk
+
+## vg-r-listen-for-love | vg | deeper | Never heard 'I love you' at home? Listen for care shown through actions, and say it yourself
+a: parents never say I love you; family doesn't say love you; how my parents show love; have you eaten yet; feel unloved by parents; love shown through food; different ways people show love; cultural differences in affection
+s: Vinh tells a story from his own life. His parents never said the words 'I love you', and as a child he wondered if they loved him the way other parents loved their kids. Their everyday question was 'Have you eaten yet?'. As an adult, living with them, he came home late one night to a warm house and a table laid with food, his dad dozing in a chair and his mum watching to check he'd had enough. He realised that the care he'd been waiting to hear had been there all along in a form he hadn't learned to recognise. Then he said the words himself, and they answered in their own way. It is one possibility to listen for: someone may be showing affection through actions, not words.
+d: How to say it: when you notice the care, name it, and say your own feelings in words too. Go at their pace if they take it awkwardly.
+e: Try saying: "Thank you for making this. I know it took a lot of effort." || Try saying: "I love you, and I wanted to say it out loud."
+u: Think of one person who shows care through actions, and thank them for a specific thing they did.
+r: vg-listening, vg-undercurrent, vve-r-gestures-abroad
+f: How do I make someone feel heard? || How do I talk better with my partner or family?
+pc: background, care, words
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/mnE-UjwPUUQ
+
+## vg-r-keep-going-no-restart | vg | confidence | Stumbled or your voice cracked? Don't apologise or ask to start again, just keep going
+a: made a mistake and apologised; voice cracked; want to start again; mistake in a meeting; apologise for small mistakes; hunched shoulders when nervous; nervous greeting; recover from a slip on camera
+s: Vinh says he teaches people never to hunch when greeting, then did exactly that on live national morning TV because he was so nervous. When you greet someone, he says, take up space and keep your head and shoulders apart. Hunching your shoulders and tucking your chin makes your voice worse and can make you look smaller. His recovery rule: don't get meta about a slip, because dwelling on it makes it compound. Some of his students apologise for small mistakes in front of senior people and ask to start again, but you've already started. Even if your voice cracks, keep going and don't apologise.
+d: How to say it: say nothing about it. If your voice cracks or you stumble, take a breath and carry on at the same pace.
+e: Try saying (to yourself): "Keep going. It already started." || Greeting cue: keep your ears away from your shoulders, and take up your full space.
+u: Next time you slip over a word, say nothing about it and carry on.
+r: vg-m-small-slips, vg-m-apology-prefix, vve-r-social-saves
+f: How do I handle mistakes when speaking? || How do I come across more confident?
+pc: posture, stress, impressions
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/esuGJQJZYkw
+
+## vg-r-aim-for-a-level | vg | confidence | Awkward because you have no plan? Decide which of three conversation levels to aim for first
+a: awkward because I don't know what to say; nervous in conversations; no plan for a conversation; aimless chats; get past what you could Google; what to talk about with an old friend; skip updates; how to structure a conversation
+s: Vinh says his awkwardness comes from aimlessness. When he's nervous, it's because he has no blueprint and doesn't know what to do or say. His fix is to borrow Vanessa's three levels of connection and decide in advance which one to aim for. Level one is general traits, the things you could look up. Level two is personal concerns: values, motivations, worries and goals. Level three is a person's self-narrative, the story they tell about themselves, reached with a question like how they got to where they are. With a new acquaintance he might aim for level two. With old friends or family he might skip the updates and go straight to level three. Having that plan makes him feel less nervous.
+d: How to say it: pick your level before you walk in. Level one is what anyone could Google, level two is what they care about, level three is their own story.
+e: Level two: "What are you most looking forward to this year?" || Level three: "How did you end up doing what you do?"
+u: Before your next catch-up, choose one level-two or level-three question to try.
+r: vve-m-date-levels, vve-go-deeper, vg-r-add-value-nerves
+f: How do I go deeper and have meaningful conversations? || I get nervous meeting people
+pc: stress, rapport, words
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/gA6xMQd_km8

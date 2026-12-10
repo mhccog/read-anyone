@@ -10,7 +10,7 @@ src:
 
 ## t-on-spot | speaking | What do I do when I'm put on the spot?
 q: put on the spot; on the spot; impromptu; off the cuff; asked a question suddenly; unexpected question; think on my feet; caught off guard; called on
-n: vg-321, vg-m-pause-clarify, vg-pause, ch-composure, ch-plain-speech, vve-own-it, vg-m-pat, vg-m-impromptu-drill, vg-m-ask-for-time, vve-m-pause-is-normal, vg-m-random-word, vg-m-ai-question-rehearsal, vg-m-list-answer, vg-m-honest-dont-know, vve-m-seven-steps-stage-fright, vg-r-prep, vg-r-jot-then-answer
+n: vg-321, vg-m-pause-clarify, vg-pause, ch-composure, ch-plain-speech, vve-own-it, vg-m-pat, vg-m-impromptu-drill, vg-m-ask-for-time, vve-m-pause-is-normal, vg-m-random-word, vg-m-ai-question-rehearsal, vg-m-list-answer, vg-m-honest-dont-know, vve-m-seven-steps-stage-fright, vg-r-prep, vg-r-jot-then-answer, vg-r-keep-going-no-restart
 b: Pause, give it a shape, and say it once. Vinh's first move is a breath — a calm pause looks thoughtful, not stuck. Then his 3-2-1 gives instant structure: three steps, two types, or one thing ("The one thing I'd say is…"). Picking a shape stops you rambling. Chase's composure rule helps too: don't collapse into apologies or puff up — say your point plainly, then stop talking. If you really don't know, say so and offer to follow up; that sounds far more confident than bluffing.
 say: "Good question. [pause] The one thing I'd say is…"
 tip: Breathe out before you start, keep your hands still, and let the last word fall.
