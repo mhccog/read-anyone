@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/6BZm6HaxaUg
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -265,7 +265,7 @@ s: Every answer offers threads — a detail, a flash of emotion, a shift in tone
 u: Pick the thread with the most feeling in it and ask about that.
 r: vg-vocal-radar, vve-thread-theory, ch-four-threads
 f: What is the vocal radar? || What is Hughes's Four Threads?
-src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Yo1VfYyAtC4
+src: Before We Forget How to Connect ch. 23, 26 || Vinh on TikTok || Vinh Giang (YouTube) https://www.youtube.com/watch?v=fzW_vPrluU0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=s7lWnuQiZbE || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Yo1VfYyAtC4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/GEoRjAHkOt0
 
 ## vg-listening | vg | listening | Listening: the bigger half
 a: listening; be a better listener; how to listen; listen better; active listening
@@ -485,7 +485,7 @@ s: Most people polish how they look, but Vinh points out that clothes, shoes and
 u: Spend the time you'd give to an outfit on one recorded practice round.
 r: vg-instrument, vg-delivery
 f: What is the voice as an instrument? || Why does delivery matter so much?
-src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GF3UCIsP9as || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/5HRoQpGk1ck
+src: Unstoppable with Kerwin Rae, Dec 2019 https://www.youtube.com/watch?v=Uh0TpUG9y8Q || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iNXqWl4vluA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=GF3UCIsP9as || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/5HRoQpGk1ck || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/-_H1LRQhtcM
 
 ## vg-m-pick-three | vg | practice | Record once, fix three things
 a: improve communication fast; where do i start; self awareness; record and review; feedback on myself
@@ -1871,7 +1871,7 @@ r: vg-r-spotlight, vg-m-excitement-label, vg-r-make-it-land
 f: How do I stop being nervous before a presentation? || How do I give a great presentation?
 pc: stress, influence, care
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=aDxdqbeVqz8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=gzSscqKilZs&t=62
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=aDxdqbeVqz8&t=0 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=gzSscqKilZs&t=62 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/L5YYWiKKgb4
 
 ## vg-r-consistency-beats-intensity | vg | practice | Feel stuck being the way you are? Change a tiny bit, then again: consistency beats intensity
 a: can't change; stuck the way I am; improve my communication; self improvement; motivation; build a habit; give up on goals; get better slowly
@@ -2208,3 +2208,15 @@ f: How do I get away from someone who won't stop talking? || How do I end a conv
 pc: words, rapport, influence
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/sYm7fo_XxeM
+
+## vg-r-hold-space-to-think | vg | listening | Want deeper conversations? Hold space: leave a pause so they have time to think
+a: deep conversations; people never get time to think; hold space; give someone room to answer; slow conversation; let them think before responding; nourishing conversation; thoughtful listener
+s: Vinh says that if people don't think deeply, conversations can't go deep, and depth needs time. Many people have rarely had the chance to think deeply while talking, because they are surrounded by people who don't really listen. When you hold space, you give them time to think, feel and collect their thoughts before they answer. People are often taken aback by this, and when it works, they tend to leave feeling the conversation was nourishing.
+d: How to say it: slow down, leave a pause after your question, and let them take their time before you fill the silence.
+e: Try saying: "Take your time. I'm in no rush." || Try saying: "No rush, I'm happy to wait while you think."
+u: After your next question, count to three in your head before you speak again.
+r: vg-m-two-beats, vve-r-listening-silence, vg-listening
+f: How do I make someone feel heard? || How do I go deeper and have meaningful conversations?
+pc: rapport, care, emotion
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/Q9PFbh8IQro

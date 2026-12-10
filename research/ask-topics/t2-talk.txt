@@ -1,6 +1,6 @@
 ## t-start | openers | How do I start a conversation?
 q: start a conversation; opener; openers; first thing to say; talk to a stranger; approach someone; break the ice; icebreaker; conversation starters; how to begin; first line; nice to meet you
-n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story, vve-m-first-question-good, vve-m-numbers-questions, vve-r-be-approachable, vg-r-kind-guess, vve-r-kind-approach, vve-r-number-not-handle
+n: vve-pq-exciting, vve-break-script, vve-priming, vve-permission-warmth, vg-generosity-energy, ch-one-liners, vve-context-cues, vve-sparkers, all-start-conversation, vve-m-name-story, vve-m-first-question-good, vve-m-numbers-questions, vve-r-be-approachable, vg-r-kind-guess, vve-r-kind-approach, vve-r-number-not-handle, vve-r-plan-your-first-five-words
 b: Open warm, then ask something that needs a real answer. Vanessa's research says autopilot lines like "Nice to meet you" and "What do you do?" are forgettable, so swap in a sparker: "Working on anything exciting these days?" or "What was the highlight of your day?" If you're somewhere specific, use it — "How do you know the host?" works almost anywhere. Vinh's piece is energy: give your hello a little more life than feels necessary. Chase's is to keep it open and simple — "How did you get started in this?" — and then actually listen to the answer.
 say: "So good to meet you. Working on anything exciting these days?"
 tip: Smile first, then speak. Lift your voice slightly on the hello and let the question end with a gentle rise.
@@ -40,7 +40,7 @@ src: Conversation, Level 1 · The Behavior Ops Manual pp. 96–97
 
 ## t-silence | smalltalk | What do I do in an awkward silence?
 q: awkward silence; awkward pause; silence; conversation dies; conversation died; lull; dead air; it went quiet; uncomfortable silence
-n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork, vve-m-ask-what-you-love, vve-r-listening-silence
+n: all-awkward-silence, vg-pause, vve-transition, vve-context-cues, ch-fork, vve-m-ask-what-you-love, vve-r-listening-silence, vg-r-hold-space-to-think
 b: First, don't panic — a short silence feels far longer to you than to them. Vinh, the self-described "Pause Guy", says you don't have to fill a pause at all — a calm one makes you look composed. If it stretches, change lanes openly; Vanessa's line is "Totally shifting gears for a second…", which feels smooth rather than abrupt. Or pick up an earlier thread — something they mentioned in passing — or a FORK topic from Chase. Calling back to something they said earlier also shows you were really listening.
 say: "Going back to something you said earlier — how did the move go?"
 tip: Let the silence sit for one easy breath, smile, then speak a little slower than before.
@@ -60,7 +60,7 @@ src: Huang et al. 2017 · Before We Forget How to Connect ch. 23
 
 ## t-deeper | deeper | How do I go deeper and have meaningful conversations?
 q: go deeper; deep conversation; meaningful conversation; real conversation; beyond small talk; connect deeply; deep questions; intimate conversation; get to know someone
-n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one, vg-r-curious-first, vg-r-listen-for-love, vg-r-aim-for-a-level, vg-r-pull-the-thread-that-lit-up, vve-r-the-lottery-question
+n: vve-blueprint, vve-go-deeper, vve-power-questions, vg-high-low-buffalo, ch-go-first, vve-pq-goal, vve-pq-afraid, vg-m-offer-and-echo, vg-m-three-to-one, vve-m-assume-a-story, vve-r-core-values, vve-r-stop-hiding, vve-r-attachment-patterns, vve-r-bounce-forward, vve-r-growth-not-destiny, vg-r-empty-tank-talk, vg-r-not-always-the-strong-one, vg-r-curious-first, vg-r-listen-for-love, vg-r-aim-for-a-level, vg-r-pull-the-thread-that-lit-up, vve-r-the-lottery-question, vg-r-hold-space-to-think
 b: Go one level deeper than feels comfortable, at their pace. Vanessa's Conversation Blueprint moves from easy facts, to goals and values, to the story someone tells about their life — and research shows people enjoy deep talk far more than they expect. Move up a level only when their answers get longer and warmer. Vinh's way in is to go first: share a high, a low and something random about yourself (his High, Low, Buffalo), with a real answer, and they'll usually match your depth. Chase agrees — openness invites openness.
 say: "What's something you're working towards right now that you actually care about?"
 tip: Slow down and soften your voice on the question, then give them a beat of silence to think.

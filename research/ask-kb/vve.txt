@@ -241,7 +241,7 @@ s: Playful guessing ("Can I guess what you do?") invites quieter people in witho
 u: Keep it light and let them correct you.
 r: vve-numbers-story, vg-match-mirror-lead
 f: How do I get people to open up? || How do I match a quiet person?
-src: Conversation, Level 1 "How to Talk to Introverts"
+src: Conversation, Level 1 "How to Talk to Introverts" || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/wYlYIu7yR-w
 
 ## vve-numbers-story | vve | smalltalk | Numbers, then story
 a: open up; get people to talk; easy questions; how long have you lived here
@@ -1011,7 +1011,7 @@ d: She learned this the hard way. On a video podcast she was listening hard, and
 u: Tonight, look at your relaxed face in a mirror for ten seconds and note one thing to soften when it counts.
 r: vve-danger-cues, vve-m-own-baseline, vg-expression
 f: How do I make a good first impression? || How do I come across well on video calls?
-src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=_YeeqlqlAtc&t=16
+src: Vanessa Van Edwards (YouTube), Mar 2026 https://www.youtube.com/watch?v=_YeeqlqlAtc&t=16 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/UrHD4fv7Z6A
 
 ## vve-m-compliment-both-ways | vve | warmth | Compliments lift the giver too
 a: give more compliments; afraid a compliment is awkward; compliment feels weird; should I say something nice
@@ -2897,3 +2897,27 @@ f: How do I feel more confident? || How do I get better at talking to people?
 pc: background, personality, stress
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/ycg_GYdlGTc
+
+## vve-r-go-first | vve | groups | Waiting for others to reach out? The people with great relationships tend to go first
+a: wait for people to invite me; nobody invites me; always waiting for others to text first; make the first move; start the plan; send the first message; friendships fizzling; be the one who starts
+s: Vanessa says the people we most want to be around share one habit, and it isn't confidence, charisma or being the loudest. They go first. They send the first text, make the first invitation and ask the first real question, the one that actually gets someone talking. Many people wait to be chosen or wait for someone else to start, whereas people with the best relationships tend to create the contact. She says she was painfully awkward herself and learned this as a skill.
+d: How to say it: make the first move small and easy to accept, like a short text or one clear invitation.
+e: Try texting: "Thinking of you. Coffee this week?" || Try saying: "I'm going for a walk on Saturday. Want to come?"
+u: Today, send one first text or invitation to someone you have been waiting to hear from.
+r: vve-m-friendship-courtship, vg-r-say-i-miss-you, vve-connector
+f: How do I make friends? || How do I keep in touch or reconnect with people?
+pc: rapport, personality, needs
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/cA-jArfYFwk
+
+## vve-r-plan-your-first-five-words | vve | openers | Feel like an imposter walking in? Plan your first five words and one specific question
+a: plan my first sentence; first five words; imposter syndrome meeting; come across fake; don't know what to say first; prepare for a meeting; first question in a negotiation; introvert prepare opening
+s: Vanessa calls planning a side door into confidence and competence, especially for introverts and anyone with imposter feelings. We often believe we must be perfect at every skill, but arriving with a plan can carry a lot of weight. Her suggestion is to plan your first five words, which are the most overlooked part, and your very first question. Stock openers like a cheerful 'How are you?' or a remark about the weather can come across as fake. Having a specific question ready helps you find windows into competence, and a blueprint for your first impression makes the meeting, the negotiation or the pitch easier.
+d: How to say it: choose one specific first question before you walk in, instead of a stock opener.
+e: Try saying: "What's been the best part of your week so far?" || Try saying: "What are you hoping we get out of today?"
+u: Before your next meeting, write the first sentence and first question you will use.
+r: vve-priming, vve-r-set-intention, vve-break-script
+f: What do I say? (I go blank) || How do I make a good first impression?
+pc: impressions, words, stress
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/XooDphqb7JE

@@ -1,6 +1,6 @@
 ## t-listening | listening | How do I become a better listener?
 q: better listener; listening; listen better; how to listen; active listening; bad listener; not listening; zoning out while listening
-n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story, vg-m-two-beats, vve-r-listening-silence, vve-r-lower-lid-check-in, vg-r-curious-first
+n: vg-listening, vg-traps, vg-last-word, vg-reflection, ch-smalltalk, vve-triple-nod, vve-vocal-invitations, vg-m-count-three, vve-m-feature-story, vg-m-two-beats, vve-r-listening-silence, vve-r-lower-lid-check-in, vg-r-curious-first, vg-r-hold-space-to-think
 b: Good listening is mostly catching your own habits. Vinh lists five traps — judging, advising, one-upping, mind reading and daydreaming — and says spend a week just noticing which one is yours. To stop planning your reply while they talk, try his theatre game Last Word, Last Letter. Then show you're listening: Vanessa's slow nods and little "mm-hm… and then?" sounds invite more, and Chase says let your face react to the good bits. Finish with reflection: give back a key word they used, and let them go further.
 say: "Hang on — 'stuck'? Tell me more about that."
 tip: Repeat their word softly with a slight rise, then nod slowly and say nothing until they carry on.
@@ -10,7 +10,7 @@ src: Before We Forget How to Connect ch. 24–26, 29
 
 ## t-heard | listening | How do I make someone feel heard?
 q: feel heard; make them feel heard; feel understood; validate; validation; empathy; empathise; show i understand; be supportive
-n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love, vg-r-words-vs-voice, vg-r-pull-the-thread-that-lit-up
+n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love, vg-r-words-vs-voice, vg-r-pull-the-thread-that-lit-up, vg-r-hold-space-to-think
 b: People feel heard when you show them what you heard, not when you say "I understand". Chase calls making people feel heard and seen the most important people skill there is. Vinh's method: notice a strong word, reflect it back, pause, then gently name the feeling as a question. Labelling a feeling, research suggests, can actually take the edge off it. Chase's verbal mirror — repeating their last few words — does the same thing. Hold off on advice; fixing too early tells them you've stopped listening.
 say: "That sounds exhausting. Did it feel like nobody noticed?"
 tip: Lower your volume, slow down, and let your face show a little of the feeling — then wait.
