@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots, vg-r-words-vs-voice, vg-r-check-your-read
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots, vg-r-words-vs-voice, vg-r-check-your-read, vve-r-switcheroo
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.
@@ -50,7 +50,7 @@ src: The Behavior Ops Manual pp. 216–217, 302 · Before We Forget How to Conne
 
 ## t-lying | leftout | How can I tell if someone is lying?
 q: lying; lie; liar; tell if someone is lying; detect lies; spot a liar; deception; are they lying; honest or not; microexpressions lie detection
-n: lo-lie-spotting, ch-baseline, vg-visual-radar, vve-r-practise-observing, vve-r-invite-honesty
+n: lo-lie-spotting, ch-baseline, vg-visual-radar, vve-r-practise-observing, vve-r-invite-honesty, vve-r-switcheroo
 b: Honestly, you can't reliably — and neither can anyone else from body language alone. Large reviews of the research put people at about 54% accuracy, close to a coin flip. Chase and Vanessa both teach lie-spotting from the body, but Read Anyone leaves it out for that reason. What does work: notice a change from their normal, remember it usually means stress or discomfort, and ask an open, kind question. If trust really matters, look at facts and patterns over time, not a twitch or a glance.
 say: "Something feels off to me — can we talk it through?"
 tip: Keep your voice level and curious rather than accusing. Palms open, slower pace.

@@ -23,7 +23,7 @@ d: When something feels strange, he says don't call it fake. Your "natural" voic
 u: Record five minutes of yourself talking, wait a day, then review it three ways.
 r: vg-tonality, vg-rate, vg-melody, vg-volume, vg-pause
 f: What is Vinh's tip for tonality? || How do I use pauses?
-src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/6BZm6HaxaUg
+src: Before We Forget How to Connect ch. 2 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Z8eYAJLQOtY || Vinh Giang (YouTube) https://www.youtube.com/watch?v=MzIpv_Q_xFM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3mQQM9UFAEw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=719YgxVEXSI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=ghig3bqAwqM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x5TJfULcUIQ || Vinh Giang (YouTube) https://www.youtube.com/watch?v=E1p4CN05z5I || Vinh Giang (YouTube) https://www.youtube.com/watch?v=iY8S_MjG6VM || Vinh Giang (YouTube) https://www.youtube.com/watch?v=r-ig_PlE6Ns || Vinh Giang (YouTube) https://www.youtube.com/watch?v=Q9rtJWTdxEs || Vinh Giang (YouTube) https://www.youtube.com/watch?v=3giU_N3ZGos || Vinh Giang (YouTube) https://www.youtube.com/watch?v=qd0CzFdzoJE || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/8O7XXvE4Z9w || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7DuQGRL28Pg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2XJWEsAdcp4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/bnvHeSgcgV4 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/6BZm6HaxaUg || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/RCou4U75jiA
 
 ## vg-tonality | vg | voice | Tonality: your face drives your tone
 g: tonality; feel the weird
@@ -881,7 +881,7 @@ s: Vinh says that after learning about open palms, he used that one gesture for 
 u: Next time you explain something, try one new gesture on purpose, such as showing size, direction or a list on your fingers.
 r: vg-m-be-engaged, vg-power-sphere
 f: What should my body be doing? || My voice is monotone
-src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/0UVPmZvlaWc
+src: Vinh Giang (YouTube, joint video), Oct 2026 https://www.youtube.com/watch?v=Is-OxByUl_A&t=997 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=x6QwNzxK5sw || Vinh Giang (YouTube) https://www.youtube.com/watch?v=7HlZh_81lzI || Vinh Giang (YouTube) https://www.youtube.com/watch?v=_RQEbSjLLfA || Vinh Giang (YouTube) https://www.youtube.com/watch?v=yN_RY1gR6qU || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/0UVPmZvlaWc || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/_KMQejFln2U
 
 ## vg-m-apology-prefix | vg | presence | Drop the apology before your idea
 a: say sorry too much; apologise before speaking; hedging; sound unsure in meetings; i think maybe; downplay my ideas; speak up at work
@@ -908,7 +908,7 @@ d: It can feel awkward at first. Keep a warm, interested face so the pause reads
 u: In your next chat, count two silent beats after the other person stops, and see what they add.
 r: vg-pause, vg-m-offer-and-echo
 f: How do I go deeper and have meaningful conversations? || How do I listen better?
-src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=CBbapaz9v2E&t=321
+src: Vinh Giang (YouTube), Dec 2025 https://www.youtube.com/watch?v=CBbapaz9v2E&t=321 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2UOZrF6koII
 
 ## vg-m-one-clean-sentence | vg | voice | Shorter sentences carry more conviction
 a: ramble; long sentences; sound unsure; lose people halfway; repeat myself; get to the point
@@ -949,7 +949,7 @@ s: Vinh's look, feel and sound framework. Almost everyone says they want to feel
 u: Before your next nervous moment, fix two things you can control: stand tall and slow your first sentence.
 r: vg-m-be-engaged, vg-m-apology-prefix
 f: How do I sound more confident? || How do I stop being nervous?
-src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ebkSxOSaQ4o&t=209 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=HY-8UuTYWl8
+src: Vinh Giang (YouTube), Sep 2025 https://www.youtube.com/watch?v=ebkSxOSaQ4o&t=209 || Vinh Giang (YouTube) https://www.youtube.com/watch?v=HY-8UuTYWl8 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/J3BFof2monw
 
 ## vg-m-random-word | vg | practice | The random word drill
 a: mind goes blank; can't think on my feet; speak on the spot; impromptu speaking; turn thoughts into words; practice exercise
@@ -1487,7 +1487,7 @@ r: vg-m-ccc, vg-m-check-level, vg-m-numbers-context
 f: How do I explain things clearly? || How do I stop rambling?
 pc: words, rapport
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Mfx9mU_wI64&t=0
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=Mfx9mU_wI64&t=0 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/QOyH9GltiVc
 
 ## vg-r-legato | vg | voice | Words getting stuck when you talk fast? Slow down and link your words together
 a: words get stuck; trip over my words; speak too fast and stumble; choppy speech; speech doesn't flow; legato; staccato; stammer when excited
@@ -2244,3 +2244,15 @@ f: How do I speak in front of a group? || How do I stop being nervous before a p
 pc: impressions, stress, voice
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/PBLQgvu7xlo
+
+## vg-r-choose-hard-things | vg | practice | Want more resilience? Vinh says it is learnable: choose hard things, and let others face theirs
+a: is resilience learnable; build resilience; protect my kids from difficulty; scared of everything; thick skin; do hard things; let children fall; overprotecting
+s: Asked whether resilience is innate or coachable, Vinh says it is definitely learnable. As a dad, he first did everything he could to remove difficulty from his children's lives, then noticed his son becoming scared of everything. He suggests the protection may have contributed. Now they let the kids fall, and he compares his son with his two-year-old daughter, who climbs everything and barely cries when she falls. His summary: whether or not you have children, do hard things. Writing his book built his focus, resilience and thick skin, but you have to choose hard things, and parents have to let their kids do them. It's one possibility to consider, not a rule.
+d: How to say it: pick one hard thing on purpose, and let someone else, including a child, try theirs without rescuing.
+e: Try saying (to yourself): "Hard on purpose makes me stronger."
+u: Choose one small hard thing this week, and do it without a safety net.
+r: vg-r-before-youre-ready, vg-m-social-ladder, vve-r-late-bloomer
+f: How do I feel more confident? || How do I get better at talking to people?
+pc: background, stress, personality
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/2tjFHDu-wJI

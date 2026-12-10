@@ -2921,3 +2921,27 @@ f: What do I say? (I go blank) || How do I make a good first impression?
 pc: impressions, words, stress
 st: non
 src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/XooDphqb7JE
+
+## vve-r-switcheroo | vve | ideas | Think you notice everything? In Vanessa's switcheroo test, most people missed a swapped stranger
+a: I notice everything; how observant am I; people reading blind spots; overconfident at reading people; missed details; noticing changes in people; observation skills; did I miss something
+s: Vanessa describes a street experiment her team called the switcheroo. Volunteers swapped places in the middle of a conversation, to see whether the people who approached a table would notice they were now talking to a completely different person. Over and over, they didn't, even when asked afterwards and told they were being recorded. Many couldn't believe the swap had happened and were embarrassed, because most of us think of ourselves as good observers. Her takeaway is that how observant we think we are isn't always how observant we are, a good reason to hold a first read lightly and check it.
+d: How to say it: hold your first read loosely, and check it with a question before you act on it.
+e: Try saying (to yourself): "What might I be missing here?" || Try saying: "Did I get that right?"
+u: Next time you form a quick read on someone, name one thing you could be missing.
+r: vve-m-ingroup-reading, vg-r-check-your-read, vve-danger-cues
+f: How do I read people and body language? || How can I tell if someone is lying?
+pc: baseline, impressions, clusters
+st: main
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/tdWi_viAvMY
+
+## vve-r-ambivert | vve | personality | Neither introvert nor extrovert? Notice whether your social energy swings and plan your breaks
+a: am I an introvert or extrovert; neither introvert nor extrovert; need social breaks; social energy swings; energy after parties; flip between shy and outgoing; ambivert
+s: Vanessa points out there is a third type between the two usual ones. Extroverts get energy from people, and introverts get energy from time alone. Ambiverts can lift into extroversion when they need to, then flip into wanting a social break. Hearing the word helped a listener understand themselves better. As a possibility to notice rather than a label: if neither description fits, your energy may simply swing depending on the day.
+d: How to say it: when you need a break, say so kindly and give a time you'll be back.
+e: Try saying: "I need five minutes of quiet, then I'll be right back."
+u: Notice how you feel after your next social event, and plan one recharge slot.
+r: vve-m-social-battery, vve-r-dog-cat-blind-spots, vve-r-introvert-questions
+f: How do I adapt to different people? || How do I deal with a difficult or annoying person?
+pc: personality, baseline, stress
+st: non
+src: Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/KiCZ7Fi2HPs
