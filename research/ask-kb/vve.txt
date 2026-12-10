@@ -217,7 +217,7 @@ s: Have a short, hooky one-liner about your work, and end with a hook back to th
 u: Write one sentence that a ten-year-old would find interesting, then add "How about you?"
 r: vve-pq-exciting, vve-verbal-catch, ch-four-threads
 f: What is Hughes's Four Threads formula? || What is verbal catch?
-src: Conversation, Level 1 "How to Answer 'What Do You Do?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=245 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZLWWAZ3VDiM&t=63
+src: Conversation, Level 1 "How to Answer 'What Do You Do?'" || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=wmlzri690-0&t=245 || Vanessa Van Edwards (YouTube) https://www.youtube.com/watch?v=ZLWWAZ3VDiM&t=63 || Vanessa Van Edwards (YouTube, short) https://www.youtube.com/shorts/e_jYf8irP_M
 
 ## vve-signal-liking | vve | warmth | Signal that you like them
 a: i like you; liking gap; show interest; they dont like me

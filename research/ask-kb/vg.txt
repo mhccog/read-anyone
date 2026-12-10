@@ -282,7 +282,7 @@ s: Vinh's five passive listening traps: judging, giving advice, one-upping, mind
 u: Finish the sentence: "My number one listening trap is…"
 r: vg-last-word, vg-listening
 f: What is Last Word, Last Letter? || How do I reflect what I heard?
-src: Before We Forget How to Connect ch. 25
+src: Before We Forget How to Connect ch. 25 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/TsgAYPVgUpc
 
 ## vg-reflection | vg | listening | Reflection: notice, reflect, clarify
 g: reflection; reflective listening
@@ -1209,7 +1209,7 @@ d: Quiet isn't a flaw. This is for people who want to change how they show up, n
 u: Choose one small new behaviour, like saying hello first, and do it daily for a week.
 r: vg-m-social-ladder, vg-m-look-sound-first
 f: I'm shy at parties || New habits feel fake
-src: Vinh Giang (YouTube), Jan 2023 https://www.youtube.com/watch?v=PCS-dvQvXIw&t=785
+src: Vinh Giang (YouTube), Jan 2023 https://www.youtube.com/watch?v=PCS-dvQvXIw&t=785 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/iLm8i4vZR0A
 
 ## vg-m-ask-for-the-floor | vg | groups | Ask for the floor before you start, then pause freely
 a: people talk over me when I pause; keep getting interrupted; can't finish my point; pause without losing the floor; meeting interruptions
@@ -1967,7 +1967,7 @@ r: vg-321, vve-r-one-word-story, vg-r-prep
 f: How do I stop my mind going blank? || How do I get better at talking to people?
 pc: words, stress
 st: non
-src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=okLw0lO-3GY&t=30
+src: Vinh Giang (YouTube) https://www.youtube.com/watch?v=okLw0lO-3GY&t=30 || Vinh Giang (YouTube, short) https://www.youtube.com/shorts/7P8K62RL-EQ
 
 ## vg-r-empty-tank-talk | vg | deeper | Relationship feels like you're both running on empty? Have the honest 'are we meeting each other's needs' talk
 a: unhappy relationship; partner doesn't meet my needs; running on empty; drifting apart; bitter in marriage; relationship check in; talk about needs
@@ -2220,3 +2220,27 @@ f: How do I make someone feel heard? || How do I go deeper and have meaningful c
 pc: rapport, care, emotion
 st: non
 src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/Q9PFbh8IQro
+
+## vg-r-check-your-read | vg | listening | Want to read people better? Say what you notice as a gentle question, and let them correct you
+a: read people fast; tell if someone is sad; they seem down; check how someone feels; guess someone's mood; get better at reading emotions; emotional intelligence; wrong about what someone feels
+s: Vinh's way to read people quickly is to say what you notice as a gentle question, like 'You seem a little sad. Is everything okay?'. If you get it wrong, he says, that's one of the best things for the relationship, because you give the other person a chance to say how they actually feel. And without realising it, you sharpen your emotional intelligence: you learn that, for this particular person, a particular visual or vocal cue means something different from what you assumed. You get better at reading people when they can tell you that you got it wrong. It treats every cue as a possibility to check, not a conclusion.
+d: How to say it: say what you see as a soft question, then believe their answer. Being wrong is fine, because they get to correct you.
+e: Try saying: "You seem a bit quiet today. Is everything okay?" || Try saying: "Did I read that right?"
+u: Next time you sense someone's mood, ask a gentle question about it and listen to the answer.
+r: vg-r-kind-guess, vg-vocal-radar, vg-visual-radar
+f: How do I read people and body language? || Someone is upset: what do I say?
+pc: emotion, baseline, care
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/fT0KtC8HFBQ
+
+## vg-r-opening-minutes | vg | presence | Giving a talk? Put the most prep and energy into the first three or four minutes
+a: start a presentation well; nervous about the opening; nail the first few minutes; talk energy; presentation opening; pitch opening; focus my prep; best public speaking advice
+s: Vinh compares a presentation to a rocket launch: the take-off uses about 80 per cent of the fuel. In the same way, the first three to four minutes of a talk take the most energy and focus, and if you get that right, the rest gets much easier. So it can be worth putting a disproportionate share of your preparation and your energy into the opening.
+d: How to say it: rehearse your opening out loud more than any other part, with full energy and a clear first line.
+e: Practice prompt: "Rehearse the first three minutes out loud, three times, before you rehearse the rest."
+u: Rehearse only your opening three minutes today, out loud, twice.
+r: vg-m-look-sound-first, vg-r-rehearse-with-lights, vve-m-short-visit-trust
+f: How do I speak in front of a group? || How do I stop being nervous before a presentation?
+pc: impressions, stress, voice
+st: non
+src: Vinh Giang (YouTube, short) https://www.youtube.com/shorts/PBLQgvu7xlo

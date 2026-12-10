@@ -10,7 +10,7 @@ src: Before We Forget How to Connect ch. 24–26, 29
 
 ## t-heard | listening | How do I make someone feel heard?
 q: feel heard; make them feel heard; feel understood; validate; validation; empathy; empathise; show i understand; be supportive
-n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love, vg-r-words-vs-voice, vg-r-pull-the-thread-that-lit-up, vg-r-hold-space-to-think
+n: ch-heard-seen, vg-reflection, vg-undercurrent, all-label-feeling, ch-verbal-mirror, ch-reaction, vve-m-summarise-next, vve-r-encouraging-listener, vg-r-listen-for-love, vg-r-words-vs-voice, vg-r-pull-the-thread-that-lit-up, vg-r-hold-space-to-think, vg-r-check-your-read
 b: People feel heard when you show them what you heard, not when you say "I understand". Chase calls making people feel heard and seen the most important people skill there is. Vinh's method: notice a strong word, reflect it back, pause, then gently name the feeling as a question. Labelling a feeling, research suggests, can actually take the edge off it. Chase's verbal mirror — repeating their last few words — does the same thing. Hold off on advice; fixing too early tells them you've stopped listening.
 say: "That sounds exhausting. Did it feel like nobody noticed?"
 tip: Lower your volume, slow down, and let your face show a little of the feeling — then wait.
@@ -40,7 +40,7 @@ src: Cues ch. 3–4 · Before We Forget How to Connect ch. 11
 
 ## t-read-people | body | How do I read people and body language?
 q: read people; read body language; body language meaning; what does it mean when; crossed arms; signs; cues; baseline; read anyone; read someone
-n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots, vg-r-words-vs-voice
+n: ch-baseline, vg-visual-radar, vg-vocal-radar, vve-decoder, vg-what-they-want, ch-m-costly-honesty, ch-m-incoherence, ch-m-sincerity-messy, vve-m-ingroup-reading, vg-r-eq-listening, vve-r-read-the-eyes, vve-r-practise-observing, vve-r-signs-of-interest, vg-r-assume-they-didnt-notice, vve-r-spot-boredom, vve-r-lower-lid-check-in, vve-r-understand-not-liked, vve-r-dog-cat-blind-spots, vg-r-words-vs-voice, vg-r-check-your-read
 b: Read changes, not single gestures — and then ask rather than conclude. Chase's approach is to notice someone's normal (their baseline), then watch for shifts and clusters in context; a change usually means stress or discomfort, not a hidden truth. Vinh calls it radar: notice when their voice speeds up, slows down or goes cold, or their body changes, and ask about it gently. Vanessa's microexpressions help you spot a flash of feeling so you can respond kindly. And Vinh's simplest read: is this person after information, connection, harmony or fun?
 say: "You went a bit quiet there — is this an OK thing to talk about?"
 tip: Ask it softly, at a slower pace, with an open palm. It's an invitation, not a test.
@@ -70,7 +70,7 @@ src: Before We Forget How to Connect ch. 19, 27–28 · Conversation, Level 1
 
 ## t-upset | tough | Someone is upset — what do I say?
 q: upset; someone is upset; crying; sad friend; emotional; they are stressed; comfort someone; what to say to someone upset; console
-n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news, vve-r-bounce-forward, vve-r-same-fight, vg-r-not-always-the-strong-one
+n: vg-undercurrent, vve-calm, all-label-feeling, vg-traps, vg-three-followups, vg-calm-pace, vg-r-eq-listening, vve-r-toxic-positivity, vg-r-bad-news, vve-r-bounce-forward, vve-r-same-fight, vg-r-not-always-the-strong-one, vg-r-check-your-read
 b: Lead with presence, not solutions. Vinh says ask yourself "what might they be feeling or needing?", then name it gently as a question. Vanessa's research-backed point is to acknowledge the feeling rather than smooth it over — never "calm down" or "it's not that bad". Ask before fixing: do they want ideas, or just someone to listen? And watch Vinh's listening traps — advice, one-upping, or "that happened to me too" can all wait. Three follow-up questions before anything about you is a good guide.
 say: "That sounds really hard. Do you want ideas, or do you just want me to listen?"
 tip: Drop your volume, slow your pace, and sit with the silence after you ask. Don't rush to fill it.
